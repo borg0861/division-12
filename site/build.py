@@ -1,5 +1,5 @@
-"""Build static pages from the canonical consumer export and shared design system."""
-import argparse, json, re, shutil, sys, subprocess
+"""Prepare Jekyll input pages from the canonical export and shared component renderer."""
+import argparse, json, re, shutil, sys, subprocess, yaml
 from pathlib import Path
 from urllib.parse import quote
 from lxml import html, etree
@@ -14,7 +14,9 @@ def build(export_dir, output, base):
     e=Export(export_dir)
     output=Path(output)
     if output.exists(): raise ValueError('Output must be new; remove the previous generated site first.')
-    output.mkdir(parents=True)
+    output.parent.mkdir(parents=True,exist_ok=True)
+    shutil.copytree(ROOT/"jekyll",output)
+    config=yaml.safe_load((output/"_config.yml").read_text())
     base=base.rstrip('/')+'/' if base.strip('/') else '/'
     def route(target):
         rid,sep,anchor=e.resolve(target).partition('#')
@@ -32,7 +34,7 @@ def build(export_dir, output, base):
         if value and value.startswith('data:image/png;base64,'):
             name=f'pigment-{i}.png'; (assets/name).write_bytes(base64.b64decode(value.split(',',1)[1]))
             img.set(key,base+'assets/'+name)
-    sprite_html=etree.tostring(sprite,encoding='unicode')
+    (output/"_includes/dice-sprite.html").write_text(etree.tostring(sprite,encoding="unicode"))
     art=DESIGN/'assets/illustration-drafts/vulcan.webp'
     if art.exists():shutil.copyfile(art,assets/'vulcan.webp')
     data={'glossary':e.navigation['glossary'],'records':search_records(e),'aliases':e.aliases}
@@ -41,16 +43,26 @@ def build(export_dir, output, base):
 function resolve(target){let [rid,a]=target.split('#'),seen=new Set();while(data.aliases[rid]){if(seen.has(rid))throw Error('Alias cycle');seen.add(rid);rid=data.aliases[rid]}return rid+(a?'#'+a:'')}
 function route(target){let [rid,a]=resolve(target).split('#');return base+'records/'+encodeURIComponent(rid)+'/'+(a?'#'+encodeURIComponent(a):'')}
 StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.error('Navigation initialization failed',e));''')
-    dialog='<dialog class="st-overlay" id="st-overlay" aria-labelledby="st-overlay-title"><div class="st-overlay-header"><h2 id="st-overlay-title">Glossary</h2><button type="button" data-st-close>Close</button></div><input type="search" id="st-glossary-search" placeholder="Find a rule or term" aria-label="Search Glossary"><div id="st-results"></div></dialog>'
-    def page(path,title,content,related=(),artwork='',context='Division 12',onpage=()):
+    def page(path,title,content,related=(),artwork='',context='Division 12',onpage=(),home=False):
         p=output/path/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
-        hero=bool(artwork)
-        p.write_text(f'<!doctype html><html lang="en" data-base="{esc(base)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} — Division 12</title><link rel="stylesheet" href="{base}assets/styles/tokens.css"><link rel="stylesheet" href="{base}assets/styles/components.css"></head><body>'+sprite_html+header('DIVISION 12',nav,hero=hero,context=context,home_href=base)+f'<main id="main" tabindex="-1" class="st-hero-main">{artwork}<div class="st-shell'+(' st-hero-shell' if hero else '')+'"><div class="st-layout"><div class="st-content">'+content+'</div>'+side_nav(onpage)+'</div>'+footer(context)+site_footer(related,base,rights_notice='Unofficial, noncommercial Star Trek fan RPG. Not affiliated with or endorsed by the rights holders.')+'</div></main><button class="st-top" type="button" hidden>↑ Back to top</button>'+dialog+f'<script src="{base}assets/interactions.js" defer></script><script src="{base}assets/init.js" defer></script></body></html>')
+        # Shared component renderers provide semantic fragments. Jekyll owns the page
+        # shell, asset links, home navigation, overlays, and final static publishing.
+        metadata={
+            'layout':'default', 'title':title, 'hero':bool(artwork), 'home':home,
+            'entry_url':route(e.navigation['entry_record']),
+            'permalink':'/' if path==Path('.') else '/'+path.as_posix()+'/',
+            'render_with_liquid':False,
+            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base),
+            'artwork':artwork, 'side_nav_html':side_nav(onpage),
+            'footer_html':footer(context),
+            'site_footer_html':site_footer(related,base,rights_notice=config['fan_project_notice']),
+        }
+        p.write_text('---\n'+yaml.safe_dump(metadata,allow_unicode=True,sort_keys=False,width=100000)+'---\n'+content,encoding='utf-8')
     def links(ids):
         return '<ul>'+''.join(f'<li><a href="{esc(route(r))}">{esc(e.records[e.resolve(r).split("#")[0]]["metadata"]["title"])}</a></li>' for r in ids)+'</ul>'
     def listing(title,kind,items):
         return major_heading(title,kind)+items
-    page(Path('.'),'Home',listing('Division 12','Rules reference',f'<p>Discover a Universe of Endless Wonder.</p><p>An unofficial Star Trek tabletop roleplaying game centered on Starfleet Division 12 and Special Collections.</p><p><a href="{route(e.navigation["entry_record"])}">Getting started</a></p><ul><li><a href="{base}rulebook/">Rulebook</a></li><li><a href="{base}field-guide/">Field Guide</a></li><li><a href="{base}glossary/">Glossary</a></li></ul>'))
+    page(Path('.'),'Home',listing('Division 12','Rules reference',''),home=True)
     ch=e.navigation['chapters']
     page(Path('rulebook'),'Rulebook',listing('Rulebook','Division 12',''.join(subheading(c['title'],id=k)+links(c['contents']) for k,c in ch.items())))
     sections=e.navigation['field_guide']['sections']
@@ -89,6 +101,6 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         target=route(alias);p=output/'records'/alias/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{esc(target)}"><script>location.replace({json.dumps(target)}+location.hash)</script></head><body><a href="{esc(target)}">Continue to the canonical record</a></body></html>')
     (output/'.nojekyll').touch()
-    print(f'Built {len(e.records)} canonical record pages and {len(e.aliases)} alias redirects.')
+    print(f'Prepared {len(e.records)} canonical Jekyll pages and {len(e.aliases)} alias redirects.')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--export',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--base',default='/division-12/');a=p.parse_args();build(a.export,a.output,a.base)

@@ -1,0 +1,10 @@
+title: Division 12
+description: Discover a Universe of Endless Wonder
+url: https://borg0861.github.io
+baseurl: /division-12
+fan_project_notice: Unofficial, noncommercial Star Trek fan RPG. Not affiliated with or endorsed by the rights holders.
+strict_front_matter: true
+liquid:
+  error_mode: strict
+  strict_variables: true
+  strict_filters: true
