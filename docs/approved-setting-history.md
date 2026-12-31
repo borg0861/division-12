@@ -1,0 +1,32 @@
+# History and Heritage
+
+## The Warehouses of Earth
+
+More than two thousand years before the founding of the United Federation of Planets, humanity had already begun collecting objects that defied its understanding of the universe.
+
+The first of the great Warehouses was established during the reign of Alexander the Great. Over the centuries, the collection passed between civilizations, finding homes in places as varied as ancient Egypt, the Mongol Empire and Victorian Britain.
+
+Each successive Warehouse inherited the discoveries, traditions and responsibilities of its predecessors. Generations of investigators traveled the world seeking extraordinary objects, while their colleagues worked to understand and safeguard them.
+
+By the early twenty-first century, the collection resided in Warehouse 13, concealed in the remote countryside of South Dakota.
+
+For much of its history, the Warehouse remained one of humanity's best-kept secrets. Its personnel could scarcely have imagined that their work would one day extend to worlds beyond their own.
+
+## Editorial notes and reference material (not reader-facing prose)
+
+### The Lost Years: approved continuity decisions
+
+- Retain the events of the Warehouse 13 series finale, including its flash-forward in which Claudia Donovan serves as Caretaker.
+- Leave the circumstances of Claudia's eventual departure and succession undocumented. Her fate is unknown; she could be dead or still alive and elsewhere. Neither possibility is established as fact. The nature of the Caretaker bond remains poorly understood, and no specific explanation for her fate or longevity is established.
+- The loss of records during World War III is consistent with this gap. Do not establish whether Claudia was the wartime successor's immediate predecessor.
+- Preserve the already authoritative history in [Historical succession](../canonical/rules/foundation-15-5-historical-succession.md). Do not establish an exact date for Warehouse 13's destruction or Warehouse 14's establishment without further approval.
+
+### Reference candidates
+
+- [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
+- [SYFY: Endless](https://www.syfy.com/warehouse-13/season-5/blogs/episode-recap-endless) — Series finale.
+- [Interview with showrunner Jack Kenny](https://eclipsemagazine.com/hollywood-insider-warehouse-13-creator-jack-kenny-delves-into-season-2/) — Development of the historical Warehouse mythology.
+- [StarTrek.com: First Contact Day](https://www.startrek.com/news/45-years-from-today-first-contact-day) — First Contact in 2063.
+- [StarTrek.com: Get to Know](https://www.startrek.com/en-un/get-to-know) — Foundation of the Federation in 2161.
+
+Reference content has been checked via web search; intrusive advertising and pop-up behavior has not yet been verified. An original official comprehensive Warehouse history was not located.
