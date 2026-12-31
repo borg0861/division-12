@@ -26,6 +26,12 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 
 - The wartime Caretaker initially welcomed United Earth's support. As the immediate panic and pressures of his early years as Caretaker subsided, the lasting effects of his wartime trauma became increasingly evident.
 
+### Federation integration: approved continuity decisions
+
+- The formation of the Federation was already well advanced when its prospective member civilizations reached the agreed final-stage exchange of state secrets. They proceeded with the exchange despite considerable apprehension about disclosing sensitive programs.
+- United Earth was particularly nervous about revealing the existence of the Warehouses, given the Vulcan emphasis on logic and the inexplicable properties of the holdings. To humanity's relief and surprise, the Vulcans revealed a comparable program of their own.
+- Do not establish the exact nature, name or history of the Vulcan program, nor the individual revelations of the other founding members, without further approval.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
