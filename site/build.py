@@ -9,8 +9,8 @@ sys.path.insert(0,str(DESIGN/'components'))
 from components import (major_heading, subheading, header, footer, site_footer, side_nav, hero_art, package_ap,
     trait_entry, trait_list, notation, esc, glossary_entry, catalog_card, MANIFEST, dice_sprite)
 from adapter import Export, render_body, search_records
-from components import mini_entry, profile_facts
-from architecture import load, render_architecture
+from components import mini_entry, profile_facts, reading_links
+from architecture import load, render_architecture, section_path
 from context_links import linker
 
 def build(export_dir, output, base):
@@ -72,6 +72,22 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         return major_heading(title,kind)+items
     bodies={}
     add_context=linker(e,route)
+    catalog_locations={r:(sec['title'],base+'field-guide/'+sec['id']+'/') for sec in e.navigation['field_guide']['sections'] for r in sec['record_ids']}
+    reading_locations={}
+    for part in architecture['parts']:
+        for chapter in part['chapters']:
+            for section in chapter['sections']:
+                url=base+section_path(part,chapter,section).as_posix()+'/'
+                if not chapter.get('split'):url+='#'+section['id']
+                for r in section['records']:reading_locations[r]=(chapter['title'],url)
+    def crumbs(r,meta):
+        items=[('Home',base)]
+        if r in catalog_locations:items.extend([('Field Guide',base+'field-guide/'),catalog_locations[r]])
+        elif r.startswith(('reference.playtest-','reference.quick-playtest-','reference.mixed-scale-playtest-')):items.append(('Adventures',base+'adventures/'))
+        elif r in reading_locations:items.extend([('Rulebook',base+'rulebook/'),reading_locations[r]])
+        else:items.append(('Rulebook',base+'rulebook/'))
+        return reading_links(items+[(meta['title'],None)])[0]
+
     groups={'included':'included_traits','optional-expressions':'optional_rated_traits','physiological-options':'additional_traits','learned-abilities':'learned_traits','culture-choices':'recommended_traits'}
     for rid,entry in e.records.items():
         meta,source=e.read(rid);related=[]
@@ -96,7 +112,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             target=e.resolve(ref);related.append((target,route(target),e.records[target.split('#')[0]]['metadata']['title']))
         label='Field Guide / Species' if rid=='species.vulcan' else MANIFEST['record_families'][meta['type']]['label']
         art_html=hero_art(base+'assets/vulcan.webp','Vulcans overlook a red desert landscape') if rid=='species.vulcan' and art.exists() else ''
-        content=major_heading(meta['title'],label,id=rid,aside_html=package_ap(meta['stats']['package_ap']) if rid=='species.vulcan' else None)+html.tostring(body,encoding='unicode')
+        content=crumbs(rid,meta)+major_heading(meta['title'],label,id=rid,aside_html=package_ap(meta['stats']['package_ap']) if rid=='species.vulcan' else None)+html.tostring(body,encoding='unicode')
         page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage)
     def mini(rid):
         rid=e.resolve(rid).split('#')[0]
@@ -131,7 +147,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r)}</div>')
         mode='st-catalog-gallery' if s['id'] in ('species','starships','lifeforms-individuals','artifacts') else 'st-trait-list'
         controls='<div class="st-filter-bar"><label>Find an entry <input type="search" data-catalog-query></label><label>Filter <select data-catalog-filter><option value="">All entries</option>'+''.join(f'<option>{esc(t)}</option>' for t in sorted(filters))+'</select></label><span role="status" data-catalog-count></span></div>'
-        page(Path('field-guide')/s['id'],s['title'],listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'))
+        page(Path('field-guide')/s['id'],s['title'],reading_links([('Home',base),('Field Guide',base+'field-guide/'),(s['title'],None)])[0]+listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'))
     page(Path('glossary'),'Glossary',listing('Glossary','Division 12','<button type="button" data-st-glossary>Search Glossary</button>'+''.join(glossary_entry(x,route(x['primary_target'])) for x in e.navigation['glossary'])))
     (assets/'search.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
     # Old IDs redirect without changing the canonical destination; preserve fragments.

@@ -134,7 +134,8 @@
       document.addEventListener('focusout',e=>{if(trigger===e.target&&!panel?.contains(e.relatedTarget))deferClose();});
       document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel){e.stopPropagation();close();}else if(e.key==='ArrowDown'&&panel&&document.activeElement===trigger){e.preventDefault();panel.querySelector('button')?.focus();}});
       document.addEventListener('click',e=>{const a=e.target.closest('a[data-record-ref]');if(a&&matchMedia('(hover: none)').matches&&!a.closest('.st-mini-entry')&&!panel?.contains(a)&&trigger!==a){e.preventDefault();show(a);panel?.querySelector('button')?.focus();}else if(!a&&!panel?.contains(e.target))close();});
-      global.addEventListener('scroll',close,{passive:true});global.addEventListener('resize',close);
+      global.addEventListener('scroll',()=>{if(!trigger||!panel)return;const rect=trigger.getBoundingClientRect(),box=panel.getBoundingClientRect();if(rect.bottom<0||rect.top>innerHeight){close();return;}panel.style.top=Math.max(8,rect.bottom+box.height+8<innerHeight?rect.bottom+4:rect.top-box.height-4)+'px';},{passive:true});
+      global.addEventListener('resize',close);
     }
     function showGlossary(query=''){
       const q=normalize(query);

@@ -30,7 +30,7 @@ with tempfile.TemporaryDirectory() as root:
             assert page.locator('#st-rule-search-results details').first.get_attribute('data-record-id')=='asset.mind-meld'
             page.locator('#st-rule-search-results details').first.locator('summary').click()
             assert page.locator('#st-rule-search-results details').first.get_by_text('Full entry',exact=True).get_attribute('href').endswith('/records/asset.mind-meld/')
-            page.locator('#st-rule-search').fill('Mind Mel')
+            page.locator('#st-rule-search').fill('Mind Mled')
             assert page.locator('#st-rule-search-results details').first.get_attribute('data-record-id')=='asset.mind-meld'
             home=url.split('records/')[0]
             page.goto(home,wait_until='networkidle')
@@ -53,5 +53,13 @@ with tempfile.TemporaryDirectory() as root:
             assert not errors,errors
             print(f'{width}px: native disclosure, width, keyboard, menu, glossary and canonical search passed')
             page.close()
+        touch=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
+        touch.goto(url.split('records/')[0]+'records/rule.action-resolution/',wait_until='networkidle')
+        touch.locator('main a[data-record-ref]').first.tap()
+        assert touch.locator('.st-preview').is_visible()
+        touch.locator('.st-preview [data-preview-close]').tap()
+        assert not touch.locator('.st-preview').is_visible()
+        print('Touch reference preview and close passed')
+        touch.close()
         b.close()
     server.shutdown()
