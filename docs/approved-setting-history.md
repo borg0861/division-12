@@ -67,6 +67,12 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - Each founding member world had withheld something during integration. The nature of the withheld material and the circumstances of its eventual discovery remain open.
 - Addressing these omissions required Special Collections to leverage and gain political and institutional power over time.
 
+### Playable eras and institutional continuity: approved decisions
+
+- Support four era groupings: TOS / early DIS / SNW; TNG / VOY / DS9 / TNG films; PIC; later DIS.
+- Division 12 remains remarkably similar across the centuries following its founding, in part because of the Caretaker's influence. Technology and appearance evolve, but the fundamental nature of Special Collections remains consistent.
+- Exact era boundaries, public-facing names, default era, and the Caretaker's eventual fate or tenure beyond established history remain open.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
