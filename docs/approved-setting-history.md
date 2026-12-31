@@ -75,6 +75,23 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The TNG / VOY / DS9 / TNG films era is the default setting.
 - Exact era boundaries, public-facing names, the successor's identity, and the precise timing and circumstances of the transfer remain open.
 
+### Broad historical outline: approved direction
+
+- Mid-23rd century (TOS / early DIS / SNW): institutional maturity, Federation expansion, integration of new custodial traditions, Klingon War pressure to employ artifacts militarily, expanding exploration and encounters with independent custodial programs.
+- Early 24th century: expanding satellite infrastructure, research technology, institutional knowledge, associate-agent community and opportunities for diplomatic cooperation.
+- Late 24th century (default era): Q and other extraordinary discoveries, Borg encounters, Gamma Quadrant access, Dominion War pressures, Voyager's return and continuing philosophical conflict with Section 31.
+- Picard era: Romulan catastrophe and displaced populations, changing exploration priorities, synthetic life questions, institutional continuity and renewed Federation optimism.
+- Intervening centuries: leave broadly open; scientific and technological advancement, Temporal Wars and subsequent temporal restrictions as potential context, without establishing specific effects on Special Collections.
+- Later Discovery era: Burn-related isolation and fragmentation, questions of custody as worlds depart, institutional survival, reconnection and reconstruction, impending Caretaker succession. The principal storehouse's precise circumstances during the Burn remain open.
+- Treat these as broad historical directions, not claims that Division 12 secretly caused or resolved canonical events. Specific incidents remain open.
+
+### The Aenar Caretaker's enduring influence: approved decisions
+
+- The Caretaker is a pacifist. Her control over who can enter the Special Collections storehouse prevents military use of artifacts already collected there.
+- She has an enduring and powerful influence on agent selection and training. Her political influence and unique custodial role help maintain the core organizational culture in alignment with her values across centuries.
+- Her influence is strong but neither universal nor complete; defections occur. Preserve the distinction between her unique custodial authority and the formal administrative authority of the directors.
+- Wartime demands for military use of holdings do not imply that such demands succeeded. The extent of her influence over satellite holdings, newly encountered artifacts and specific operational exceptions remains open.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
