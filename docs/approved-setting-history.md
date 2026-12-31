@@ -37,7 +37,7 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The exact name, dates, detailed history and holdings of the Vulcan program remain open; so do the particular revelations of the other founding members.
 
 - The founding members sought to relocate the principal Warehouse into space to establish shared Federation stewardship, reduce the risks to major population centers from containment failures, and improve accessibility for investigators throughout the Federation.
-- Relocating Earth's Warehouse depended on its Caretaker's cooperation. His refusal and outburst nearly derailed the artifact-program integration portion of the Federation negotiations, and prompted consideration of how to remove him from control of Earth's collection. This does not imply that the entire Federation founding was nearly derailed or that removal was already authorized during negotiations.
+- Relocating Earth's Warehouse depended on its Caretaker's cooperation. His refusal and outburst nearly derailed the artifact-program integration portion of the Federation negotiations, and prompted consideration of how to remove him from control of Earth's collection. This does not imply that the entire Federation founding was nearly derailed. The severance was subsequently authorized and performed before the formal founding, during the final integration period.
 
 - The experimental severance was a collaborative undertaking: Vulcan, Tellarite and Andorian experts worked with human specialists to sever the Caretaker's connection to the original artifact that enables the Warehouses' extradimensional space and through which the Caretaker controls it. The method, precautions and reasons for the failure of containment remain unspecified beyond the established events of the catastrophe.
 
@@ -47,6 +47,13 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - Everyone inside or near Warehouse 14 was severely affected, including everyone with the knowledge needed to repeat the severance procedure. They were killed, rendered insensible, or otherwise left unable to communicate how the procedure had been performed. This complements the loss of the equipment and records already established in Foundations §15.5; the procedure cannot be reconstructed from the surviving knowledge or materials.
 - When the extradimensional space collapsed, the artifacts inside were forced into a comparatively small volume of ordinary space without the containment measures that had kept them isolated from one another. Their interactions were catastrophic, comparable in broad destructive effect to a nuclear explosion but far less predictable.
 - Some artifacts were propelled into orbit or beyond, some were destroyed, and others remained at the site and continued interacting with one another, with devastating consequences. Do not establish the identities, locations, individual effects or exact recovery chronology of these artifacts without further approval.
+
+### The interregnum: approved continuity decisions
+
+- The severance and catastrophe occurred prior to the Federation's formal founding in 2161, during the integration steps leading up to it. This corrects the earlier chronology in Foundations §15.5.
+- The founding worlds sent recovery teams comprising both inductees into the secrets of artifacts and personnel who were not inducted. Recovery continued for years after the founding of both the Federation and Division 12.
+- The Aenar woman who became the next Caretaker worked as a nurse near the disaster site for a couple of years before the Warehouse artifact selected her. This complements the existing account of her work as a civilian trauma specialist with the Andorian relief delegation, her compassionate care for the former Caretaker, and her eventual encounter with the distressed presence in the ruins.
+- Precise dates of the disaster, formation of Division 12 and the new Caretaker's selection remain unspecified.
 
 ### Reference candidates
 
