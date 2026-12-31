@@ -41,6 +41,13 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 
 - The experimental severance was a collaborative undertaking: Vulcan, Tellarite and Andorian experts worked with human specialists to sever the Caretaker's connection to the original artifact that enables the Warehouses' extradimensional space and through which the Caretaker controls it. The method, precautions and reasons for the failure of containment remain unspecified beyond the established events of the catastrophe.
 
+### Warehouse 14 catastrophe: approved continuity decisions
+
+- The severance researchers believed the Caretaker's connection could be disrupted while preserving the Warehouse's extradimensional space and holdings. They were correct about severance but disastrously wrong about its consequences.
+- Everyone inside or near Warehouse 14 was severely affected, including everyone with the knowledge needed to repeat the severance procedure. They were killed, rendered insensible, or otherwise left unable to communicate how the procedure had been performed. This complements the loss of the equipment and records already established in Foundations §15.5; the procedure cannot be reconstructed from the surviving knowledge or materials.
+- When the extradimensional space collapsed, the artifacts inside were forced into a comparatively small volume of ordinary space without the containment measures that had kept them isolated from one another. Their interactions were catastrophic, comparable in broad destructive effect to a nuclear explosion but far less predictable.
+- Some artifacts were propelled into orbit or beyond, some were destroyed, and others remained at the site and continued interacting with one another, with devastating consequences. Do not establish the identities, locations, individual effects or exact recovery chronology of these artifacts without further approval.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
