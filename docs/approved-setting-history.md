@@ -72,7 +72,8 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - Support four era groupings: TOS / early DIS / SNW; TNG / VOY / DS9 / TNG films; PIC; later DIS.
 - Division 12 remains remarkably similar across the centuries following its founding, in part because of the Caretaker's influence. Technology and appearance evolve, but the fundamental nature of Special Collections remains consistent.
 - The Aenar Caretaker survives into the 32nd century. Extreme age has left her almost entirely unable to function. A successor has already been chosen and is anticipating taking up the mantle shortly.
-- Exact era boundaries, public-facing names, default era, the successor's identity, and the precise timing and circumstances of the transfer remain open.
+- The TNG / VOY / DS9 / TNG films era is the default setting.
+- Exact era boundaries, public-facing names, the successor's identity, and the precise timing and circumstances of the transfer remain open.
 
 ### Reference candidates
 
