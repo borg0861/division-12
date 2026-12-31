@@ -36,6 +36,9 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The Vulcan program predates Earth's Warehouse tradition, but was not overall more advanced. Vulcan emphasis on careful examination and exhaustive research slowed its rate of advancement while giving its researchers a deeper understanding and greater ability to use certain artifacts.
 - The exact name, dates, detailed history and holdings of the Vulcan program remain open; so do the particular revelations of the other founding members.
 
+- The founding members sought to relocate the principal Warehouse into space to establish shared Federation stewardship, reduce the risks to major population centers from containment failures, and improve accessibility for investigators throughout the Federation.
+- Relocating Earth's Warehouse depended on its Caretaker's cooperation. His refusal and outburst nearly derailed the artifact-program integration portion of the Federation negotiations, and prompted consideration of how to remove him from control of Earth's collection. This does not imply that the entire Federation founding was nearly derailed or that removal was already authorized during negotiations.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
