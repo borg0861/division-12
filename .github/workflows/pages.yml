@@ -1,12 +1,8 @@
 name: Deploy Pages
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
-    inputs:
-      approved:
-        description: "Owner approves publication and credits"
-        required: true
-        type: boolean
-        default: false
 permissions:
   contents: read
   pages: write
@@ -16,8 +12,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/main' && inputs.approved == true
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,6 +23,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python canonical/validation/validate-ruleset.py --public-source
       - run: python canonical/scripts/export_ruleset.py --output build/export
+      - run: python design-system/tests/validate_integration.py --export build/export
       - run: python site/build.py --export build/export --output build/site
       - run: python site/check.py --export build/export --site build/site
       - uses: actions/configure-pages@v5
@@ -35,8 +32,8 @@ jobs:
           path: build/site
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main' && inputs.approved == true
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

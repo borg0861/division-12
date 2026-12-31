@@ -1,6 +1,6 @@
 # Division 12
 
-A web-first static RPG rules reference. This branch is development infrastructure, not a released site.
+A web-first static RPG rules reference. This project builds the public Division 12 reference website.
 
 ## Run locally
 
@@ -32,9 +32,7 @@ Edit Markdown in GitHub or locally. Use the index to find an owner; retain IDs a
 
 The development branch is visible because the repository is public. Raw historical sources, original source excerpts, old prototypes and private development logs are not included. The original full archive remains private in ChatGPT Library. The public checkout validator explicitly verifies that historical files are absent; the full archive validator was run before import.
 
-To publish only after owner approval: merge reviewed development into main, choose Settings → Pages → GitHub Actions, then manually run the Deploy Pages workflow on main with the approval input enabled. Set up the github-pages environment and protect main as desired. The workflow will not publish on push or from any branch other than main. The project URL base is /division-12/.
-
-Final rights and credit wording must be supplied before release. The draft footer intentionally makes no licensing claims.
+The owner approved initial public publication. Choose Settings → Pages → GitHub Actions. The Deploy Pages workflow automatically builds, validates, and publishes pushes to main; it can also be run manually on main. Development changes do not deploy. Merge reviewed work into main to publish it. The project URL base is /division-12/. The initial footer identifies this as an unofficial, noncommercial fan project; detailed artwork credits may be refined later.
 
 ## Architecture decision
 
