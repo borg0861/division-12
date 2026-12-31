@@ -20,3 +20,6 @@ jobs:
       - run: python design-system/tests/validate_integration.py --export build/export
       - run: python site/build.py --export build/export --output build/site
       - run: python site/check.py --export build/export --site build/site
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python site/browser_smoke.py --site build/site
