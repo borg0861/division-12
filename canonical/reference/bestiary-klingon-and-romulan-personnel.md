@@ -1,0 +1,27 @@
+---
+id: reference.bestiary-klingon-and-romulan-personnel
+type: reference
+title: Field Guide — Klingon and Romulan personnel
+summary: "Choose Klingon or Romulan individuals and squads for oaths, intelligence work, boarding actions, or contested rescues."
+source: Personal Bestiary · Klingon and Romulan personnel
+audience: both
+glossary: false
+---
+
+# Field Guide — Klingon and Romulan personnel
+
+Choose the officer’s duty and the cost of abandoning it. The following profiles assume a late-24th-century encounter. A lone warrior guarding a witness may use the Standard profile even if the same character previously appeared in a Minion detail.
+
+| Profile | Category | Defense | Roll | Major / Severe | Health | Save | Damage on a hit |
+|---|---|---:|---|---|---:|---|---|
+| Klingon boarding party | {{value:adversary.klingon-boarding-party::/stats/category}} | {{value:adversary.klingon-boarding-party::/stats/defense}} | {{value:adversary.klingon-boarding-party::/stats/competence::d20}} | {{value:adversary.klingon-boarding-party::/stats::major-severe}} | {{value:adversary.klingon-boarding-party::/stats::health-basis}} | {{value:adversary.klingon-boarding-party::/stats/save}} | {{value:adversary.klingon-boarding-party::/stats/attacks/@name=Mek%E2%80%99leth/name}} {{value:adversary.klingon-boarding-party::/stats/attacks/@name=Mek%E2%80%99leth/on_hit}} |
+| House retainer | {{value:adversary.house-retainer::/stats/category}} | {{value:adversary.house-retainer::/stats/defense}} | {{value:adversary.house-retainer::/stats/competence::d20}} | {{value:adversary.house-retainer::/stats::major-severe}} | {{value:adversary.house-retainer::/stats::health-basis}} | {{value:adversary.house-retainer::/stats/save}} | Klingon disruptor +10 |
+| House champion | {{value:adversary.house-champion::/stats/category}} | {{value:adversary.house-champion::/stats/defense}} | {{value:adversary.house-champion::/stats/competence::d20}} | {{value:adversary.house-champion::/stats::major-severe}} | {{value:adversary.house-champion::/stats::health-basis}} | {{value:adversary.house-champion::/stats/save}} | {{value:adversary.house-champion::/stats/attacks/@name=Bat%E2%80%99leth/name}} {{value:adversary.house-champion::/stats/attacks/@name=Bat%E2%80%99leth/on_hit}} |
+| Klingon expedition leader | {{value:adversary.klingon-expedition-leader::/stats/category}} | {{value:adversary.klingon-expedition-leader::/stats/defense}} | {{value:adversary.klingon-expedition-leader::/stats/competence::d20}} | {{value:adversary.klingon-expedition-leader::/stats::major-severe}} | {{value:adversary.klingon-expedition-leader::/stats::health-basis}} | {{value:adversary.klingon-expedition-leader::/stats/save}} | {{value:adversary.klingon-expedition-leader::/stats/attacks/@name=D%E2%80%99k%20tahg/name}} {{value:adversary.klingon-expedition-leader::/stats/attacks/@name=D%E2%80%99k%20tahg/on_hit}} |
+| Romulan security detail | {{value:adversary.romulan-security-detail::/stats/category}} | {{value:adversary.romulan-security-detail::/stats/defense}} | {{value:adversary.romulan-security-detail::/stats/competence::d20}} | {{value:adversary.romulan-security-detail::/stats::major-severe}} | {{value:adversary.romulan-security-detail::/stats::health-basis}} | {{value:adversary.romulan-security-detail::/stats/save}} | Disruptor rifle +12 |
+| Romulan watch officer | {{value:adversary.romulan-watch-officer::/stats/category}} | {{value:adversary.romulan-watch-officer::/stats/defense}} | {{value:adversary.romulan-watch-officer::/stats/competence::d20}} | {{value:adversary.romulan-watch-officer::/stats::major-severe}} | {{value:adversary.romulan-watch-officer::/stats::health-basis}} | {{value:adversary.romulan-watch-officer::/stats/save}} | Romulan disruptor +10 |
+| Romulan research officer | {{value:adversary.romulan-research-officer::/stats/category}} | {{value:adversary.romulan-research-officer::/stats/defense}} | {{value:adversary.romulan-research-officer::/stats/competence::d20}} | {{value:adversary.romulan-research-officer::/stats::major-severe}} | {{value:adversary.romulan-research-officer::/stats::health-basis}} | {{value:adversary.romulan-research-officer::/stats/save}} | Romulan disruptor +8 |
+| Tal Shiar case officer | {{value:adversary.tal-shiar-case-officer::/stats/category}} | {{value:adversary.tal-shiar-case-officer::/stats/defense}} | {{value:adversary.tal-shiar-case-officer::/stats/competence::d20}} | {{value:adversary.tal-shiar-case-officer::/stats::major-severe}} | {{value:adversary.tal-shiar-case-officer::/stats::health-basis}} | {{value:adversary.tal-shiar-case-officer::/stats/save}} | Romulan disruptor +10 |
+| Romulan mission commander | {{value:adversary.romulan-mission-commander::/stats/category}} | {{value:adversary.romulan-mission-commander::/stats/defense}} | {{value:adversary.romulan-mission-commander::/stats/competence::d20}} | {{value:adversary.romulan-mission-commander::/stats::major-severe}} | {{value:adversary.romulan-mission-commander::/stats::health-basis}} | {{value:adversary.romulan-mission-commander::/stats/save}} | Romulan disruptor +10 |
+
+The disruptors are Energy weapons with range 2. The rifle has range 3 and requires two hands. The bat’leth requires two hands. The d’k tahg is Concealable. Apply worn armor only when issued. The figures above include the chosen training bonus. Use §14 for shared squad attacks, saves and Solo turns. A Solo takes half the participating PC count in full turns, rounded up, minimum two. An extra turn never refreshes the ship’s weapons.

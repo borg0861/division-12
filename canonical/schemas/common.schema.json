@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "title",
+    "summary"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "audience": {
+      "enum": [
+        "player",
+        "gm",
+        "both"
+      ]
+    },
+    "optional": {
+      "type": "boolean"
+    },
+    "glossary": {
+      "type": "boolean"
+    },
+    "sections": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "glossary": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "if": {
+          "properties": {
+            "glossary": {
+              "const": true
+            }
+          },
+          "required": [
+            "glossary"
+          ]
+        },
+        "then": {
+          "required": [
+            "summary"
+          ]
+        }
+      }
+    }
+  },
+  "additionalProperties": true,
+  "not": {
+    "required": [
+      "status"
+    ]
+  }
+}

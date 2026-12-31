@@ -1,0 +1,913 @@
+schema_version: 1
+source: reference/foundations-current.md
+source_role: historical-section-number-provenance
+sections:
+  '1':
+    title: Resolving actions
+    source_line: 68
+    records:
+    - reference.foundations-1-examples
+    - rule.action-resolution
+    - rule.target-numbers
+    - rule.dice-pools
+    - rule.dice-ratings
+    - rule.step-modifiers
+    - rule.minimum-results
+    - rule.stunt-generation
+    - rule.consequences
+    - rule.plot-points
+    - rule.assistance
+    - rule.clocks
+  '1.1':
+    title: Choose a test
+    source_line: 70
+    records:
+    - rule.action-resolution
+    - rule.target-numbers
+    - reference.foundations-1-examples
+  '1.2':
+    title: Build the pool
+    source_line: 87
+    records:
+    - rule.dice-pools
+    - rule.dice-ratings
+    - rule.step-modifiers
+    - reference.foundations-1-examples
+  '1.3':
+    title: Choose dice and apply minimums
+    source_line: 99
+    records:
+    - rule.dice-pools
+    - rule.minimum-results
+    - reference.foundations-1-examples
+  '1.4':
+    title: Stunts and consequences · Trial
+    source_line: 107
+    records:
+    - rule.stunt-generation
+    - rule.consequences
+    - reference.foundations-1-examples
+  '1.5':
+    title: Plot Points
+    source_line: 132
+    records:
+    - rule.plot-points
+    - reference.foundations-1-examples
+  '1.6':
+    title: Teamwork and clocks
+    source_line: 158
+    records:
+    - rule.assistance
+    - rule.clocks
+    - reference.foundations-1-examples
+  '2':
+    title: Action economy
+    source_line: 172
+    records:
+    - reference.foundations-2-examples
+    - rule.initiative
+    - rule.activations
+    - rule.zones
+    - rule.stealth-detection
+  '2.1':
+    title: Open a conflict
+    source_line: 174
+    records:
+    - rule.initiative
+    - reference.foundations-2-examples
+  '2.2':
+    title: Activate characters
+    source_line: 180
+    records:
+    - rule.initiative
+    - rule.activations
+    - reference.foundations-2-examples
+  '2.3':
+    title: Take an activation
+    source_line: 188
+    records:
+    - rule.activations
+    - reference.foundations-2-examples
+  '2.4':
+    title: Navigate zones
+    source_line: 198
+    records:
+    - rule.zones
+    - rule.stealth-detection
+    - reference.foundations-2-examples
+  '3':
+    title: Combat and survival
+    source_line: 216
+    records:
+    - reference.foundations-3-examples
+    - rule.attacks
+    - rule.defense-thresholds
+    - rule.called-shots
+    - rule.grappling
+    - rule.restraint
+    - rule.stealth-detection
+    - rule.injuries
+    - rule.breaking-points
+    - rule.recovery
+    - rule.conditions
+    - rule.saving-throws
+    - rule.foundation-14-1-competence
+    - rule.foundation-14-2-categories-and-baselines
+  '3.1':
+    title: Resolve an attack
+    source_line: 218
+    records:
+    - rule.attacks
+    - rule.defense-thresholds
+    - rule.called-shots
+    - rule.grappling
+    - rule.restraint
+    - rule.stealth-detection
+    - reference.foundations-3-examples
+  '3.2':
+    title: Record injuries
+    source_line: 281
+    records:
+    - rule.injuries
+    - reference.foundations-3-examples
+  '3.3':
+    title: Reach a breaking point
+    source_line: 292
+    records:
+    - rule.breaking-points
+    - reference.foundations-3-examples
+  '3.4':
+    title: Reach Wound capacity
+    source_line: 304
+    records:
+    - rule.breaking-points
+    - reference.foundations-3-examples
+  '3.5':
+    title: Recover functional capacity
+    source_line: 320
+    records:
+    - rule.recovery
+    - reference.foundations-3-examples
+  '3.6':
+    title: Conditions and saving throws
+    source_line: 349
+    records:
+    - rule.conditions
+    - rule.saving-throws
+    - reference.foundations-3-examples
+  '3.7':
+    title: Run NPCs
+    source_line: 381
+    records:
+    - rule.foundation-14-1-competence
+    - rule.foundation-14-2-categories-and-baselines
+    - rule.injuries
+    - reference.foundations-3-examples
+  '4':
+    title: Resource tiers, Plot Points and Threat
+    source_line: 391
+    records:
+    - rule.heroic-tiers
+    - reference.foundations-4-examples
+    - rule.plot-points
+    - rule.advantages
+    - rule.threat
+  '4.1':
+    title: Earn and share PP
+    source_line: 402
+    records:
+    - rule.plot-points
+    - reference.foundations-4-examples
+  '4.2':
+    title: Change the situation
+    source_line: 416
+    records:
+    - rule.advantages
+    - reference.foundations-4-examples
+  '4.3':
+    title: Public Threat
+    source_line: 446
+    records:
+    - rule.threat
+    - reference.foundations-4-examples
+  '5':
+    title: Reactions and hazards
+    source_line: 482
+    records:
+    - reference.foundations-5-examples
+    - rule.reactions
+    - rule.hazards
+    - rule.collisions
+  '5.1':
+    title: Choose the roll
+    source_line: 484
+    records:
+    - rule.reactions
+    - reference.foundations-5-examples
+  '5.2':
+    title: Build the danger
+    source_line: 496
+    records:
+    - rule.hazards
+    - rule.collisions
+    - reference.foundations-5-examples
+  '6':
+    title: Equipment
+    source_line: 535
+    records:
+    - reference.mission-equipment-and-protection-examples
+    - rule.equipment-access
+    - rule.requisition
+    - rule.artifact-interference
+    - rule.weapon-use
+    - rule.protection
+    - rule.purchasing-power
+    - rule.technology-primer
+    - rule.equipment-damage
+    - rule.granted-weapon-stunts
+    - rule.explosives
+    - explosive.explosive-emp-grenade
+    - rule.consumables-and-division-12
+  '6.1':
+    title: Carrying and requisition
+    source_line: 539
+    records:
+    - rule.equipment-access
+    - rule.requisition
+    - reference.mission-equipment-and-protection-examples
+  '6.2':
+    title: Artifacts
+    source_line: 545
+    records:
+    - rule.artifact-interference
+    - reference.mission-equipment-and-protection-examples
+  '6.3':
+    title: Weapons, range and protection
+    source_line: 560
+    records:
+    - rule.weapon-use
+    - rule.protection
+    - reference.mission-equipment-and-protection-examples
+  '6.4':
+    title: Availability and mission preparation
+    source_line: 575
+    records:
+    - rule.equipment-access
+    - reference.mission-equipment-and-protection-examples
+  '6.5':
+    title: Personal purchasing power
+    source_line: 596
+    records:
+    - rule.purchasing-power
+    - reference.mission-equipment-and-protection-examples
+  '6.6':
+    title: Technology primer
+    source_line: 612
+    records:
+    - rule.technology-primer
+    - rule.equipment-access
+    - reference.mission-equipment-and-protection-examples
+  '6.7':
+    title: Personal equipment damage
+    source_line: 640
+    records:
+    - rule.equipment-damage
+    - reference.mission-equipment-and-protection-examples
+  '6.8':
+    title: Weapons and keywords
+    source_line: 646
+    records:
+    - rule.weapon-use
+    - reference.mission-equipment-and-protection-examples
+  '6.9':
+    title: Granted weapon Stunts
+    source_line: 706
+    records:
+    - rule.granted-weapon-stunts
+    - reference.mission-equipment-and-protection-examples
+  '6.10':
+    title: Explosives
+    source_line: 727
+    records:
+    - rule.explosives
+    - reference.mission-equipment-and-protection-examples
+    - explosive.explosive-emp-grenade
+  '6.11':
+    title: Armor, personal shields and environmental protection
+    source_line: 759
+    records:
+    - rule.protection
+    - reference.mission-equipment-and-protection-examples
+  '6.12':
+    title: Consumables and Division 12
+    source_line: 786
+    records:
+    - rule.consumables-and-division-12
+    - rule.requisition
+    - reference.mission-equipment-and-protection-examples
+  '7':
+    title: Vessels and scale
+    source_line: 850
+    records:
+    - rule.foundation-7-1-determine-what-can-be-harmed
+    - rule.foundation-7-2-starframes-and-stations
+    - rule.foundation-7-3-crew-and-movement
+    - rule.foundation-7-4-fire-a-salvo
+    - rule.foundation-7-5-shields-hull-and-power
+    - rule.foundation-7-6-zero-hull
+    - rule.foundation-7-7-recovery
+    - rule.foundation-7-8-advancement-and-replacement
+  '7.1':
+    title: Determine what can be harmed
+    source_line: 852
+    records:
+    - rule.foundation-7-1-determine-what-can-be-harmed
+  '7.2':
+    title: Starframes and stations
+    source_line: 874
+    records:
+    - rule.foundation-7-2-starframes-and-stations
+  '7.3':
+    title: Crew and movement
+    source_line: 900
+    records:
+    - rule.foundation-7-3-crew-and-movement
+  '7.4':
+    title: Fire a salvo
+    source_line: 936
+    records:
+    - rule.foundation-7-4-fire-a-salvo
+  '7.5':
+    title: Shields, Hull and power
+    source_line: 959
+    records:
+    - rule.foundation-7-5-shields-hull-and-power
+  '7.6':
+    title: Zero Hull
+    source_line: 971
+    records:
+    - rule.foundation-7-6-zero-hull
+  '7.7':
+    title: Recovery
+    source_line: 999
+    records:
+    - rule.foundation-7-7-recovery
+  '7.8':
+    title: Advancement and replacement
+    source_line: 1024
+    records:
+    - rule.foundation-7-8-advancement-and-replacement
+  '8':
+    title: Attributes and advancement costs
+    source_line: 1077
+    records:
+    - rule.foundation-8-1-build-a-hero
+    - rule.foundation-8-2-price-every-step
+    - rule.foundation-8-2-price-every-step#retraining
+  '8.1':
+    title: Build a character
+    source_line: 1079
+    records:
+    - rule.foundation-8-1-build-a-hero
+  '8.2':
+    title: Price every step
+    source_line: 1097
+    records:
+    - rule.foundation-8-2-price-every-step
+  '8.3':
+    title: Retraining and character corrections
+    source_line: 1115
+    records:
+    - rule.foundation-8-2-price-every-step#retraining
+  '9':
+    title: Skills and Specialties
+    source_line: 1119
+    records:
+    - rule.foundation-9-1-training-and-scope
+    - rule.foundation-9-2-general-skill-catalog
+    - reference.skills-and-specialties-catalog-guide
+    - rule.foundation-9-3-professional-qualifications
+    - reference.professional-qualification-catalog-guide
+  '9.1':
+    title: Training and scope
+    source_line: 1121
+    records:
+    - rule.foundation-9-1-training-and-scope
+  '9.2':
+    title: General Skill catalog
+    source_line: 1145
+    records:
+    - rule.foundation-9-2-general-skill-catalog
+    - reference.skills-and-specialties-catalog-guide
+  '9.3':
+    title: Professional Qualifications
+    source_line: 1151
+    records:
+    - rule.foundation-9-3-professional-qualifications
+    - reference.professional-qualification-catalog-guide
+  '10':
+    title: Assets and Complications
+    source_line: 1163
+    records:
+    - rule.chapter-10-overview
+    - reference.trait-profile-index
+    - rule.foundation-10-1-acquisition-and-availability
+    - rule.foundation-10-2-actions-and-initiative
+    - rule.foundation-10-3-personal-movement
+    - rule.foundation-10-4-healing-and-recovery
+    - rule.foundation-10-5-durability-and-damage
+    - rule.foundation-10-6-plot-points-and-exertion
+    - rule.foundation-10-7-luck-and-destiny
+    - rule.foundation-10-8-physiological-complications
+    - rule.foundation-10-9-personal-resources
+    - rule.foundation-10-10-klutz-and-traumatic-responses
+    - rule.foundation-10-11-checkpoint-and-open-work
+  '10.1':
+    title: Acquisition and availability
+    source_line: 1167
+    records:
+    - rule.foundation-10-1-acquisition-and-availability
+  '10.2':
+    title: Actions and initiative
+    source_line: 1244
+    records:
+    - rule.foundation-10-2-actions-and-initiative
+  '10.3':
+    title: Personal movement
+    source_line: 1259
+    records:
+    - rule.foundation-10-3-personal-movement
+  '10.4':
+    title: Healing and recovery
+    source_line: 1274
+    records:
+    - rule.foundation-10-4-healing-and-recovery
+  '10.5':
+    title: Durability and damage
+    source_line: 1285
+    records:
+    - rule.foundation-10-5-durability-and-damage
+  '10.6':
+    title: Plot Points and exertion
+    source_line: 1304
+    records:
+    - rule.foundation-10-6-plot-points-and-exertion
+  '10.7':
+    title: Luck and destiny
+    source_line: 1320
+    records:
+    - rule.foundation-10-7-luck-and-destiny
+  '10.8':
+    title: Physiological Complications
+    source_line: 1338
+    records:
+    - rule.foundation-10-8-physiological-complications
+  '10.9':
+    title: Personal resources
+    source_line: 1353
+    records:
+    - rule.foundation-10-9-personal-resources
+  '10.10':
+    title: Klutz and Traumatic Responses
+    source_line: 1361
+    records:
+    - rule.foundation-10-10-klutz-and-traumatic-responses
+  '10.11':
+    title: Checkpoint and open work
+    source_line: 1376
+    records:
+    - rule.foundation-10-11-checkpoint-and-open-work
+  '11':
+    title: Stunts
+    source_line: 1388
+    records:
+    - rule.foundation-11-1-access-and-spending
+    - rule.foundation-11-2-conditions-and-durations
+    - rule.foundation-11-3-reading-the-catalog
+    - rule.foundation-11-4-playtest-checks
+  '11.1':
+    title: Access and spending
+    source_line: 1390
+    records:
+    - rule.foundation-11-1-access-and-spending
+  '11.2':
+    title: Conditions and durations
+    source_line: 1408
+    records:
+    - rule.foundation-11-2-conditions-and-durations
+  '11.3':
+    title: Reading the catalog
+    source_line: 1425
+    records:
+    - rule.foundation-11-3-reading-the-catalog
+  '11.4':
+    title: Playtest checks
+    source_line: 1624
+    records:
+    - rule.foundation-11-4-playtest-checks
+  '12':
+    title: Character creation and species
+    source_line: 1630
+    records:
+    - rule.foundation-12-1-starting-ap
+    - rule.foundation-12-2-package-design-advanced-guidance-for-creating-species
+    - rule.foundation-12-3-mixed-ancestry-optional-advanced-rule
+    - rule.foundation-12-4-species-ledger
+    - rule.foundation-12-5-shared-expressions-and-cultural-choices
+    - rule.foundation-12-6-profiles-and-options
+    - rule.foundation-12-7-granted-stunts-from-traits
+    - rule.foundation-12-8-balance-checks-and-next-work
+    - rule.foundation-12-8a-artificial-persons-advanced-options
+    - rule.foundation-12-8b-supplemental-traits
+    - rule.foundation-12-9-optional-training-and-archetypes
+    - reference.archetype-and-specialized-training-guide
+    - rule.foundation-12-10-starfleet-organization
+    - rule.foundation-12-11-rank-authority-and-permanent-command
+  '12.1':
+    title: Starting AP
+    source_line: 1632
+    records:
+    - rule.foundation-12-1-starting-ap
+  '12.2':
+    title: Package design · Advanced guidance for creating species
+    source_line: 1638
+    records:
+    - rule.foundation-12-2-package-design-advanced-guidance-for-creating-species
+  '12.3':
+    title: Mixed ancestry · Optional advanced rule
+    source_line: 1660
+    records:
+    - rule.foundation-12-3-mixed-ancestry-optional-advanced-rule
+  '12.4':
+    title: Species ledger
+    source_line: 1681
+    records:
+    - rule.foundation-12-4-species-ledger
+  '12.5':
+    title: Shared expressions and cultural choices
+    source_line: 1708
+    records:
+    - rule.foundation-12-5-shared-expressions-and-cultural-choices
+  '12.6':
+    title: Profiles and options
+    source_line: 1757
+    records:
+    - rule.foundation-12-6-profiles-and-options
+  '12.7':
+    title: Granted Stunts from Traits
+    source_line: 1801
+    records:
+    - rule.foundation-12-7-granted-stunts-from-traits
+  '12.8':
+    title: Balance checks and next work
+    source_line: 1828
+    records:
+    - rule.foundation-12-8-balance-checks-and-next-work
+  12.8a:
+    title: Artificial persons · Advanced options
+    source_line: 1840
+    records:
+    - rule.foundation-12-8a-artificial-persons-advanced-options
+  12.8b:
+    title: Supplemental Traits
+    source_line: 1902
+    records:
+    - rule.foundation-12-8b-supplemental-traits
+  '12.9':
+    title: Optional training and archetypes
+    source_line: 1933
+    records:
+    - rule.foundation-12-9-optional-training-and-archetypes
+    - reference.archetype-and-specialized-training-guide
+  '12.10':
+    title: Starfleet organization
+    source_line: 2015
+    records:
+    - rule.foundation-12-10-starfleet-organization
+  '12.11':
+    title: Rank, authority and permanent command
+    source_line: 2029
+    records:
+    - rule.foundation-12-11-rank-authority-and-permanent-command
+  '13':
+    title: Advancement
+    source_line: 2053
+    records:
+    - rule.chapter-13-overview
+    - rule.foundation-13-1-encounter-awards
+    - rule.foundation-13-2-session-recognition
+    - rule.foundation-13-3-ship-awards
+  '13.1':
+    title: Encounter awards
+    source_line: 2059
+    records:
+    - rule.foundation-13-1-encounter-awards
+  '13.2':
+    title: Session recognition
+    source_line: 2071
+    records:
+    - rule.foundation-13-2-session-recognition
+  '13.3':
+    title: Ship awards
+    source_line: 2092
+    records:
+    - rule.foundation-13-3-ship-awards
+  '14':
+    title: NPCs and other NPCs
+    source_line: 2106
+    records:
+    - reference.personal-bestiary-guide
+    - rule.foundation-14-1-competence
+    - rule.foundation-14-2-categories-and-baselines
+    - rule.foundation-14-3-minion-squads-and-squadrons
+    - rule.foundation-14-4-solos
+    - rule.foundation-14-5-abilities
+    - rule.foundation-14-6-adjusting-an-opponent
+    - rule.foundation-14-7-choosing-opposition
+    - rule.foundation-14-8-adversary-vessels
+    - rule.foundation-14-9-example-vessel-abilities
+  '14.1':
+    title: Competence
+    source_line: 2108
+    records:
+    - rule.foundation-14-1-competence
+  '14.2':
+    title: Categories and baselines
+    source_line: 2126
+    records:
+    - rule.foundation-14-2-categories-and-baselines
+  '14.3':
+    title: Minion squads and squadrons
+    source_line: 2150
+    records:
+    - rule.foundation-14-3-minion-squads-and-squadrons
+  '14.4':
+    title: Solos
+    source_line: 2164
+    records:
+    - rule.foundation-14-4-solos
+  '14.5':
+    title: Abilities
+    source_line: 2170
+    records:
+    - rule.foundation-14-5-abilities
+  '14.6':
+    title: Adjusting an opponent
+    source_line: 2183
+    records:
+    - rule.foundation-14-6-adjusting-an-opponent
+  '14.7':
+    title: Choosing opposition
+    source_line: 2197
+    records:
+    - rule.foundation-14-7-choosing-opposition
+  '14.8':
+    title: NPC vessels
+    source_line: 2218
+    records:
+    - rule.foundation-14-8-adversary-vessels
+  '14.9':
+    title: Example vessel abilities
+    source_line: 2234
+    records:
+    - rule.foundation-14-9-example-vessel-abilities
+  '15':
+    title: Artifacts, Special Collections and Division 12
+    source_line: 2268
+    records:
+    - rule.chapter-15-overview
+    - rule.foundation-15-1-the-mandate
+    - rule.foundation-15-2-what-makes-an-artifact
+    - rule.foundation-15-3-running-artifacts
+    - rule.foundation-15-4-special-collections
+    - rule.foundation-15-5-historical-succession
+    - rule.foundation-15-6-the-principal-facility-and-satellite-sites
+    - rule.foundation-15-7-selected-holdings
+  '15.1':
+    title: The mandate
+    source_line: 2272
+    records:
+    - rule.foundation-15-1-the-mandate
+  '15.2':
+    title: What makes an artifact?
+    source_line: 2278
+    records:
+    - rule.foundation-15-2-what-makes-an-artifact
+  '15.3':
+    title: Running artifacts
+    source_line: 2301
+    records:
+    - rule.foundation-15-3-running-artifacts
+  '15.4':
+    title: Special Collections
+    source_line: 2317
+    records:
+    - rule.foundation-15-4-special-collections
+  '15.5':
+    title: Historical succession
+    source_line: 2359
+    records:
+    - rule.foundation-15-5-historical-succession
+  '15.6':
+    title: The principal facility and satellite sites
+    source_line: 2379
+    records:
+    - rule.foundation-15-6-the-principal-facility-and-satellite-sites
+  '15.7':
+    title: Selected holdings
+    source_line: 2387
+    records:
+    - rule.foundation-15-7-selected-holdings
+  '16':
+    title: Technological interaction
+    source_line: 2447
+    records:
+    - rule.chapter-16-overview
+    - rule.foundation-16-1-replication
+    - rule.foundation-16-2-transporters-and-anomalous-effects
+    - rule.foundation-16-3-sensors-scanners-and-interference
+    - rule.foundation-16-4-force-fields
+    - rule.foundation-16-5-computer-systems
+    - rule.foundation-16-6-scientific-improvisation
+    - rule.foundation-16-7-technological-adaptation
+    - rule.foundation-16-8-borg-assimilation
+    - rule.foundation-16-9-synthetic-life-forms
+  '16.1':
+    title: Replication
+    source_line: 2453
+    records:
+    - rule.foundation-16-1-replication
+  '16.2':
+    title: Transporters and anomalous effects
+    source_line: 2459
+    records:
+    - rule.foundation-16-2-transporters-and-anomalous-effects
+  '16.3':
+    title: Sensors, scanners and interference
+    source_line: 2497
+    records:
+    - rule.foundation-16-3-sensors-scanners-and-interference
+  '16.4':
+    title: Force fields
+    source_line: 2535
+    records:
+    - rule.foundation-16-4-force-fields
+  '16.5':
+    title: Computer systems
+    source_line: 2539
+    records:
+    - rule.foundation-16-5-computer-systems
+  '16.6':
+    title: Scientific improvisation
+    source_line: 2555
+    records:
+    - rule.foundation-16-6-scientific-improvisation
+  '16.7':
+    title: Technological adaptation
+    source_line: 2563
+    records:
+    - rule.foundation-16-7-technological-adaptation
+  '16.8':
+    title: Borg assimilation
+    source_line: 2587
+    records:
+    - rule.foundation-16-8-borg-assimilation
+  '16.9':
+    title: Synthetic life forms
+    source_line: 2607
+    records:
+    - rule.foundation-16-9-synthetic-life-forms
+  '17':
+    title: Social encounters
+    source_line: 2625
+    records:
+    - rule.foundation-17-1-choose-the-approach
+    - rule.foundation-17-2-social-combat
+    - rule.foundation-17-3-negotiation
+    - rule.foundation-17-4-offers
+  '17.1':
+    title: Choose the approach
+    source_line: 2627
+    records:
+    - rule.foundation-17-1-choose-the-approach
+  '17.2':
+    title: Social combat
+    source_line: 2635
+    records:
+    - rule.foundation-17-2-social-combat
+  '17.3':
+    title: Negotiation
+    source_line: 2650
+    records:
+    - rule.foundation-17-3-negotiation
+  '17.4':
+    title: Offers
+    source_line: 2667
+    records:
+    - rule.foundation-17-4-offers
+  '18':
+    title: Investigation and exploration
+    source_line: 2686
+    records:
+    - rule.foundation-18-1-choose-a-model-for-each-mystery
+    - rule.foundation-18-2-clue-clock
+    - rule.foundation-18-3-test-a-hypothesis
+    - rule.foundation-18-4-new-evidence-and-revised-hypotheses
+    - rule.foundation-18-5-final-attempts-and-catastrophic-discovery
+    - rule.foundation-18-6-player-created-clues
+    - rule.foundation-18-7-experiments-and-exploration
+  '18.1':
+    title: Choose a model for each mystery
+    source_line: 2688
+    records:
+    - rule.foundation-18-1-choose-a-model-for-each-mystery
+  '18.2':
+    title: Clue clock
+    source_line: 2696
+    records:
+    - rule.foundation-18-2-clue-clock
+  '18.3':
+    title: Test a hypothesis
+    source_line: 2704
+    records:
+    - rule.foundation-18-3-test-a-hypothesis
+  '18.4':
+    title: New evidence and revised hypotheses
+    source_line: 2725
+    records:
+    - rule.foundation-18-4-new-evidence-and-revised-hypotheses
+  '18.5':
+    title: Final attempts and catastrophic discovery
+    source_line: 2733
+    records:
+    - rule.foundation-18-5-final-attempts-and-catastrophic-discovery
+  '18.6':
+    title: Player-created clues
+    source_line: 2739
+    records:
+    - rule.foundation-18-6-player-created-clues
+  '18.7':
+    title: Experiments and exploration
+    source_line: 2752
+    records:
+    - rule.foundation-18-7-experiments-and-exploration
+  '19':
+    title: Starframe construction and reference vessels
+    source_line: 2758
+    records:
+    - rule.chapter-19-overview
+    - reference.starframe-catalog-guide
+    - rule.foundation-19-1-size-and-durability
+    - rule.foundation-19-2-fixed-attributes
+    - rule.foundation-19-3-systems-and-facilities
+    - rule.foundation-19-4-weapons
+    - rule.foundation-19-5-inherent-starframe-traits
+    - rule.foundation-19-6-stations-and-layout
+    - rule.foundation-19-7-using-reference-configurations
+    - rule.foundation-19-8-calibration-notes-for-the-gm
+    - rule.foundation-19-9-exceptional-system-assets
+  '19.1':
+    title: Size and durability
+    source_line: 2762
+    records:
+    - rule.foundation-19-1-size-and-durability
+  '19.2':
+    title: Fixed attributes
+    source_line: 2777
+    records:
+    - rule.foundation-19-2-fixed-attributes
+  '19.3':
+    title: Systems and facilities
+    source_line: 2794
+    records:
+    - rule.foundation-19-3-systems-and-facilities
+  '19.4':
+    title: Weapons
+    source_line: 2853
+    records:
+    - rule.foundation-19-4-weapons
+  '19.5':
+    title: Inherent starframe traits
+    source_line: 2874
+    records:
+    - rule.foundation-19-5-inherent-starframe-traits
+  '19.6':
+    title: Stations and layout
+    source_line: 2961
+    records:
+    - rule.foundation-19-6-stations-and-layout
+  '19.7':
+    title: Using reference configurations
+    source_line: 2965
+    records:
+    - rule.foundation-19-7-using-reference-configurations
+  '19.8':
+    title: Calibration notes for the GM
+    source_line: 2971
+    records:
+    - rule.foundation-19-8-calibration-notes-for-the-gm
+  '19.9':
+    title: Exceptional System Assets
+    source_line: 2986
+    records:
+    - rule.foundation-19-9-exceptional-system-assets

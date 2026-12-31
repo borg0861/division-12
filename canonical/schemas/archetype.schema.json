@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "type": {
+      "const": "archetype"
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "ap": {
+          "type": "integer"
+        },
+        "after_academy": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        },
+        "qualification_path": {
+          "type": "string"
+        },
+        "investments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "skill",
+              "rating",
+              "specialties"
+            ],
+            "properties": {
+              "skill": {
+                "type": "string"
+              },
+              "rating": {
+                "pattern": "^d(2|4|6|8|10|12)$",
+                "type": "string"
+              },
+              "specialties": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "rating"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "rating": {
+                      "type": "string",
+                      "pattern": "^d(8|10|12)$"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "ap",
+        "after_academy",
+        "qualification_path",
+        "investments"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "stats"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "package_type": {
+            "const": "specialized-training"
+          }
+        },
+        "required": [
+          "package_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "stats": {
+            "required": [
+              "investments"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

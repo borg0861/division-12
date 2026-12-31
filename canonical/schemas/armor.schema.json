@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "type": {
+      "const": "armor"
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "threshold_bonus": {
+          "type": "integer"
+        },
+        "restricted": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "threshold_bonus",
+        "restricted"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "stats"
+  ]
+}

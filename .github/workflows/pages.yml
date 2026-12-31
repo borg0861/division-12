@@ -1,0 +1,46 @@
+name: Deploy Pages
+on:
+  workflow_dispatch:
+    inputs:
+      approved:
+        description: "Owner approves publication and credits"
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && inputs.approved == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
+      - run: pip install -r requirements.txt
+      - run: python canonical/validation/validate-ruleset.py --public-source
+      - run: python canonical/scripts/export_ruleset.py --output build/export
+      - run: python site/build.py --export build/export --output build/site
+      - run: python site/check.py --export build/export --site build/site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && inputs.approved == true
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

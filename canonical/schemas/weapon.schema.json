@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "stats": {
+      "type": "object",
+      "properties": {
+        "basic_damage": {
+          "type": "integer"
+        },
+        "trained_damage": {
+          "type": "integer"
+        },
+        "range_zones": {
+          "type": "integer"
+        },
+        "damage_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "granted_stunts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "basic_damage",
+        "trained_damage",
+        "range_zones",
+        "damage_types",
+        "keywords",
+        "granted_stunts"
+      ]
+    }
+  },
+  "required": [
+    "stats"
+  ]
+}

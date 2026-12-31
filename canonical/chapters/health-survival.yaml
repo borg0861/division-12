@@ -1,0 +1,8 @@
+id: chapter.health-survival
+title: Health and Survival
+contents:
+- rule.injuries
+- rule.breaking-points
+- rule.recovery
+- rule.conditions
+- rule.saving-throws

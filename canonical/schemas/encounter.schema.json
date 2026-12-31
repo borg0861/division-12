@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "type",
+    "stats"
+  ],
+  "properties": {
+    "type": {
+      "const": "encounter"
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "clock_segments",
+        "rule_refs"
+      ],
+      "properties": {
+        "clock_segments": {
+          "enum": [
+            3,
+            5,
+            7
+          ]
+        },
+        "rule_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^rule\\."
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

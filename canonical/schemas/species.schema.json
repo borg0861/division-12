@@ -1,0 +1,516 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "stats": {
+      "type": "object",
+      "properties": {
+        "attributes": {
+          "type": "object",
+          "required": [
+            "agility",
+            "strength",
+            "vitality",
+            "alertness",
+            "intelligence",
+            "willpower"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "agility": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "minimum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                },
+                "maximum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12",
+                    "d12+d2",
+                    "d12+d4",
+                    "d12+d6",
+                    "d12+d8",
+                    "d12+d10",
+                    "2d12"
+                  ]
+                }
+              }
+            },
+            "strength": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "minimum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                },
+                "maximum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12",
+                    "d12+d2",
+                    "d12+d4",
+                    "d12+d6",
+                    "d12+d8",
+                    "d12+d10",
+                    "2d12"
+                  ]
+                }
+              }
+            },
+            "vitality": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "minimum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                },
+                "maximum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12",
+                    "d12+d2",
+                    "d12+d4",
+                    "d12+d6",
+                    "d12+d8",
+                    "d12+d10",
+                    "2d12"
+                  ]
+                }
+              }
+            },
+            "alertness": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "minimum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                },
+                "maximum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12",
+                    "d12+d2",
+                    "d12+d4",
+                    "d12+d6",
+                    "d12+d8",
+                    "d12+d10",
+                    "2d12"
+                  ]
+                }
+              }
+            },
+            "intelligence": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "minimum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                },
+                "maximum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12",
+                    "d12+d2",
+                    "d12+d4",
+                    "d12+d6",
+                    "d12+d8",
+                    "d12+d10",
+                    "2d12"
+                  ]
+                }
+              }
+            },
+            "willpower": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "minimum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                },
+                "maximum": {
+                  "enum": [
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12",
+                    "d12+d2",
+                    "d12+d4",
+                    "d12+d6",
+                    "d12+d8",
+                    "d12+d10",
+                    "2d12"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "package_ap": {
+          "type": "integer"
+        },
+        "base": {
+          "const": "species.trill"
+        },
+        "included_traits": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "rating"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rating": {
+                "enum": [
+                  "d2",
+                  "d4",
+                  "d6",
+                  "d8",
+                  "d10",
+                  "d12"
+                ]
+              },
+              "trait_ref": {
+                "type": "string",
+                "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "parameters": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "variable_required_traits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "ratings"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "ratings": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "d2",
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                }
+              },
+              "trait_ref": {
+                "type": "string",
+                "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "parameters": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "optional_rated_traits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "ratings"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "ratings": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "d2",
+                    "d4",
+                    "d6",
+                    "d8",
+                    "d10",
+                    "d12"
+                  ]
+                }
+              },
+              "trait_ref": {
+                "type": "string",
+                "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "parameters": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "granted_stunts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "trait",
+              "minimum",
+              "stunt"
+            ],
+            "properties": {
+              "trait": {
+                "type": "string"
+              },
+              "minimum": {
+                "type": "string"
+              },
+              "stunt": {
+                "type": "string"
+              },
+              "restriction": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "mixed_ancestry_eligible": {
+          "type": "boolean"
+        },
+        "additional_traits": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "trait_ref"
+            ],
+            "properties": {
+              "trait_ref": {
+                "type": "string",
+                "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "parameters": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "learned_traits": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "trait_ref"
+            ],
+            "properties": {
+              "trait_ref": {
+                "type": "string",
+                "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "parameters": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "recommended_traits": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "trait_ref"
+            ],
+            "properties": {
+              "trait_ref": {
+                "type": "string",
+                "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "parameters": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[a-z][a-z0-9_]*$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "recommended_skills": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "skill_ref"
+            ],
+            "properties": {
+              "skill_ref": {
+                "type": "string",
+                "pattern": "^skill\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "specialties": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "attributes",
+            "included_traits"
+          ]
+        },
+        {
+          "required": [
+            "base"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "stats"
+  ]
+}

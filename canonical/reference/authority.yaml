@@ -1,0 +1,361 @@
+schema_version: 1
+migration_phase: 6
+cutover_authorized: true
+governing_source: reference/content-index.json
+precedence_policy:
+- The indexed modular record collection is the sole governing ruleset. Resolve canonical IDs through the content index; use the ownership manifest to distinguish authored definitions, shared rules, generated views and reference context.
+- Shared procedures govern their scope; specific profile effects and explicit exceptions apply where stated. Do not infer overrides from examples, summaries, navigation or historical sources.
+- The integrated Foundations, companion catalogs, prior decision logs and archived snapshots are frozen migration evidence. They may explain provenance but never override a current canonical record or enact a missing rule.
+- When two applicable canonical rules genuinely conflict, flag the conflict for user resolution unless an explicit approved supersession resolves it. Trial or Provisional labeling alone does not invalidate an adopted playtest rule.
+- Record approved changes in the owning modular records and update dependent views, references and regression expectations. Development Register proposals, historical examples and generated publications do not enact rules.
+- Preserve explicitly optional mechanics and deferred decisions. Do not introduce new mechanics or silently resolve conflicts during maintenance.
+catalog_navigation:
+  assets_and_complications: reference.trait-profile-index
+  skills_and_specialties: reference.skills-and-specialties-catalog-guide
+  qualifications: reference.professional-qualification-catalog-guide
+  professional_archetypes: reference.archetype-and-specialized-training-guide
+  personal_bestiary: reference.personal-bestiary-guide
+  starframes: reference.starframe-catalog-guide
+legacy_link_map:
+  libfile_9aaccdd6e7bc81918ec26028179833bb: reference.trait-profile-index
+  libfile_4c7e1ddfcc5c81918a20e7b59e8af145: reference.archetype-and-specialized-training-guide
+  libfile_f1b3a20a37848191a2e9e733552f7ad9: reference.starframe-catalog-guide
+  libfile_d3573b3cd3d08191980ab9c35a947e8c: reference.skills-and-specialties-catalog-guide
+  libfile_2437cae724408191a089d36e3e0d78c3: reference.getting-started
+  libfile_d1b18a8a48b08191b820145baec097a4: reference.getting-started
+  libfile_26f1dbd72114819193265711c8357340: reference.personal-bestiary-guide
+sources:
+- path: reference/foundations-source.md
+  role: historical-foundations
+  sha256: 3d4caec98e5a6ba0301029c3dd68ede073ea20c14632f5da7b9bb68a6280d925
+  library_file_id: libfile_2437cae724408191a089d36e3e0d78c3
+  library_revision: 152
+  authoritative: false
+- path: reference/Star-Trek-Personal-Bestiary.md
+  role: historical-catalog-source
+  sha256: 2380710912816d9aede054c302ccca243b109d6f5a181f96a55b198161ad6d32
+  library_file_id: libfile_26f1dbd72114819193265711c8357340
+  library_revision: 5
+  authoritative: false
+- path: reference/Star-Trek-Professional-Archetypes.md
+  role: historical-catalog-source
+  sha256: a10106655150e927fcb93c9d2f7a2d5f36a3b4c1d8a2c134c426087d17c5ee14
+  library_file_id: libfile_4c7e1ddfcc5c81918a20e7b59e8af145
+  library_revision: 3
+  authoritative: false
+- path: reference/Star-Trek-Skills-and-Specialties.md
+  role: historical-catalog-source
+  sha256: 6128c5c637a866476a5aac904f1bf6f1744be23e772f4bfdc3ce67c0725b4de8
+  library_file_id: libfile_d3573b3cd3d08191980ab9c35a947e8c
+  library_revision: 15
+  authoritative: false
+- path: reference/Star-Trek-Starframe-Catalog.md
+  role: historical-catalog-source
+  sha256: 091367b5a6552eae3ddb7d5e7060a5ad5cd6c146b1766e32773926a02fecff71
+  library_file_id: libfile_f1b3a20a37848191a2e9e733552f7ad9
+  library_revision: 27
+  authoritative: false
+- path: reference/source-snapshots/foundations-current-library-r1.md
+  role: historical-library-snapshot
+  sha256: 2a5fcdc9baa81f8912cce8fcbcb583ad0f27e2d9b7dc1a7dd674c5f8535e9cf0
+  library_file_id: libfile_d1b18a8a48b08191b820145baec097a4
+  library_revision: 1
+  authoritative: false
+- path: reference/source-snapshots/Star-Trek-Assets-and-Complications-library-r6.md
+  role: historical-library-snapshot
+  sha256: 071d9bba44a6a79d87ac5e87da4614a11e98fc3754907eadebbb9d7100368b10
+  library_file_id: libfile_9aaccdd6e7bc81918ec26028179833bb
+  library_revision: 6
+  authoritative: false
+- path: reference/source-snapshots/design-review-decisions-library-r2.md
+  role: historical-library-snapshot
+  sha256: e3fa4a2b9733ae42a9cbb10d4860ad2372498847d53be204a9a50ff1d74ed055
+  library_file_id: libfile_8eecc2e27db881918a94aef1a9c15fd9
+  library_revision: 2
+  authoritative: false
+- path: reference/source-snapshots/design-review-integration-library-r1.md
+  role: historical-library-snapshot
+  sha256: 43a15616cc00dbcaa27600d520ccd287401528e5ed0c5c3706179bbd7bf0302b
+  library_file_id: libfile_6ef29d1ff6b881919a2364932d53d96f
+  library_revision: 1
+  authoritative: false
+- path: reference/source-snapshots/Star-Trek-Development-Register-library-r166.md
+  role: development-register-provenance
+  sha256: d6c9f30a6447dac02ed351646c16f8bf2ad0b6a859d90af023f7f7eba75b87cb
+  library_file_id: libfile_8fc350e69a4881918500ab54f432211f
+  library_revision: 166
+  authoritative: false
+- path: reference/foundations-current.md
+  role: historical-integrated-foundations
+  sha256: 1d8daf117dab9b8e85f0e456025300254a102781a4fc696c02b76ca4dd88d574
+  authoritative: false
+- path: reference/design-review-decisions.md
+  role: historical-approved-decisions
+  sha256: 2ddf0f0c118c7f3515df2912d5502c0803f2757da25465fd7b0bb739bfdbfec0
+  authoritative: false
+- path: reference/design-review-integration.md
+  role: integration-evidence
+  sha256: a92bd738f434b63de1093cc9c6d18b7484f36447c509c5eefa1df094a719824b
+  authoritative: false
+- path: reference/Star-Trek-Assets-and-Complications.md
+  role: historical-integrated-catalog-source
+  sha256: b0024c77c6166d7a5c1415131312211fe5e2ccad029377fa3e983ebbdbd151e4
+  authoritative: false
+- path: reference/trait-independence-pass-1.md
+  role: trait-reconciliation-evidence
+  sha256: 9719b473c9d2b6ed0521d3c161575cbb4300f976fe29d121fb1c1eb25186a3a3
+  authoritative: false
+- path: reference/trait-independence-pass-2.md
+  role: trait-reconciliation-evidence
+  sha256: e13a353c7306692b4bb1cd26d2c3512348c7a63c8ba522a4ca44df99c41b4dce
+  authoritative: false
+- path: reference/trait-independence-pass-3.md
+  role: trait-reconciliation-evidence
+  sha256: f797b46dc26b58626b70b9af4929ca7a0926d6bf510ce3cdd5ed457063e426b5
+  authoritative: false
+- path: reference/trait-independence-pass-4.md
+  role: trait-reconciliation-evidence
+  sha256: 1f90825c584fc8010d71a8a5b97a2276a93e78f83f932441ee3be65072249c28
+  authoritative: false
+- path: reference/trait-independence-pass-5.md
+  role: trait-reconciliation-evidence
+  sha256: e4203bc8c460803fe43e2e997edf517c131a539e4d2bd52320955f11d484dcaa
+  authoritative: false
+- path: reference/trait-independence-pass-6.md
+  role: trait-reconciliation-evidence
+  sha256: 4a94b82042897e6e08fa805c551033c7a49b8f1e188b0a015e1522b31aeed69d
+  authoritative: false
+- path: reference/trait-independence-pass-7.md
+  role: trait-reconciliation-evidence
+  sha256: 15dc6e06d270e5826fad642f42b4029721cb4aee48616a880028e25136a710ad
+  authoritative: false
+- path: reference/inherent-weapons-purchase-limit-decision.md
+  role: historical-subsequent-approved-decision
+  sha256: 64441b033e1d7872cd25c5a56d388dae55b20bc51c3f0133e92f0520d2e4ef4e
+  authoritative: false
+approved_design_decisions:
+- decision_ids:
+  - CR-01
+  - CS-03
+  name: NPC opposed tests
+  foundations_sections: §§1.1, 2, 3.1, 14.1
+  supersession: NPCs use normal d20 + Competence and applicable modifiers instead of hero dice pools; retain existing ties and NPC restrictions.
+  record_ids:
+  - rule.action-resolution
+  - rule.initiative
+  - rule.grappling
+  - rule.foundation-14-1-competence
+- decision_ids:
+  - CR-02
+  name: Interrupts
+  foundations_sections: §§2, 11.3
+  supersession: Opposition receives an activation before another interrupt by the same side; includes retained-activation effects; ordinary remaining activations unaffected.
+  record_ids:
+  - rule.initiative
+  - rule.activations
+  - stunt.seize-the-initiative
+  - rule.foundation-11-3-reading-the-catalog
+- decision_ids:
+  - CS-02
+  name: Automatic success and Blaze of Glory
+  foundations_sections: §§1.1, 3.4
+  supersession: Automatic basic success equals modified TN without natural faces or dice rewards; Blaze of Glory allows a roll or automatic success, raising a failed result to TN.
+  record_ids:
+  - rule.action-resolution
+  - rule.breaking-points
+- decision_ids:
+  - CS-01
+  name: Critical treatment
+  foundations_sections: §3.5
+  supersession: Critical success has no inherent professional recovery upgrade; applicable Stunts can improve recovery.
+  record_ids:
+  - rule.recovery
+- decision_ids:
+  - SH-01
+  name: Shields
+  foundations_sections: §19.3
+  supersession: Raise/lower freely on eligible crew activation with working systems, subject to circumstance; never retroactively.
+  record_ids:
+  - rule.foundation-19-3-systems-and-facilities
+  - rule.foundation-7-5-shields-hull-and-power
+- decision_ids:
+  - SH-02
+  name: Staggered Volley
+  foundations_sections: §§7.4, 11.3
+  supersession: Declare later activation and beginning/end arrival; critical timing independent per delayed weapon.
+  record_ids:
+  - rule.foundation-7-4-fire-a-salvo
+  - stunt.staggered-volley
+  - rule.foundation-11-3-reading-the-catalog
+- decision_ids:
+  - CC-01
+  name: Retraining and corrections
+  foundations_sections: §8.3
+  supersession: Approved narrative retraining and corrections permit eligible reallocation without additional AP or separate fee, subject to requirements.
+  record_ids:
+  - rule.foundation-8-2-price-every-step
+  - rule.foundation-12-5-shared-expressions-and-cultural-choices
+- decision_ids:
+  - TR-01
+  name: Attuned to Technology
+  foundations_sections: §10.1
+  supersession: d12+ reduces appropriate portable/component clock interval to one Action without changing segments, Difficulty or requirements.
+  record_ids:
+  - asset.attuned-to-technology
+  - rule.foundation-10-1-acquisition-and-availability
+- decision_ids:
+  - TR-02
+  name: Steady Calm
+  foundations_sections: §10.1
+  supersession: d12+ normally prevents complete surprise and permits initiative contest, not advance warning; extreme circumstances can override.
+  record_ids:
+  - asset.steady-calm
+  - rule.foundation-10-1-acquisition-and-availability
+- decision_ids:
+  - TR-03
+  name: Out for Blood
+  foundations_sections: §10.1
+  supersession: d4/d8 provocation-dependent restraint test, normal rated Disadvantage and distinctness from Anger Issues.
+  record_ids:
+  - complication.out-for-blood
+  - rule.foundation-10-1-acquisition-and-availability
+- decision_ids:
+  - CC-02
+  name: Loyal Companion
+  foundations_sections: §10.1
+  supersession: Available d4/d8/d12 with approved graduated support and independent activation at d12; not a hero/AP pool.
+  record_ids:
+  - asset.loyal-companion
+  - rule.foundation-10-1-acquisition-and-availability
+- decision_ids:
+  - EQ-01
+  name: Artifact interference
+  foundations_sections: §6.2
+  supersession: Zero-cost consequential interference normally once per scene, with GM exceptions as warranted.
+  record_ids:
+  - rule.artifact-interference
+- decision_ids:
+  - EQ-02
+  name: Armor penetration
+  foundations_sections: §6.9
+  supersession: Keep Penetrating Strike and Precise Strike unchanged; prior comparison marked resolved.
+  record_ids:
+  - stunt.penetrating-strike
+  - stunt.precise-strike
+  - rule.granted-weapon-stunts
+- decision_ids:
+  - GM-01
+  name: Player-created clues
+  foundations_sections: §18.6
+  supersession: Preserve original minimum when adding independent clues; existing safeguards remain.
+  record_ids:
+  - rule.foundation-18-6-player-created-clues
+trait_reconciliation:
+- name: Enhanced/Impaired acquisition and test guidance
+  evidence: passes 2–3
+  scope: Distinct purchases, distinct-function coexistence, meaningful limitations, applicable die or trivial narrative task; preserve species rules.
+  record_ids:
+  - rule.foundation-10-1-acquisition-and-availability
+  - asset.enhanced-communication
+  - asset.enhanced-manipulation
+  - asset.enhanced-movement
+  - asset.enhanced-senses
+- name: Inherent Weapons scope
+  evidence: pass 4
+  scope: Distinct forms, GM-approved form and range, ordinary attack procedure. Total purchase cap separately resolved by subsequent approved decision.
+  record_ids:
+  - asset.inherent-weapons
+  - rule.foundation-10-5-durability-and-damage
+- name: Lightning Reflexes
+  evidence: pass 7
+  scope: Initiative and reaction-time tests, not general movement speed.
+  record_ids:
+  - asset.lightning-reflexes
+  - rule.foundation-10-2-actions-and-initiative
+- name: Unnatural Healing
+  evidence: pass 7
+  scope: Reserved recovery can be activated while incapacitated. Ordinary use requires ability to perform agreed activity.
+  record_ids:
+  - asset.unnatural-healing
+  - rule.foundation-10-4-healing-and-recovery
+- name: Addiction
+  evidence: pass 7
+  scope: Rating guidance and social consequences, retaining withdrawal machinery.
+  record_ids:
+  - complication.addiction
+  - rule.foundation-10-8-physiological-complications
+- name: Rival and Memorable
+  evidence: pass 7
+  scope: NPC rated bonus conversion uses full step count once per circumstance.
+  record_ids:
+  - complication.rival
+  - complication.memorable
+- name: Standalone Trait procedures
+  evidence: passes 1–7
+  scope: Integrated profiles and governing procedures replace Classic fallback; older summary catalog and Classic comparison excerpts retained as provenance.
+  record_ids:
+  - reference.trait-profile-index
+  - rule.foundation-10-1-acquisition-and-availability
+  - rule.foundation-10-6-plot-points-and-exertion
+deferred_decisions: []
+input_archive:
+  library_revision: 1
+  sha256: 9bc50bd3febcc620d3ad5fcbeb6f6e2d45c6e4f81d668b134cb84460fcf61766
+  git_commit: 9b36bf919491883b0b10ca23afe1fd8629da01ae
+subsequent_approved_decisions:
+- id: development-166-inherent-weapons-purchase-limit
+  source: reference/source-snapshots/Star-Trek-Development-Register-library-r166.md
+  question: Does the d6 Inherent Weapons limit apply to the damage rating alone or the entire purchase including one- or two-step secondary-effect surcharge?
+  record_ids:
+  - asset.inherent-weapons
+  - rule.foundation-10-5-durability-and-damage
+  decision_source: reference/inherent-weapons-purchase-limit-decision.md
+  decision: The d6 limit applies only to the damage rating, not the total AP purchase including the surcharge.
+  supersedes: Until resolved, use examples costing at most three steps. The surcharge never improves damage.
+- id: vulcan-editorial-pilot-2026-12-30
+  source: editorial/vulcan-pilot-implementation.md
+  question: Vulcan trait progression, recovery, complications, shared adaptations and editorial structure
+  record_ids:
+  - species.vulcan
+  - asset.touch-telepathy
+  - asset.mind-meld
+  - asset.vulcan-resilience
+  - complication.pon-farr
+  - asset.environmental-adaptation
+  - complication.sensory-sensitivity
+  - complication.telepathic-sensitivity
+  - asset.nerve-pinch
+  - asset.katric-transfer
+  - stunt.nerve-pinch
+  - asset.enhanced-senses
+  - rule.foundation-12-5-shared-expressions-and-cultural-choices
+  - rule.foundation-12-7-granted-stunts-from-traits
+  decision_source: editorial/vulcan-pilot-implementation.md
+  decision: Mind Meld permits the specific d6/d8/d10/d12 scope exceptions and always requires touch; resilience replaces ordinary breather recovery; Pon Farr is d4 only, refunds AP on acquisition and requires a mandatory significant narrative side quest when invoked by player or GM; remove Emotional Repression; hearing uses shared rules; Environmental Adaptation resets after return to a normal environment; Telepathic Sensitivity Stress equals a roll of its Trait die. Species profile follows the opening introduction; detailed descriptive sections follow mechanics.
+  supersedes: The former Vulcan d4/d8 Pon Farr and Emotional Repression options, unspecified resilience/breather interaction, Mind Meld scope ambiguity, Environmental Adaptation reset and Telepathic Sensitivity Stress amount.
+modular_ownership_manifest: reference/ownership-manifest.json
+authority_model: canonical-modular-records
+cutover:
+  approved_by: user
+  approved_on: '2026-12-29'
+  previous_governing_source: reference/foundations-current.md
+  baseline:
+    library_revision: 6
+    archive_sha256: 47d14822ba1e0e14444624f4843bdd519382e12c6909ed7ad02aa089c605ff51
+    git_commit: c38890082397b89fe128110039fc4cee53f076b1
+  report: reference/phase-6-authority-cutover.md
+  rendered_baseline: reference/phase6-cutover-delta.json
+consumer_contract:
+  record_index: reference/content-index.json
+  ownership_manifest: reference/ownership-manifest.json
+  chapter_manifests: chapters/*.yaml
+  section_index: reference/section-index.yaml
+  glossary_index: reference/glossary-index.yaml
+  field_guide: reference/field-guide.yaml
+  id_aliases: reference/id-aliases.json
+  schemas: schemas/*.schema.json
+  compiler: scripts/render_records.py
+  exporter: scripts/export_ruleset.py
+  validation: validation/validate-ruleset.py
+  entry_record: reference.getting-started
+  authority_record: reference.ruleset-authority

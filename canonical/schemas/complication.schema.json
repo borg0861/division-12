@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "type": {
+      "const": "complication"
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "ratings": {
+          "type": "string"
+        },
+        "classic_page_or_origin": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        },
+        "rating_progression": {
+          "type": "object",
+          "required": [
+            "mode",
+            "values"
+          ],
+          "properties": {
+            "mode": {
+              "enum": [
+                "open",
+                "discrete",
+                "range"
+              ]
+            },
+            "values": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  2,
+                  4,
+                  6,
+                  8,
+                  10,
+                  12
+                ]
+              }
+            }
+          },
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "mode": {
+                    "const": "range"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "values": {
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "mode": {
+                    "const": "open"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "values": {
+                    "minItems": 1,
+                    "maxItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "parameters": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "description"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "requirements": {
+          "type": "object",
+          "properties": {
+            "trait_ref": {
+              "type": "string",
+              "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minimum_rating": {
+              "enum": [
+                "d2",
+                "d4",
+                "d6",
+                "d8",
+                "d10",
+                "d12"
+              ]
+            },
+            "training": {
+              "type": "boolean"
+            },
+            "gm_approval": {
+              "type": "boolean"
+            },
+            "suitable_physiology": {
+              "type": "boolean"
+            },
+            "physical_contact": {
+              "type": "boolean"
+            }
+          },
+          "dependentRequired": {
+            "trait_ref": [
+              "minimum_rating"
+            ],
+            "minimum_rating": [
+              "trait_ref"
+            ]
+          },
+          "additionalProperties": false
+        },
+        "advances_from": {
+          "type": "object",
+          "required": [
+            "trait_ref",
+            "minimum_rating",
+            "cost",
+            "replaces"
+          ],
+          "properties": {
+            "trait_ref": {
+              "type": "string",
+              "pattern": "^(asset|complication)\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minimum_rating": {
+              "enum": [
+                "d2",
+                "d4",
+                "d6",
+                "d8",
+                "d10",
+                "d12"
+              ]
+            },
+            "cost": {
+              "const": "difference"
+            },
+            "replaces": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        },
+        "granted_stunts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "stunt",
+              "minimum_rating"
+            ],
+            "properties": {
+              "stunt": {
+                "type": "string",
+                "pattern": "^stunt\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "minimum_rating": {
+                "enum": [
+                  "d2",
+                  "d4",
+                  "d6",
+                  "d8",
+                  "d10",
+                  "d12"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "ratings",
+        "classic_page_or_origin",
+        "rating_progression"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "stats"
+  ]
+}

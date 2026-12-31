@@ -1,0 +1,982 @@
+schema_version: 1
+cases:
+- id: minimum-does-not-change-natural
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 8
+      - 5
+    - - 4
+      - 3
+    minimums:
+    - 6
+    - 4
+    tn: 10
+  expected:
+  - 10
+  - true
+  - 0
+  - false
+  - 0
+- id: one-and-stunt
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 8
+      - 8
+    - - 6
+      - 1
+    tn: 9
+  expected:
+  - 9
+  - true
+  - 1
+  - false
+  - 1
+- id: double-max-failed
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 8
+      - 8
+    - - 4
+      - 4
+    tn: 13
+  expected:
+  - 12
+  - false
+  - 2
+  - false
+  - 0
+- id: double-max-non-stunt-number
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 6
+      - 6
+    - - 4
+      - 4
+  expected:
+  - 10
+  - true
+  - 2
+  - true
+  - 0
+- id: single-die-stunt
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 8
+      - 6
+  expected:
+  - 6
+  - false
+  - 1
+  - false
+  - 0
+- id: native-one-not-raised
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 8
+      - 1
+    - - 8
+      - 6
+    minimums:
+    - 6
+    - 4
+  expected:
+  - 7
+  - true
+  - 0
+  - false
+  - 1
+- id: postroll-no-trigger
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 8
+      - 5
+    - - 8
+      - 3
+    pp: 2
+    tn: 9
+  expected:
+  - 9
+  - true
+  - 0
+  - false
+  - 0
+- id: sp-cap
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 12
+      - 12
+    - - 12
+      - 12
+    grant: 8
+  expected:
+  - 24
+  - true
+  - 10
+  - true
+  - 0
+- id: save-no-stunt
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 6
+      - 6
+    - - 6
+      - 6
+    kind: save
+  expected:
+  - 12
+  - true
+  - 0
+  - false
+  - 0
+- id: auto-success
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice: []
+    automatic: true
+    tn: 9
+  expected:
+  - 9
+  - true
+  - 0
+  - false
+  - 0
+- id: blaze-failure-raised
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 6
+      - 1
+    - - 6
+      - 2
+    tn: 9
+    blaze: true
+  expected:
+  - 9
+  - true
+  - 1
+  - false
+  - 1
+- id: double-one
+  source: Foundations §§1.1–1.5
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 4
+      - 1
+    - - 6
+      - 1
+  expected:
+  - 2
+  - false
+  - 0
+  - false
+  - 2
+- id: damage-14
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 14
+    massive: true
+  expected: 1
+- id: damage-15
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 15
+    massive: true
+  expected: 2
+- id: damage-29
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 29
+    massive: true
+  expected: 2
+- id: damage-30
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 30
+    massive: true
+  expected: 3
+- id: damage-59
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 59
+    massive: true
+  expected: 3
+- id: damage-60
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 60
+    massive: true
+  expected: 4
+- id: miss-high-damage
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 80
+    hit: false
+  expected: 1
+- id: modified-massive
+  source: §3.1
+  procedure: injury
+  inputs:
+    damage: 60
+    major: 19
+    severe: 34
+    massive: true
+  expected: 3
+- id: shield-after-mitigation
+  source: §6.11 worked example
+  procedure: absorb
+  inputs:
+    marks: 2
+    protection:
+    - 4
+  expected:
+  - 2
+  - 0
+- id: shield-overflow
+  source: §6.11
+  procedure: absorb
+  inputs:
+    marks: 3
+    protection:
+    - 2
+  expected:
+  - 0
+  - 1
+- id: ship-protection-order
+  source: §7.5
+  procedure: absorb
+  inputs:
+    marks: 7
+    protection:
+    - 3
+    - 2
+  expected:
+  - 0
+  - 0
+  - 2
+- id: emp-normal-electronics
+  source: §§6.10, 16.9
+  procedure: emp
+  inputs:
+    susceptible: true
+    person: false
+    reaction: false
+    repair: false
+  expected:
+  - Inoperative
+  - 0
+  - end of following round
+- id: emp-early-technical-repair
+  source: §§6.10, 16.9
+  procedure: emp
+  inputs:
+    susceptible: true
+    person: false
+    reaction: false
+    repair: true
+  expected:
+  - none
+  - 0
+  - none
+- id: emp-artificial-fail
+  source: §§6.10, 16.9
+  procedure: emp
+  inputs:
+    susceptible: true
+    person: true
+    reaction: false
+    repair: false
+  expected:
+  - Impaired
+  - 2
+  - end of target turn
+- id: emp-artificial-success
+  source: §§6.10, 16.9
+  procedure: emp
+  inputs:
+    susceptible: true
+    person: true
+    reaction: true
+    repair: false
+  expected:
+  - none
+  - 0
+  - none
+- id: emp-not-susceptible
+  source: §§6.10, 16.9
+  procedure: emp
+  inputs:
+    susceptible: false
+    person: true
+    reaction: false
+    repair: false
+  expected:
+  - none
+  - 0
+  - none
+- id: recovery-limited
+  source: §3.5
+  procedure: recovery
+  inputs:
+    cap: 9
+    marks: 8
+    tier: limited
+  expected: 7
+- id: recovery-basic
+  source: §3.5
+  procedure: recovery
+  inputs:
+    cap: 9
+    marks: 8
+    tier: basic
+  expected: 6
+- id: recovery-standard
+  source: §3.5
+  procedure: recovery
+  inputs:
+    cap: 9
+    marks: 8
+    tier: standard
+  expected: 3
+- id: recovery-full
+  source: §3.5
+  procedure: recovery
+  inputs:
+    cap: 9
+    marks: 8
+    tier: full
+  expected: 0
+- id: recovery-no-negative
+  source: §3.5
+  procedure: recovery
+  inputs:
+    cap: 9
+    marks: 1
+    tier: standard
+  expected: 0
+- id: both-tracks-fill
+  source: §3.4 worked example
+  procedure: overflow
+  inputs:
+    stress: 7
+    wounds: 6
+    capacity: 8
+    stress_added: 2
+    wounds_added: 1
+  expected:
+  - 8
+  - 8
+- id: pp-pool-8
+  source: §1.5 worked example
+  procedure: pp_purchase
+  inputs:
+    pp: 8
+  expected:
+  - - 12
+    - 4
+  - 8
+- id: pp-minimum-12
+  source: §1.5
+  procedure: pp_purchase
+  inputs:
+    pp: 12
+  expected:
+  - - 12
+    - 12
+  - 12
+- id: disadvantage-1
+  source: §4.2
+  procedure: disadvantage
+  inputs:
+    n: 1
+  expected:
+  - 1
+  - -1
+- id: disadvantage-3
+  source: §4.2
+  procedure: disadvantage
+  inputs:
+    n: 3
+  expected:
+  - 2
+  - -3
+- id: disadvantage-6
+  source: §4.2
+  procedure: disadvantage
+  inputs:
+    n: 6
+  expected:
+  - 3
+  - -6
+- id: disadvantage-9
+  source: §4.2
+  procedure: disadvantage
+  inputs:
+    n: 9
+  expected:
+  - 5
+  - -9
+- id: clue-5-9
+  source: §§18.3,18.6
+  procedure: hypothesis
+  inputs:
+    minimum: 6
+    found: 5
+    total: 9
+  expected: null
+- id: clue-6-9
+  source: §§18.3,18.6
+  procedure: hypothesis
+  inputs:
+    minimum: 6
+    found: 6
+    total: 9
+  expected: 15
+- id: clue-7-10
+  source: §§18.3,18.6
+  procedure: hypothesis
+  inputs:
+    minimum: 6
+    found: 7
+    total: 10
+  expected: 13
+- id: clue-8-10
+  source: §§18.3,18.6
+  procedure: hypothesis
+  inputs:
+    minimum: 6
+    found: 8
+    total: 10
+  expected: 11
+- id: clue-9-10
+  source: §§18.3,18.6
+  procedure: hypothesis
+  inputs:
+    minimum: 6
+    found: 9
+    total: 10
+  expected: 9
+- id: clue-10-10
+  source: §§18.3,18.6
+  procedure: hypothesis
+  inputs:
+    minimum: 6
+    found: 10
+    total: 10
+  expected: 7
+- id: specialty-above-d12
+  source: §8.2
+  procedure: step_cost
+  inputs:
+    start: 5
+    end: 8
+    base: 3
+  expected: 15
+- id: specialty-d12-to-2d12
+  source: §8.2
+  procedure: step_cost
+  inputs:
+    start: 6
+    end: 12
+    base: 3
+  expected: 36
+- id: inherent-d6-surcharge-0
+  source: §10.5 and approved subsequent decision
+  procedure: inherent
+  inputs:
+    damage_steps: 3
+    surcharge: 0
+  expected: 21
+- id: inherent-d6-surcharge-1
+  source: §10.5 and approved subsequent decision
+  procedure: inherent
+  inputs:
+    damage_steps: 3
+    surcharge: 1
+  expected: 28
+- id: inherent-d6-surcharge-2
+  source: §10.5 and approved subsequent decision
+  procedure: inherent
+  inputs:
+    damage_steps: 3
+    surcharge: 2
+  expected: 35
+- id: inherent-d8-not-allowed
+  source: §10.5
+  procedure: inherent
+  inputs:
+    damage_steps: 4
+    surcharge: 0
+  expected: null
+- id: salvo-hit
+  source: §7.4 worked salvo
+  procedure: salvo
+  inputs:
+    total: 15
+    bonuses:
+    - 8
+    - 8
+    - 12
+    - 12
+    defense: 12
+    major: 18
+    severe: 26
+    shields: 6
+    hull: 10
+  expected:
+  - 0
+  - 6
+- id: salvo-all-miss
+  source: §7.4 worked salvo
+  procedure: salvo
+  inputs:
+    total: 8
+    bonuses:
+    - 8
+    - 8
+    - 12
+    - 12
+    defense: 12
+    major: 18
+    severe: 26
+    shields: 6
+    hull: 10
+  expected:
+  - 5
+  - 10
+- id: round-True
+  source: Opening Rounding
+  procedure: round_favor
+  inputs:
+    n: 5
+    d: 2
+    benefits_hero: true
+  expected: 3
+- id: round-False
+  source: Opening Rounding
+  procedure: round_favor
+  inputs:
+    n: 5
+    d: 2
+    benefits_hero: false
+  expected: 2
+- id: step-penalty-largest
+  source: §1.2
+  procedure: adjust_pool
+  inputs:
+    dice:
+    - 12
+    - 6
+    - 10
+    penalty: 1
+  expected:
+  - 10
+  - 10
+  - 6
+- id: step-penalty-reevaluate
+  source: §1.2
+  procedure: adjust_pool
+  inputs:
+    dice:
+    - 10
+    - 8
+    - 6
+    penalty: 2
+  expected:
+  - 8
+  - 6
+  - 6
+- id: step-removes-d2
+  source: §1.2
+  procedure: adjust_pool
+  inputs:
+    dice:
+    - 2
+    penalty: 1
+  expected: []
+- id: defense-4
+  source: §3.1
+  procedure: defense
+  inputs:
+    agility: 4
+  expected: 10
+- id: defense-12
+  source: §3.1
+  procedure: defense
+  inputs:
+    agility: 12
+  expected: 18
+- id: defense-14
+  source: §3.1
+  procedure: defense
+  inputs:
+    agility: 14
+  expected: 20
+- id: defense-16
+  source: §3.1
+  procedure: defense
+  inputs:
+    agility: 16
+  expected: 20
+- id: two-d8-distribution
+  source: Foundations end reference checks
+  procedure: stunt_distribution
+  inputs:
+    die: 8
+  expected:
+  - 10
+  - 7
+  - 3
+  - 3
+- id: two-d12-distribution
+  source: Foundations end reference checks
+  procedure: stunt_distribution
+  inputs:
+    die: 12
+  expected:
+  - 14
+  - 13
+  - 9
+  - 6
+  - 5
+  - 1
+- id: critical-failure-then-pp
+  source: Foundations end reference checks
+  procedure: test_roll
+  inputs:
+    dice:
+    - - 6
+      - 6
+    - - 4
+      - 4
+    tn: 11
+    pp: 2
+  expected:
+  - 11
+  - true
+  - 2
+  - true
+  - 0
+- id: ship-recovery-False-False
+  source: Foundations end reference checks
+  procedure: repair_ship
+  inputs:
+    success: false
+    emergency: false
+  expected:
+  - 1
+  - 2
+- id: ship-recovery-True-False
+  source: Foundations end reference checks
+  procedure: repair_ship
+  inputs:
+    success: true
+    emergency: false
+  expected:
+  - 2
+  - 4
+- id: ship-recovery-False-True
+  source: Foundations end reference checks
+  procedure: repair_ship
+  inputs:
+    success: false
+    emergency: true
+  expected:
+  - 2
+  - 4
+- id: ship-recovery-True-True
+  source: Foundations end reference checks
+  procedure: repair_ship
+  inputs:
+    success: true
+    emergency: true
+  expected:
+  - 3
+  - 6
+- id: simultaneous-True
+  source: §3.4
+  procedure: injury_choices
+  inputs:
+    stress: 7
+    wounds: 6
+    capacity: 8
+    stress_added: 2
+    wounds_added: 1
+    blaze: true
+  expected:
+  - Wounds
+  - stop tracking
+- id: simultaneous-False
+  source: §3.4
+  procedure: injury_choices
+  inputs:
+    stress: 7
+    wounds: 6
+    capacity: 8
+    stress_added: 2
+    wounds_added: 1
+    blaze: false
+  expected:
+  - Wounds
+  - Stress
+- id: interrupt-False-False-True
+  source: §2.2
+  procedure: interrupt
+  inputs:
+    used: false
+    opposition_activated: false
+    eligible: true
+  expected: true
+- id: interrupt-True-False-True
+  source: §2.2
+  procedure: interrupt
+  inputs:
+    used: true
+    opposition_activated: false
+    eligible: true
+  expected: false
+- id: interrupt-True-True-True
+  source: §2.2
+  procedure: interrupt
+  inputs:
+    used: true
+    opposition_activated: true
+    eligible: true
+  expected: true
+- id: interrupt-False-True-False
+  source: §2.2
+  procedure: interrupt
+  inputs:
+    used: false
+    opposition_activated: true
+    eligible: false
+  expected: false
+- id: synthetic-recovery-8-Wounds-False-True
+  source: §§12.8a,16.9
+  procedure: synthetic_recover
+  inputs:
+    nonhealing: 8
+    track: Wounds
+    technical: false
+    tools: true
+    marks: 3
+  expected: 3
+- id: synthetic-recovery-8-Wounds-True-True
+  source: §§12.8a,16.9
+  procedure: synthetic_recover
+  inputs:
+    nonhealing: 8
+    track: Wounds
+    technical: true
+    tools: true
+    marks: 3
+  expected: 2
+- id: synthetic-recovery-8-Wounds-True-False
+  source: §§12.8a,16.9
+  procedure: synthetic_recover
+  inputs:
+    nonhealing: 8
+    track: Wounds
+    technical: true
+    tools: false
+    marks: 3
+  expected: 3
+- id: synthetic-recovery-8-Stress-False-True
+  source: §§12.8a,16.9
+  procedure: synthetic_recover
+  inputs:
+    nonhealing: 8
+    track: Stress
+    technical: false
+    tools: true
+    marks: 3
+  expected: 2
+- id: synthetic-recovery-12-Stress-False-True
+  source: §§12.8a,16.9
+  procedure: synthetic_recover
+  inputs:
+    nonhealing: 12
+    track: Stress
+    technical: false
+    tools: true
+    marks: 3
+  expected: 3
+- id: synthetic-recovery-0-Wounds-False-False
+  source: §§12.8a,16.9
+  procedure: synthetic_recover
+  inputs:
+    nonhealing: 0
+    track: Wounds
+    technical: false
+    tools: false
+    marks: 3
+  expected: 2
+- id: phaser-example-11
+  source: §3.1 worked example
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 11
+    defense: 12
+    trained: true
+  expected:
+  - false
+  - 1
+- id: phaser-example-12
+  source: §3.1 worked example
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 12
+    defense: 12
+    trained: true
+  expected:
+  - true
+  - 2
+- id: phaser-example-19
+  source: §3.1 worked example
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 19
+    defense: 12
+    trained: true
+  expected:
+  - true
+  - 2
+- id: phaser-example-20
+  source: §3.1 worked example
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 20
+    defense: 12
+    trained: true
+  expected:
+  - true
+  - 3
+- id: phaser-example-mitigated
+  source: §3.1 worked example
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 20
+    defense: 12
+    trained: true
+    mitigate: true
+  expected:
+  - true
+  - 2
+- id: blind-miss
+  source: §3.1
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 11
+    defense: 12
+    trained: true
+    blind: true
+  expected:
+  - false
+  - 0
+- id: untrained-phaser-no-damage-bonus
+  source: §6.8
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 21
+    defense: 12
+    trained: false
+  expected:
+  - true
+  - 2
+- id: trained-phaser-damage-bonus
+  source: §6.8
+  procedure: weapon_attack
+  inputs:
+    weapon: Type-2 phaser
+    total: 21
+    defense: 12
+    trained: true
+  expected:
+  - true
+  - 3
+rule_guards:
+  adversary.borg-maintenance-detail:
+  - All ordinary misses from one attack Action against the squad inflict one Minor injury total, even if other attacks in that Action hit.
+  - Blind misses inflict no injury.
+  artifact.the-dead-man-s-communicator:
+  - Near a body, send up to three messages or questions to an apparent consciousness from just before death and receive up to three responses, one per exchange. Division 12 cannot verify who answers.
+  stunt.plant-doubt:
+  - Apply the penalty to every remaining Action by the target that directly opposes your position during the current negotiation or confrontation.
+  asset.hardy-constitution:
+  - Add the Trait die to reactions to resist intoxicants, drugs, poisons, toxins, disease, infection, radiation and hazardous atmospheres.
+  rule.rounding:
+  - round in the PCs’ favor
+  - Round up a benefit to a PC and round down a cost or harm to a PC
+  explosive.explosive-emp-grenade:
+  - A successful appropriate technical Action restores affected equipment early.
+  - A susceptible artificial person makes an appropriate Reaction Roll instead of
+    shutting down. Failure causes Impaired 2 through the end of that person’s turn.
+  rule.foundation-16-9-synthetic-life-forms:
+  - Mechanical synthetics are normally immune to biological diseases, conventional
+    poisons and suffocation.
+  - A routine backup grants no automatic return to play.
+  - One Action in combat restores 1 Wound.
+  rule.stunt-generation:
+  - Minimums and PP do not change triggers.
+  - Award once even if both triggers apply.
+  - Both maximums unlock Critical Stunts at ordinary cost
+  rule.plot-points:
+  - PCs may pool PP for one combined purchase per roll.
+  rule.foundation-18-6-player-created-clues:
+  - Record the minimum at the beginning of the mystery and keep it fixed when the
+    clock grows.
+  rule.foundation-7-4-fire-a-salvo:
+  - Use Defense, thresholds and protection in effect when the shot arrives.
+  rule.grappling:
+  - Even an overwhelmingly superior target must escape or be released to regain normal
+    movement.
+  rule.initiative:
+  - the opposing side must receive an activation before that side may interrupt again.
+  rule.foundation-9-3-professional-qualifications:
+  - A temporary increase or another Qualification cannot supply that requirement.
+  rule.foundation-10-5-durability-and-damage:
+  - The d6 limit applies only to the damage rating, not the total AP purchase including
+    the surcharge.
+  - The surcharge does not increase damage.
+practice_scenes:
+- reference.quick-playtest-the-failed-transfer
+- reference.mixed-scale-playtest-one-array-left
+- reference.playtest-the-empty-berth
+- reference.playtest-the-second-manifest
+- reference.playtest-a-claim-on-the-living
+- reference.playtest-the-last-familiar-voice
+- reference.playtest-both-parties-agree

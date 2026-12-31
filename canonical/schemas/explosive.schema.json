@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "type": {
+      "const": "explosive"
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "zones_affected": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        },
+        "fuse": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        }
+      },
+      "required": [
+        "zones_affected",
+        "fuse"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "stats"
+  ]
+}
