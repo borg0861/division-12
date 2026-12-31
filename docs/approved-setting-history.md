@@ -26,6 +26,9 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 
 - The wartime Caretaker initially welcomed United Earth's support. As the immediate panic and pressures of his early years as Caretaker subsided, the lasting effects of his wartime trauma became increasingly evident.
 
+- The wartime Caretaker's xenophobia was exacerbated by his trauma, but is not excused by it. Without that trauma he might have been better able to overcome his mistrust of aliens. His trauma response instead led him toward reclusion and increasing distrust, even of previously trusted friends and allies.
+- A meaningful defection by someone he had once trusted implicitly further exacerbated his distrust. The identity, circumstances, motivations and consequences of that defection remain open.
+
 ### Federation integration: approved continuity decisions
 
 - The formation of the Federation was already well advanced when its prospective member civilizations reached the agreed final-stage exchange of state secrets. They proceeded with the exchange despite considerable apprehension about disclosing sensitive programs.
