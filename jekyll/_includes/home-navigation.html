@@ -1,8 +1,20 @@
-<p>{{ site.description | escape }}.</p>
-<p>An unofficial Star Trek tabletop roleplaying game centered on Starfleet Division 12 and Special Collections.</p>
-<p><a href="{{ page.entry_url | escape }}">Getting started</a></p>
-<ul>
-  <li><a href="{{ '/rulebook/' | relative_url }}">Rulebook</a></li>
-  <li><a href="{{ '/field-guide/' | relative_url }}">Field Guide</a></li>
-  <li><a href="{{ '/glossary/' | relative_url }}">Glossary</a></li>
-</ul>
+<div class="st-home-controls">
+  <button type="button" data-home-toggle hidden aria-controls="st-home-expanded">Show compact home</button>
+  <button type="button" data-home-reset hidden>Reset home preference</button>
+</div>
+<section id="st-home-expanded">
+  <p>An unofficial tabletop roleplaying game centered on Starfleet Division 12 and Special Collections.</p>
+  <p>Investigate the unexplained. Discover unfamiliar lifeforms, unexpected interactions, and extraordinary artifacts. Adventures make room for discovery, understanding, cooperation, preservation and conflict.</p>
+</section>
+<nav class="st-portal" aria-label="Choose a destination">
+  <a href="{{ '/rulebook/' | relative_url }}">Rulebook</a>
+  <a href="{{ '/field-guide/' | relative_url }}">Field Guide</a>
+  <a href="{{ '/adventures/' | relative_url }}">Adventures</a>
+  <a href="{{ '/glossary/' | relative_url }}">Glossary</a>
+</nav>
+<nav class="st-filter-bar" aria-label="Starting points">
+  <a href="{{ '/rulebook/introduction/welcome/' | relative_url }}">New to Division 12</a>
+  <a href="{{ '/rulebook/character/creation/' | relative_url }}">Create a character</a>
+  <a href="{{ '/rulebook/gm/' | relative_url }}">Running the game</a>
+  <button type="button" data-home-search>Search</button>
+</nav>

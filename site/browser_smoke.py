@@ -27,7 +27,29 @@ with tempfile.TemporaryDirectory() as root:
             page.locator('#st-glossary-search').fill('Plot points');assert page.locator('#st-results a').count()>0
             page.keyboard.press('Escape')
             page.locator('[data-st-search-toggle]').click();page.locator('#st-rule-search').fill('Mind Meld')
-            assert page.locator('#st-rule-search-results a').first.get_attribute('href').endswith('/records/asset.mind-meld/')
+            assert page.locator('#st-rule-search-results details').first.get_attribute('data-record-id')=='asset.mind-meld'
+            page.locator('#st-rule-search-results details').first.locator('summary').click()
+            assert page.locator('#st-rule-search-results details').first.get_by_text('Full entry',exact=True).get_attribute('href').endswith('/records/asset.mind-meld/')
+            page.locator('#st-rule-search').fill('Mind Mel')
+            assert page.locator('#st-rule-search-results details').first.get_attribute('data-record-id')=='asset.mind-meld'
+            home=url.split('records/')[0]
+            page.goto(home,wait_until='networkidle')
+            assert page.locator('#st-home-expanded').is_visible()
+            page.reload(wait_until='networkidle');assert not page.locator('#st-home-expanded').is_visible()
+            page.locator('[data-home-toggle]').click();page.reload(wait_until='networkidle');assert page.locator('#st-home-expanded').is_visible()
+            page.goto(home+'rulebook/character/creation/',wait_until='networkidle')
+            assert page.locator('[data-creation-step]').count()==9
+            page.locator('[data-creation-step]').first.check();page.reload(wait_until='networkidle');assert page.locator('[data-creation-step]').first.is_checked()
+            page.goto(home+'field-guide/species/',wait_until='networkidle')
+            page.locator('[data-catalog-query]').fill('Vulcan')
+            assert page.locator('[data-catalog-entry]:visible').count()>=1
+            entry=page.locator('[data-record-id="species.vulcan"]')
+            entry.locator('summary').click();assert entry.get_by_text('Full entry',exact=True).is_visible()
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+            page.goto(home+'records/rule.action-resolution/',wait_until='networkidle')
+            link=page.locator('main a[data-record-ref]').first
+            link.focus();assert page.locator('.st-preview').is_visible()
+            page.keyboard.press('Escape');assert not page.locator('.st-preview').is_visible()
             assert not errors,errors
             print(f'{width}px: native disclosure, width, keyboard, menu, glossary and canonical search passed')
             page.close()

@@ -11,7 +11,9 @@
         aliasesByRecord.set(rid,prior.concat([entry.term,...(entry.aliases||[])]));
       }
     }
-    return Object.entries(data.records||{}).map(([rid,r])=>({rid,title:r.title,summary:r.summary||'',name:normalize(r.title),alias:(aliasesByRecord.get(rid)||[]).map(normalize),body:normalize([r.summary,r.search_text].filter(Boolean).join(' '))}));
+    const records=Object.entries(data.records||{}).filter(([,r])=>!r.review).map(([rid,r])=>({rid,title:r.title,summary:r.summary||'',name:normalize(r.title),alias:(aliasesByRecord.get(rid)||[]).map(normalize),body:normalize([r.summary,r.search_text].filter(Boolean).join(' ')),category:r.category||'Rulebook',url:r.url,mini:r.mini}));
+    for(const g of data.glossary||[])records.push({rid:g.primary_target,title:g.term,summary:g.summary,name:normalize(g.term),alias:(g.aliases||[]).map(normalize),body:normalize(g.summary),category:'Glossary',glossary:true});
+    return records;
   }
     function searchRank(record,q){
       if(record.name===q)return 0;
@@ -23,10 +25,19 @@
       if(q.split(/\s+/).every(w=>(record.name+' '+record.body).includes(w)))return 6;
       return 99;
     }
-  function findRuleMatches(index,query){
+  function distance(a,b){
+    let prev=Array.from({length:b.length+1},(_,i)=>i);
+    for(let i=1;i<=a.length;i++){const row=[i];for(let j=1;j<=b.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=row;}
+    return prev[b.length];
+  }
+  function findRuleMatches(index,query,category=''){
     const q=normalize(query);
     if(!q)return [];
-    return index.map(r=>[searchRank(r,q),r]).filter(([rank])=>rank<99).sort((a,b)=>a[0]-b[0]||a[1].title.localeCompare(b[1].title)).map(([,r])=>r);
+    return index.filter(r=>!category||(category==='Field Guide'?!['Rulebook','Glossary','Adventures'].includes(r.category):r.category===category)).map(r=>{
+      let rank=searchRank(r,q);
+      if(rank===99&&q.length>=4&&[r.name,...r.alias].some(n=>Math.abs(n.length-q.length)<=2&&distance(n,q)<=(q.length>=8?2:1)))rank=7;
+      return [rank,r];
+    }).filter(([rank])=>rank<99).sort((a,b)=>a[0]-b[0]||Number(!!a[1].glossary)-Number(!!b[1].glossary)||a[1].title.localeCompare(b[1].title)).map(([,r])=>r);
   }
   function initDesignSystem(options){
     const data=options.data,route=options.route,resolve=options.resolve||((id)=>id);
@@ -50,18 +61,81 @@
       const a=element('a',label);a.href=route(resolve(target));a.dataset.recordRef=target;return a;
     }
     const index=buildRuleIndex(data,resolve);
+    const categoryFilter=element('select');categoryFilter.setAttribute('aria-label','Search category');
+    for(const cat of ['','Field Guide',...new Set(index.map(r=>r.category))]){const opt=element('option',cat||'All categories');opt.value=cat;categoryFilter.append(opt);}
+    ruleInput?.after(categoryFilter);
+    function miniNode(r,target=r.rid){
+      const item=element('article');
+      if(r.mini&&!r.glossary){const template=document.createElement('template');template.innerHTML=r.mini;item.append(template.content.cloneNode(true));}
+      else {const d=element('details',undefined,'st-mini-entry');d.append(element('summary',r.title),element('p',r.summary||''));const a=r.url?element('a','Full entry'):refLink('Full entry',target);if(r.url)a.href=r.url;d.append(a);item.append(d);}
+      return item;
+    }
     function showRuleSearch(query){
       if(!ruleResults)return;ruleResults.replaceChildren();
       const q=normalize(query);
       if(!q)return;
-      const hits=findRuleMatches(index,q);
+      const hits=findRuleMatches(index,q,categoryFilter.value);
       const status=element('p',hits.length?((hits.length>24?'Showing 24 of ':'')+hits.length+' matching records'):'No matching records.','st-subtle');status.setAttribute('role','status');ruleResults.append(status);
       for(const r of hits.slice(0,24)){
-        const item=element('article');item.append(refLink(r.title,r.rid));
-        if(r.summary)item.append(element('p',r.summary));ruleResults.append(item);
+        const item=miniNode(r);ruleResults.append(item);
       }
     }
     ruleInput?.addEventListener('input',()=>showRuleSearch(ruleInput.value));
+    categoryFilter.addEventListener('change',()=>showRuleSearch(ruleInput.value));
+    document.querySelector('[data-home-search]')?.addEventListener('click',()=>setRuleSearch(true));
+    document.querySelector('[data-catalog-search]')?.addEventListener('click',()=>{categoryFilter.value='Field Guide';setRuleSearch(true);showRuleSearch(ruleInput.value);});
+    // Local catalog filtering, no data mutation.
+    const catalogQuery=document.querySelector('[data-catalog-query]'),catalogFilter=document.querySelector('[data-catalog-filter]');
+    const filterCatalog=()=>{let count=0;for(const row of document.querySelectorAll('[data-catalog-entry]')){
+      const tags=JSON.parse(row.dataset.tags);const q=normalize(catalogQuery?.value);const tag=catalogFilter?.value;
+      row.hidden=!(normalize(row.textContent+' '+tags.join(' ')).includes(q)&&(!tag||tags.includes(tag)));
+      if(!row.hidden)count++;
+    }const status=document.querySelector('[data-catalog-count]');if(status)status.textContent=count+' entries';};
+    catalogQuery?.addEventListener('input',filterCatalog);catalogFilter?.addEventListener('change',filterCatalog);filterCatalog();
+    const get=k=>{try{return localStorage.getItem('division12:'+k);}catch{return null;}};
+    const put=(k,v)=>{try{localStorage.setItem('division12:'+k,v);}catch{}};
+    const expanded=document.getElementById('st-home-expanded'),homeToggle=document.querySelector('[data-home-toggle]'),homeReset=document.querySelector('[data-home-reset]');
+    if(expanded&&homeToggle&&homeReset){
+      const apply=mode=>{expanded.hidden=mode==='compact';homeToggle.textContent=expanded.hidden?'Expand home':'Show compact home';homeToggle.setAttribute('aria-expanded',String(!expanded.hidden));};
+      apply(get('home-mode')|| (get('home-visited')?'compact':'expanded'));put('home-visited','1');
+      homeToggle.hidden=false;homeReset.hidden=false;
+      homeToggle.addEventListener('click',()=>{const mode=expanded.hidden?'expanded':'compact';put('home-mode',mode);apply(mode);});
+      homeReset.addEventListener('click',()=>{put('home-mode','');put('home-visited','1');apply('expanded');});
+    }
+    document.querySelectorAll('[data-creation-step]').forEach(box=>{const key='creation:'+box.dataset.creationStep;box.checked=get(key)==='1';box.addEventListener('change',()=>put(key,box.checked?'1':'0'));});
+    // Contextual record previews reuse the same canonical mini entry. Hover/focus
+    // shows a nonmodal panel; touch activation opens it, and the full link navigates.
+    if(!options.preview){
+      let panel=null,trigger=null,hideTimer=null;
+      const close=()=>{clearTimeout(hideTimer);panel?.remove();panel=null;trigger=null;};
+      const deferClose=()=>{clearTimeout(hideTimer);hideTimer=setTimeout(close,180);};
+      const show=link=>{
+        if(panel?.contains(link)||link.closest('.st-mini-entry'))return;
+        const target=link.dataset.recordRef;const resolved=resolve(target).split('#')[0],r=data.records[resolved];
+        if(!r||!r.mini)return;
+        if(trigger===link&&panel){clearTimeout(hideTimer);return;}
+        close();trigger=link;
+        panel=element('aside',undefined,'st-preview');panel.setAttribute('aria-label','Reference preview');
+        const btn=element('button','Close');btn.type='button';btn.dataset.previewClose='';btn.addEventListener('click',()=>{const t=trigger;close();t?.focus({preventScroll:true});close();});panel.append(btn);
+        const term=link.dataset.glossaryTerm;
+        if(term){const g=(data.glossary||[]).find(x=>x.term===term);if(g)panel.append(element('strong',g.term),element('p',g.summary));}
+        panel.append(miniNode({...r,rid:resolved},target));
+        const disclosure=panel.querySelector('details');if(disclosure)disclosure.open=true;
+        const full=panel.querySelector('a[data-record-ref]');if(full){full.href=route(target);full.dataset.recordRef=target;}
+        document.body.append(panel);const rect=link.getBoundingClientRect(),box=panel.getBoundingClientRect();
+        panel.style.left=Math.max(8,Math.min(rect.left,innerWidth-box.width-8))+'px';
+        panel.style.top=Math.max(8,rect.bottom+box.height+8<innerHeight?rect.bottom+4:rect.top-box.height-4)+'px';
+        panel.addEventListener('pointerenter',()=>clearTimeout(hideTimer));panel.addEventListener('pointerleave',deferClose);
+        panel.addEventListener('focusin',()=>clearTimeout(hideTimer));panel.addEventListener('focusout',e=>{if(!panel?.contains(e.relatedTarget))deferClose();});
+      };
+      document.addEventListener('pointerover',e=>{const a=e.target.closest('a[data-record-ref]');if(a&&e.pointerType!=='touch')show(a);});
+      document.addEventListener('pointerout',e=>{if(trigger&&trigger.contains(e.target)&&!trigger.contains(e.relatedTarget))deferClose();});
+      document.addEventListener('focusin',e=>{const a=e.target.closest('a[data-record-ref]');if(a&&!matchMedia('(hover: none)').matches)show(a);else if(panel&&!panel.contains(e.target))deferClose();});
+      document.addEventListener('focusout',e=>{if(trigger===e.target&&!panel?.contains(e.relatedTarget))deferClose();});
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel){e.stopPropagation();close();}else if(e.key==='ArrowDown'&&panel&&document.activeElement===trigger){e.preventDefault();panel.querySelector('button')?.focus();}});
+      document.addEventListener('click',e=>{const a=e.target.closest('a[data-record-ref]');if(a&&matchMedia('(hover: none)').matches&&!a.closest('.st-mini-entry')&&!panel?.contains(a)&&trigger!==a){e.preventDefault();show(a);panel?.querySelector('button')?.focus();}else if(!a&&!panel?.contains(e.target))close();});
+      global.addEventListener('scroll',close,{passive:true});global.addEventListener('resize',close);
+    }
     function showGlossary(query=''){
       const q=normalize(query);
       const entries=data.glossary.map(e=>[ranking(e,q),e]).filter(([rank])=>rank<198).sort((a,b)=>a[0]-b[0]||a[1].term.localeCompare(b[1].term));
@@ -107,6 +181,8 @@
     dialog?.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog.open){e.preventDefault();e.stopPropagation();dialog.close();}});
     dialog?.querySelector('[data-st-close]')?.addEventListener('click',()=>dialog.close());
     dialog?.addEventListener('close',()=>{if(lastTrigger?.isConnected)lastTrigger.focus();lastTrigger=null;});
+    const openHash=()=>{const id=decodeURIComponent(location.hash.slice(1));const target=id&&document.getElementById(id);if(target){let parent=target.closest('details');while(parent){parent.open=true;parent=parent.parentElement?.closest('details');}if(location.hash)target.scrollIntoView({block:'start'});}};
+    if(location.hash)openHash();global.addEventListener('hashchange',openHash);
     const update=()=>{
       if(header?.dataset.mode==='hero')header.classList.toggle('is-scrolled',scrollY>60);
       if(topButton)topButton.hidden=scrollY<400;

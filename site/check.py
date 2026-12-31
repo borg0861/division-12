@@ -1,5 +1,5 @@
 """Check generated canonical destinations, links, fragment targets, assets and disclosures."""
-import argparse,json
+import argparse,json,subprocess,sys
 from pathlib import Path
 from urllib.parse import urlsplit,unquote
 from lxml import html
@@ -25,6 +25,15 @@ for path,doc in parsed.items():
         if u.fragment and unquote(u.fragment) not in parsed[dest].xpath('//@id'):errors.append(f'{path}: missing fragment {href}')
 v=parsed['records/species.vulcan/index.html'];count=len(v.xpath('//details[@class="st-trait-entry"]'))
 assert count==sum(len(x) for k,x in data['records']['species.vulcan']['species_associations'].items() if k!='recommended_skills'),count
+for path in ('rulebook/index.html','rulebook/character/creation/index.html','adventures/index.html','field-guide/index.html','glossary/index.html'):
+    if path not in parsed:errors.append('Missing navigation destination '+path)
+guide=parsed['field-guide/index.html']
+assert len(guide.xpath('//div[@class="st-portal"]/a'))==10
+for sec in data['navigation']['field_guide']['sections']:
+    doc=parsed['field-guide/'+sec['id']+'/index.html']
+    assert len(doc.xpath('//*[@data-catalog-entry]'))==len(sec['record_ids']),sec['id']
+    assert len(doc.xpath('//details[contains(@class,"st-mini-entry")]'))==len(sec['record_ids']),sec['id']
+subprocess.run([sys.executable,str(Path(__file__).with_name('architecture_regression.py')),'--export',str(a.export)],check=True)
 print(f'{len(parsed)} HTML documents; {count} Vulcan trait disclosures; {len(errors)} link/ID errors')
 for e in errors[:40]:print(e)
 raise SystemExit(bool(errors))

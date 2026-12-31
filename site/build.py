@@ -9,6 +9,9 @@ sys.path.insert(0,str(DESIGN/'components'))
 from components import (major_heading, subheading, header, footer, site_footer, side_nav, hero_art, package_ap,
     trait_entry, trait_list, notation, esc, glossary_entry, catalog_card, MANIFEST, dice_sprite)
 from adapter import Export, render_body, search_records
+from components import mini_entry, profile_facts
+from architecture import load, render_architecture
+from context_links import linker
 
 def build(export_dir, output, base):
     e=Export(export_dir)
@@ -21,7 +24,7 @@ def build(export_dir, output, base):
     def route(target):
         rid,sep,anchor=e.resolve(target).partition('#')
         return base+'records/'+quote(rid,safe='.')+'/'+('#'+quote(anchor,safe='-_.') if sep else '')
-    nav=[('Home',base),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Glossary',base+'glossary/')]
+    nav=[('Home',base),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Adventures',base+'adventures/'),('Glossary',base+'glossary/')]
     assets=output/'assets';assets.mkdir()
     shutil.copytree(DESIGN/'styles',assets/'styles')
     shutil.copyfile(DESIGN/'components/interactions.js',assets/'interactions.js')
@@ -37,8 +40,13 @@ def build(export_dir, output, base):
     (output/"_includes/dice-sprite.html").write_text(etree.tostring(sprite,encoding="unicode"))
     art=DESIGN/'assets/illustration-drafts/vulcan.webp'
     if art.exists():shutil.copyfile(art,assets/'vulcan.webp')
+    architecture,review=load(e)
     data={'glossary':e.navigation['glossary'],'records':search_records(e),'aliases':e.aliases}
-    (assets/'search.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
+    section_for={r:sec['title'] for sec in e.navigation['field_guide']['sections'] for r in sec['record_ids']}
+    for r,d in data['records'].items():
+        d['category']=section_for.get(r,'Rulebook')
+        d['url']=route(r)
+        d['review']=r in review
     (assets/'init.js').write_text('''(async()=>{const base=document.documentElement.dataset.base;const data=await(await fetch(base+'assets/search.json')).json();
 function resolve(target){let [rid,a]=target.split('#'),seen=new Set();while(data.aliases[rid]){if(seen.has(rid))throw Error('Alias cycle');seen.add(rid);rid=data.aliases[rid]}return rid+(a?'#'+a:'')}
 function route(target){let [rid,a]=resolve(target).split('#');return base+'records/'+encodeURIComponent(rid)+'/'+(a?'#'+encodeURIComponent(a):'')}
@@ -62,20 +70,14 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         return '<ul>'+''.join(f'<li><a href="{esc(route(r))}">{esc(e.records[e.resolve(r).split("#")[0]]["metadata"]["title"])}</a></li>' for r in ids)+'</ul>'
     def listing(title,kind,items):
         return major_heading(title,kind)+items
-    page(Path('.'),'Home',listing('Division 12','Rules reference',''),home=True)
-    ch=e.navigation['chapters']
-    page(Path('rulebook'),'Rulebook',listing('Rulebook','Division 12',''.join(subheading(c['title'],id=k)+links(c['contents']) for k,c in ch.items())))
-    sections=e.navigation['field_guide']['sections']
-    page(Path('field-guide'),'Field Guide',listing('Field Guide','Division 12','<ul>'+''.join(f'<li><a href="{base}field-guide/{s["id"]}/">{esc(s["title"])}</a></li>' for s in sections)+'</ul>'))
-    for s in sections:
-        cards='<div class="st-cards">'+''.join(catalog_card(e.records[r]['metadata'],route(r)) for r in s['record_ids'])+'</div>'
-        page(Path('field-guide')/s['id'],s['title'],listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+cards))
-    page(Path('glossary'),'Glossary',listing('Glossary','Division 12','<button type="button" data-st-glossary>Search Glossary</button>'+''.join(glossary_entry(x,route(x['primary_target'])) for x in e.navigation['glossary'])))
+    bodies={}
+    add_context=linker(e,route)
     groups={'included':'included_traits','optional-expressions':'optional_rated_traits','physiological-options':'additional_traits','learned-abilities':'learned_traits','culture-choices':'recommended_traits'}
     for rid,entry in e.records.items():
         meta,source=e.read(rid);related=[]
         rendered=render_body(source,meta,route,related=related)
-        body=html.fragment_fromstring(rendered)
+        body=add_context(html.fragment_fromstring(rendered),rid)
+        bodies[rid]=html.tostring(body,encoding='unicode')
         if rid=='species.vulcan':
             # Replace only each known derived trait table, checking its actual rows against export associations.
             for anchor,key in groups.items():
@@ -96,6 +98,42 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         art_html=hero_art(base+'assets/vulcan.webp','Vulcans overlook a red desert landscape') if rid=='species.vulcan' and art.exists() else ''
         content=major_heading(meta['title'],label,id=rid,aside_html=package_ap(meta['stats']['package_ap']) if rid=='species.vulcan' else None)+html.tostring(body,encoding='unicode')
         page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage)
+    def mini(rid):
+        rid=e.resolve(rid).split('#')[0]
+        meta=e.records[rid]['metadata']
+        # Small skills/stunts can be used without leaving the current view. Avoid
+        # duplicate heading IDs: links to their original anchors stay canonical.
+        detail=''
+        if meta['type'] in ('skill','stunt','asset','complication'):
+            node=html.fragment_fromstring(bodies[rid])
+            if len(node.text_content())<=1800:
+                for n in node.xpath('.//*[@id]'):del n.attrib['id']
+                for a in node.xpath('.//a[starts-with(@href,"#")]'):a.set('href',route(rid)+a.get('href'))
+                detail=html.tostring(node,encoding='unicode')
+        return mini_entry(meta,route(rid),detail)
+    for r,d in data['records'].items():d['mini']=mini(r)
+    render_architecture(e,architecture,review,page,route,base,mini,bodies,data['records'])
+    page(Path('.'),'Home',listing('Division 12','Discover a Universe of Endless Wonder',''),home=True)
+    sections=e.navigation['field_guide']['sections']
+    page(Path('field-guide'),'Field Guide',listing('Field Guide','Division 12','<div class="st-filter-bar"><button type="button" data-catalog-search>Search Field Guide</button></div><div class="st-portal">'+''.join(f'<a href="{base}field-guide/{s["id"]}/">{esc(s["title"])}</a>' for s in sections)+'</div>'))
+    for s in sections:
+        rows=[]; filters=set()
+        for r in s['record_ids']:
+            meta=e.records[r]['metadata'];stats=meta.get('stats',{})
+            tags=[MANIFEST['record_families'][meta['type']]['label']]
+            for k in ('category','size','access','minor'):
+                v=stats.get(k)
+                if isinstance(v,str) and v and v!='—':tags.append(v)
+                elif k=='minor' and v is True:tags.append('Minor artifact')
+            if isinstance(stats.get('keywords'),list):tags.extend(str(x) for x in stats['keywords'])
+            filters.update(tags)
+            art_html=f'<img class="st-catalog-art" src="{base}assets/vulcan.webp" alt="Vulcans overlook a red desert landscape" loading="lazy">' if r=='species.vulcan' and art.exists() else ''
+            rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r)}</div>')
+        mode='st-catalog-gallery' if s['id'] in ('species','starships','lifeforms-individuals','artifacts') else 'st-trait-list'
+        controls='<div class="st-filter-bar"><label>Find an entry <input type="search" data-catalog-query></label><label>Filter <select data-catalog-filter><option value="">All entries</option>'+''.join(f'<option>{esc(t)}</option>' for t in sorted(filters))+'</select></label><span role="status" data-catalog-count></span></div>'
+        page(Path('field-guide')/s['id'],s['title'],listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'))
+    page(Path('glossary'),'Glossary',listing('Glossary','Division 12','<button type="button" data-st-glossary>Search Glossary</button>'+''.join(glossary_entry(x,route(x['primary_target'])) for x in e.navigation['glossary'])))
+    (assets/'search.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
     # Old IDs redirect without changing the canonical destination; preserve fragments.
     for alias in e.aliases:
         target=route(alias);p=output/'records'/alias/'index.html';p.parent.mkdir(parents=True,exist_ok=True)

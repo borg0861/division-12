@@ -613,7 +613,7 @@ sections:
     records:
     - rule.foundation-13-3-ship-awards
   '14':
-    title: NPCs and other NPCs
+    title: People, Creatures and Adversaries
     source_line: 2106
     records:
     - reference.personal-bestiary-guide

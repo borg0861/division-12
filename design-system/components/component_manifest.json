@@ -386,6 +386,24 @@
       "inputs": [
         "entries"
       ]
+    },
+    "MiniEntry": {
+      "function": "mini_entry",
+      "class": "st-mini-entry",
+      "inputs": [
+        "metadata",
+        "href",
+        "detail_html?"
+      ]
+    },
+    "ReadingLinks": {
+      "function": "reading_links",
+      "class": "st-breadcrumb",
+      "inputs": [
+        "crumbs",
+        "previous?",
+        "following?"
+      ]
     }
   },
   "resources": {

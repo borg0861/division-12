@@ -14,6 +14,8 @@ All 21 general skills have a d6 ceiling. Specialties begin at d8 and can reach d
 
 Buy d2, d4, and d6 for 9 AP in total. The first d8 specialty brings the total to 12 AP; another d8 specialty under that skill costs 3 AP. Starting untrained, a d12 specialty costs 18 AP including the parent skill. Reaching 2d12 costs 54 AP in total.
 
+Division and assignment Skill ratings are recommendations, not requirements for service affiliation or assignment. Professional Qualifications, station benefits and permanent command retain their specific prerequisites. Use the [Starfleet organization](ref:rule.foundation-12-10-starfleet-organization) and [optional training and archetypes](ref:rule.foundation-12-9-optional-training-and-archetypes) guidance to choose useful expertise.
+
 The catalog recommends Specialties likely to recur in play. Both the examples and their placement are suggestions. Players may propose new Specialties or a different parent Skill when their approach makes sense to the GM. A PC buys a given Specialty under only one parent. Starfleet Regulations can fit Knowledge or Administration. A Specialty can fit more than one Skill even if listed only once. Archaeology could fit Knowledge or Social Sciences. Tactics may fit Knowledge or Weapon Systems. Operations, Security and Command roles draw on several disciplines.
 
 The GM judges the training required for the attempted action. Consider experience, tools, assistance and circumstances. Anyone might follow instructions to transport a casualty. Repairing a transporter might require Engineering. Redesigning it for an unfamiliar organism might require specialized expertise. A permitted untrained attempt uses the Attribute and any applicable bonus dice.
