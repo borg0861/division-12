@@ -27,7 +27,7 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The wartime Caretaker initially welcomed United Earth's support. As the immediate panic and pressures of his early years as Caretaker subsided, the lasting effects of his wartime trauma became increasingly evident.
 
 - The wartime Caretaker's xenophobia was exacerbated by his trauma, but is not excused by it. Without that trauma he might have been better able to overcome his mistrust of aliens. His trauma response instead led him toward reclusion and increasing distrust, even of previously trusted friends and allies.
-- A meaningful defection by someone he had once trusted implicitly further exacerbated his distrust. The identity, circumstances, motivations and consequences of that defection remain open.
+- A meaningful defection by someone he had once trusted implicitly further exacerbated his distrust. The defection was a genuine betrayal of the institution, not merely a principled disagreement with the Caretaker. His increasingly extreme response also alienated loyal colleagues, including people who genuinely wanted to help him. His legitimate sense of betrayal does not validate his subsequent choices. The defector's identity, specific actions, motivations and consequences remain open.
 
 ### Federation integration: approved continuity decisions
 
