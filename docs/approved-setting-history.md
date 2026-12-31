@@ -55,6 +55,11 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The Aenar woman who became the next Caretaker worked as a nurse near the disaster site for a couple of years before the Warehouse artifact selected her. This complements the existing account of her work as a civilian trauma specialist with the Andorian relief delegation, her compassionate care for the former Caretaker, and her eventual encounter with the distressed presence in the ruins.
 - Precise dates of the disaster, formation of Division 12 and the new Caretaker's selection remain unspecified.
 
+### Formation of Division 12 and Special Collections storehouse: approved continuity decisions
+
+- Division 12 was established from the outset as a legitimate multidisciplinary research and investigative branch of Starfleet, with Special Collections as its classified component. Its founding philosophy acknowledged the Vulcan approach: pursue scientific explanations for anomalies, and contain and isolate those that cannot yet be adequately explained. The structure also protects the classified nature of artifacts.
+- United Earth had attempted to rename Warehouse 14, but the old Caretaker insisted on retaining its name. The new Aenar Caretaker had no personal connection to the historical Warehouses. After she took over, the Warehouse name was retired and the principal facility became the Special Collections storehouse. Warehouse 14 was therefore the final numbered Warehouse; Warehouse 15 is superseded terminology, not an official historical designation.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
