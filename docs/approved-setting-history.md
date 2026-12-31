@@ -60,6 +60,13 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - Division 12 was established from the outset as a legitimate multidisciplinary research and investigative branch of Starfleet, with Special Collections as its classified component. Its founding philosophy acknowledged the Vulcan approach: pursue scientific explanations for anomalies, and contain and isolate those that cannot yet be adequately explained. The structure also protects the classified nature of artifacts.
 - United Earth had attempted to rename Warehouse 14, but the old Caretaker insisted on retaining its name. The new Aenar Caretaker had no personal connection to the historical Warehouses. After she took over, the Warehouse name was retired and the principal facility became the Special Collections storehouse. Warehouse 14 was therefore the final numbered Warehouse; Warehouse 15 is superseded terminology, not an official historical designation.
 
+### The first century: approved continuity decisions
+
+- Leave the period between the establishment of the Special Collections storehouse and the original series era broadly open, without inventing specific historical incidents.
+- Common procedures took time to stabilize, particularly within Special Collections.
+- Each founding member world had withheld something during integration. The nature of the withheld material and the circumstances of its eventual discovery remain open.
+- Addressing these omissions required Special Collections to leverage and gain political and institutional power over time.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
