@@ -24,6 +24,8 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - In the aftermath of World War III, the surviving Warehouse was unknown even to world leaders. An incident involving an escaped artifact brought its existence back to the attention of the nascent United Earth government. The specific artifact, circumstances and timing remain open.
 - The incident's investigators were initially not particularly flexible-minded. On examining surviving records, they were astonished by the extent of the Warehouse's work and how effectively its existence had been kept secret. The discovery prompted debate, after which United Earth decided to support the program and preserve its classified status.
 
+- The wartime Caretaker initially welcomed United Earth's support. As the immediate panic and pressures of his early years as Caretaker subsided, the lasting effects of his wartime trauma became increasingly evident.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
