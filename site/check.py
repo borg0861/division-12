@@ -41,6 +41,7 @@ mind=next(g for g in search['glossary'] if g['term']=='Mind Meld')
 assert mind['explore_target']=='species.vulcan' and 'communicate directly' in mind['explore_summary']
 assert not search['records']['asset.mind-meld']['explore_text']
 assert 'Mind melds' in search['records']['species.vulcan']['explore_text']
+assert v.xpath('//main//div[@data-reader-view="explore"]//h2[normalize-space(.)="A body adapted to Vulcan"]')
 assert len(guide.xpath('//div[@class="st-portal"]/a[@data-reader-view="play"]'))==4
 assert 'data-full-content' in parsed['records/rule.action-resolution/index.html'].xpath('//main')[0].attrib
 assert not parsed['records/species.vulcan/index.html'].xpath('//main[@data-full-content]')

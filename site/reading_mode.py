@@ -26,7 +26,7 @@ def extract(rid,meta,body):
             text=n.text_content().strip()
             if n.tag in ('h2','h3','h4'):
                 if n.get('id')=='profile':active=False
-                elif text=='A body adapted to Vulcan':active=True
+                elif text=='A body adapted to Vulcan':active=True;out.append((text,'h'))
                 elif text=='Playing a Vulcan':active=False
                 elif n.tag=='h2' and active:out.append((text,'h'))
             elif n.tag=='p' and active and not text.startswith('Era note:'):out.append((text,'p'))

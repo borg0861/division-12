@@ -70,9 +70,11 @@
     document.querySelectorAll('[data-reader-choice]').forEach(a=>a.addEventListener('click',()=>applyMode(a.dataset.readerChoice,true)));
     document.querySelectorAll('[data-reader-toggle]').forEach(c=>c.addEventListener('change',()=>applyMode(c.checked?'play':'explore',true)));
     // Expand only the current branch of the adaptive vertical menu.
-    const candidates=[...menu?.querySelectorAll('a[href]')||[]].filter(a=>a.href.split('#')[0]===location.href.split('#')[0]|| (a.href.endsWith('/')&&location.href.startsWith(a.href)&&a.href!==location.origin+document.documentElement.dataset.base));
+    const breadcrumbTargets=new Set([...document.querySelectorAll('.st-breadcrumb a[href]')].map(a=>a.href));
+    const currentPage=location.href.split('#')[0];
+    const candidates=[...menu?.querySelectorAll('a[href]')||[]].filter(a=>a.href.split('#')[0]===currentPage||breadcrumbTargets.has(a.href)||(a.href.endsWith('/')&&location.href.startsWith(a.href)&&a.href!==location.origin+document.documentElement.dataset.base));
     const current=candidates.sort((a,b)=>b.href.length-a.href.length)[0];
-    if(current){current.setAttribute('aria-current','page');let branch=current.closest('details');while(branch){branch.open=true;branch=branch.parentElement?.closest('details');}}
+    if(current){current.setAttribute('aria-current',current.href===location.href?'page':'location');let branch=current.closest('details');while(branch){branch.open=true;branch=branch.parentElement?.closest('details');}}
 
     const setMenu=(open)=>{if(!menu||!menuButton)return;menu.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));};
     const setRuleSearch=(open,focus=true)=>{if(!rulePanel||!searchButton)return;rulePanel.hidden=!open;searchButton.setAttribute('aria-expanded',String(open));if(open){setMenu(false);if(focus)ruleInput?.focus();}else if(focus)searchButton.focus();};
