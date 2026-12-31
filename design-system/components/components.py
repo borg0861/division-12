@@ -43,7 +43,7 @@ def related_rules(links):
     if not links:return ''
     unique={}
     for target,href,label in links:unique.setdefault(target,(href,label))
-    return '<nav class="st-related-rules" aria-label="Related rules"><strong>Related rules</strong><ul>'+''.join(f'<li><a href="{esc(href)}" data-record-ref="{esc(target)}">{esc(label)}</a></li>' for target,(href,label) in unique.items())+'</ul></nav>'
+    return '<nav class="st-related-rules" data-reader-view="play" aria-label="Related rules"><strong>Related rules</strong><ul>'+''.join(f'<li><a href="{esc(href)}" data-record-ref="{esc(target)}">{esc(label)}</a></li>' for target,(href,label) in unique.items())+'</ul></nav>'
 
 def package_ap(value):
     return f'<span class="st-package-ap"><span class="st-package-ap-label">Package {term("AP","AP")}</span><strong>{esc(value)}</strong></span>'
@@ -199,14 +199,19 @@ def profile_facts(metadata):
 def catalog_card(metadata,href):
     kind=MANIFEST['record_families'][metadata['type']]['label']
     return f'<article class="st-card" data-record-id="{esc(metadata["id"])}"><span class="st-card-kind">{esc(kind)}</span><h3><a href="{esc(href)}" data-record-ref="{esc(metadata["id"])}">{esc(metadata["title"])}</a></h3><p>{esc(metadata.get("summary",""))}</p></article>'
-def mini_entry(metadata,href,detail_html=''):
+def mini_entry(metadata,href,detail_html='',explore_summary=None,explore_detail=''):
     """Compact native disclosure with canonical summary, facts and permanent destination."""
     kind=MANIFEST['record_families'][metadata['type']]['label']
+    summary=esc(metadata.get("summary",""))
+    details=profile_facts(metadata)+detail_html
+    if explore_summary is not None:
+        summary=f'<span data-reader-view="play">{summary}</span><span data-reader-view="explore">{esc(explore_summary)}</span>'
+        details=f'<div data-reader-view="play">{details}</div><div data-reader-view="explore">{explore_detail}</div>'
     return (f'<details class="st-trait-entry st-mini-entry" data-record-id="{esc(metadata["id"])}">'
             f'<summary class="st-trait-summary"><span class="st-trait-name">{esc(metadata["title"])}</span>'
-            f'<span class="st-trait-ratings">{esc(kind)}</span><span class="st-trait-description">{esc(metadata.get("summary",""))}</span>'
+            f'<span class="st-trait-ratings">{esc(kind)}</span><span class="st-trait-description">{summary}</span>'
             '<span class="st-trait-chevron" aria-hidden="true"></span></summary>'
-            f'<div class="st-trait-detail">{profile_facts(metadata)}{detail_html}'
+            f'<div class="st-trait-detail">{details}'
             f'<p><a href="{esc(href)}" data-record-ref="{esc(metadata["id"])}">Full entry</a></p></div></details>')
 
 def reading_links(crumbs,previous=None,following=None):
@@ -219,15 +224,16 @@ def reading_links(crumbs,previous=None,following=None):
     return trail,adjacent+'</nav>'
 
 def glossary_entry(entry,href):
-    return f'<article class="st-glossary-entry"><h3>{esc(entry["term"])}</h3><p>{esc(entry["summary"])}</p><a href="{esc(href)}" data-record-ref="{esc(entry["primary_target"])}">Full rule</a></article>'
+    return f'<article class="st-glossary-entry"><h3>{esc(entry["term"])}</h3><p>{esc(entry["summary"])}</p><a href="{esc(href)}" data-record-ref="{esc(entry["primary_target"])}">{"Full entry" if entry.get("explore_view") else "Full rule"}</a></article>'
 def term(term,label=None):
     return f'<button class="st-term" type="button" data-st-term="{esc(term)}">{esc(label or term)}</button>'
-def header(identity,links,hero=False,context=None,home_href='#main'):
+def header(identity,links,hero=False,context=None,home_href='#main',navigation_html=None):
     """Compact main navigation; hero mode starts over artwork and pins on scroll."""
     menu_icon='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     search_icon='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     ctx=f'<span class="st-nav-context">{esc(context)}</span>' if context else ''
     rows=''.join(f'<a href="{esc(href)}">{esc(title)}</a>' for title,href in links)
+    if navigation_html is not None:rows=navigation_html
     return f'<a class="st-skip" href="#main">Skip to content</a><header class="st-header" data-mode="{"hero" if hero else "standard"}"><div class="st-nav-row"><button class="st-nav-icon" type="button" data-st-menu aria-label="Menu" aria-expanded="false" aria-controls="st-menu">{menu_icon}</button><a class="st-brand" href="{esc(home_href)}">{esc(identity)}</a>{ctx}<button class="st-nav-icon" type="button" data-st-search-toggle aria-label="Search site" aria-expanded="false" aria-controls="st-rule-search-panel">{search_icon}</button></div><nav id="st-menu" class="st-menu" aria-label="Main navigation" hidden>{rows}<button class="st-nav-link" type="button" data-st-glossary>Quick glossary</button></nav><section id="st-rule-search-panel" class="st-rule-search-panel" aria-label="Site search" hidden><input id="st-rule-search" type="search" aria-label="Search site" placeholder="Search rules, terms, equipment…" autocomplete="off"><div id="st-rule-search-results" class="st-rule-search-results"></div></section></header>'
 
 def site_footer(links,home_href,rights_notice=None):

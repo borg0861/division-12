@@ -3,9 +3,13 @@
   <button type="button" data-home-reset hidden>Reset home preference</button>
 </div>
 <section id="st-home-expanded">
-  <p>An unofficial tabletop roleplaying game centered on Starfleet Division 12 and Special Collections.</p>
+  <p>An unofficial Star Trek and Warehouse 13 crossover setting and tabletop roleplaying game.</p>
   <p>Investigate the unexplained. Discover unfamiliar lifeforms, unexpected interactions, and extraordinary artifacts. Adventures make room for discovery, understanding, cooperation, preservation and conflict.</p>
 </section>
+<nav class="st-portal st-home-entry" aria-label="Choose a reading path">
+  <a data-reader-choice="explore" href="{{ '/universe/' | relative_url }}"><strong>Explore</strong><span>Discover Division 12 and its universe of endless wonder.</span></a>
+  <a data-reader-choice="play" href="{{ '/rulebook/' | relative_url }}"><strong>Play</strong><span>Experience your own adventures in Division 12.</span></a>
+</nav>
 <nav class="st-portal" aria-label="Choose a destination">
   <a href="{{ '/rulebook/' | relative_url }}">Rulebook</a>
   <a href="{{ '/field-guide/' | relative_url }}">Field Guide</a>
@@ -13,8 +17,8 @@
   <a href="{{ '/glossary/' | relative_url }}">Glossary</a>
 </nav>
 <nav class="st-filter-bar" aria-label="Starting points">
-  <a href="{{ '/rulebook/introduction/welcome/' | relative_url }}">New to Division 12</a>
-  <a href="{{ '/rulebook/character/creation/' | relative_url }}">Create a character</a>
-  <a href="{{ '/rulebook/gm/' | relative_url }}">Running the game</a>
+  <a href="{{ '/universe/welcome/' | relative_url }}">New to Division 12</a>
+  <a data-reader-view="play" href="{{ '/rulebook/character/creation/' | relative_url }}">Create a character</a>
+  <a data-reader-view="play" href="{{ '/rulebook/gm/' | relative_url }}">Running the game</a>
   <button type="button" data-home-search>Search</button>
 </nav>

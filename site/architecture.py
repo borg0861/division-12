@@ -157,7 +157,8 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
     ap=Path('adventures')
     practice=[r for r in e.records if r.startswith(('reference.playtest-','reference.quick-playtest-','reference.mixed-scale-playtest-'))]
     text=major_heading('Adventures','Division 12')+para('Complete adventures will appear here when approved. New Inductees is planned but is not yet available.')
-    text+=subheading('Practice scenes')+para('These existing examples help you try the rules; they are not complete adventures.')+'<div class="st-trait-list">'+''.join(mini(r) for r in practice)+'</div>'
+    text+='<div data-reader-view="play">'+subheading('Practice scenes')+para('These existing examples help you try the rules; they are not complete adventures.')+'<div class="st-trait-list">'+''.join(mini(r) for r in practice)+'</div></div><div data-reader-view="explore"><p>Spoiler-free adventure dossiers will appear here when approved.</p></div>'
     page(ap,'Adventures',text)
     search_page('page:adventures','Adventures','Practice scenes and complete adventures when available.',ap,'Adventures')
+    search_data['page:adventures'].update(audience='setting',explore_summary='Spoiler-free adventure dossiers will appear when approved.',explore_text='Adventure dossiers')
     for r in practice: search_data[r]['category']='Adventures'

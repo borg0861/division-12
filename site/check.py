@@ -11,6 +11,7 @@ for rid in data['records']:
     if f'records/{rid}/index.html' not in parsed:errors.append('missing '+rid)
 for alias in data['navigation']['aliases']:
     if f'records/{alias}/index.html' not in parsed:errors.append('missing alias '+alias)
+id_cache={path:set(doc.xpath('//@id')) for path,doc in parsed.items()}
 for path,doc in parsed.items():
     ids=doc.xpath('//@id')
     # The canonical record IDs and renderer-generated anchors must be unique in each document.
@@ -22,10 +23,10 @@ for path,doc in parsed.items():
         elif u.path.startswith(a.base):dest=unquote(u.path[len(a.base):])+'index.html'
         else:continue
         if dest not in parsed:errors.append(f'{path}: missing destination {href}');continue
-        if u.fragment and unquote(u.fragment) not in parsed[dest].xpath('//@id'):errors.append(f'{path}: missing fragment {href}')
+        if u.fragment and unquote(u.fragment) not in id_cache[dest]:errors.append(f'{path}: missing fragment {href}')
 v=parsed['records/species.vulcan/index.html'];count=len(v.xpath('//details[@class="st-trait-entry"]'))
 assert count==sum(len(x) for k,x in data['records']['species.vulcan']['species_associations'].items() if k!='recommended_skills'),count
-for path in ('rulebook/index.html','rulebook/character/creation/index.html','adventures/index.html','field-guide/index.html','glossary/index.html'):
+for path in ('rulebook/index.html','rulebook/character/creation/index.html','adventures/index.html','field-guide/index.html','glossary/index.html','universe/index.html','universe/welcome/index.html'):
     if path not in parsed:errors.append('Missing navigation destination '+path)
 guide=parsed['field-guide/index.html']
 assert len(guide.xpath('//div[@class="st-portal"]/a'))==10
@@ -33,6 +34,16 @@ for sec in data['navigation']['field_guide']['sections']:
     doc=parsed['field-guide/'+sec['id']+'/index.html']
     assert len(doc.xpath('//*[@data-catalog-entry]'))==len(sec['record_ids']),sec['id']
     assert len(doc.xpath('//details[contains(@class,"st-mini-entry")]'))==len(sec['record_ids']),sec['id']
+search=json.loads((a.site/'assets/search.json').read_text())
+assert all(r.get('audience') in ('shared','setting','mechanical') for k,r in search['records'].items() if k in data['records'])
+assert len(search['glossary'])==215
+mind=next(g for g in search['glossary'] if g['term']=='Mind Meld')
+assert mind['explore_target']=='species.vulcan' and 'communicate directly' in mind['explore_summary']
+assert not search['records']['asset.mind-meld']['explore_text']
+assert 'Mind melds' in search['records']['species.vulcan']['explore_text']
+assert len(guide.xpath('//div[@class="st-portal"]/a[@data-reader-view="play"]'))==4
+assert 'data-full-content' in parsed['records/rule.action-resolution/index.html'].xpath('//main')[0].attrib
+assert not parsed['records/species.vulcan/index.html'].xpath('//main[@data-full-content]')
 subprocess.run([sys.executable,str(Path(__file__).with_name('architecture_regression.py')),'--export',str(a.export)],check=True)
 print(f'{len(parsed)} HTML documents; {count} Vulcan trait disclosures; {len(errors)} link/ID errors')
 for e in errors[:40]:print(e)

@@ -50,8 +50,36 @@ with tempfile.TemporaryDirectory() as root:
             link=page.locator('main a[data-record-ref]').first
             link.focus();assert page.locator('.st-preview').is_visible()
             page.keyboard.press('Escape');assert not page.locator('.st-preview').is_visible()
+            # Explore is a curated path; an intentional rules link does not reset preference.
+            page.goto(home,wait_until='networkidle')
+            page.locator('[data-reader-choice="explore"]').click()
+            page.wait_for_load_state('networkidle')
+            assert page.url.endswith('/universe/')
+            assert page.locator('html').get_attribute('data-reading-mode')=='explore'
+            page.locator('[data-st-menu]').click()
+            assert not page.locator('#st-menu .st-menu-branch[data-reader-view="play"]').is_visible()
+            assert not page.locator('[data-reader-toggle]').is_checked()
+            page.goto(home+'field-guide/',wait_until='networkidle')
+            assert page.locator('.st-portal a:visible').count()==6
+            page.goto(url,wait_until='networkidle')
+            assert not page.locator('.st-trait-entry').first.is_visible()
+            assert page.locator('main .st-content > [data-reader-view="explore"]').get_by_text('A body adapted to Vulcan',exact=True).is_visible()
+            assert page.locator('main [data-reader-view="explore"] a[data-glossary-term="Mind Meld"]').count()>0
+            page.locator('[data-st-search-toggle]').click()
+            page.locator('#st-rule-search').fill('Mind Meld')
+            assert not page.locator('#st-rule-search-results [data-record-id="asset.mind-meld"]').count()
+            assert page.locator('#st-rule-search-results').get_by_text('Mind Meld',exact=True).count()>0
+            page.goto(home+'records/rule.action-resolution/',wait_until='networkidle')
+            assert page.locator('main[data-full-content]').is_visible()
+            assert page.locator('html').get_attribute('data-reading-mode')=='explore'
+            page.goto(url,wait_until='networkidle')
+            page.locator('[data-st-menu]').click()
+            page.locator('[data-reader-toggle]').check()
+            assert page.locator('.st-trait-entry').first.is_visible()
+            page.reload(wait_until='networkidle')
+            assert page.locator('html').get_attribute('data-reading-mode')=='play'
             assert not errors,errors
-            print(f'{width}px: native disclosure, width, keyboard, menu, glossary and canonical search passed')
+            print(f'{width}px: native disclosure, keyboard, menu, glossary, search and Explore/Play persistence passed')
             page.close()
         touch=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
         touch.goto(url.split('records/')[0]+'records/rule.action-resolution/',wait_until='networkidle')

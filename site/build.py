@@ -12,6 +12,7 @@ from adapter import Export, render_body, search_records
 from components import mini_entry, profile_facts, reading_links
 from architecture import load, render_architecture, section_path
 from context_links import linker
+from reading_mode import extract, classification, view, setting_pages, MECHANICAL_CATALOGS, SETTING, SHARED, sentences, descriptive_links
 
 def build(export_dir, output, base):
     e=Export(export_dir)
@@ -24,7 +25,7 @@ def build(export_dir, output, base):
     def route(target):
         rid,sep,anchor=e.resolve(target).partition('#')
         return base+'records/'+quote(rid,safe='.')+'/'+('#'+quote(anchor,safe='-_.') if sep else '')
-    nav=[('Home',base),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Adventures',base+'adventures/'),('Glossary',base+'glossary/')]
+    nav=[('Home',base),('Division 12',base+'universe/'),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Adventures',base+'adventures/'),('Glossary',base+'glossary/')]
     assets=output/'assets';assets.mkdir()
     shutil.copytree(DESIGN/'styles',assets/'styles')
     shutil.copyfile(DESIGN/'components/interactions.js',assets/'interactions.js')
@@ -41,6 +42,23 @@ def build(export_dir, output, base):
     art=DESIGN/'assets/illustration-drafts/vulcan.webp'
     if art.exists():shutil.copyfile(art,assets/'vulcan.webp')
     architecture,review=load(e)
+    reading_config=yaml.safe_load((ROOT/'site/reading_mode.yaml').read_text())
+    def navlink(title,path):return f'<a href="{esc(base+path)}">{esc(title)}</a>'
+    def branch(title,path,children,play_only=False):
+        return f'<details class="st-menu-branch"'+(' data-reader-view="play"' if play_only else '')+f'><summary>{esc(title)}</summary>{navlink("Overview",path)}{children}</details>'
+    setting_nav=branch('Division 12','universe/',''.join(navlink(c['title'],'universe/'+c['id']+'/') for c in reading_config['chapters']))
+    rule_parts=''
+    for part in architecture['parts']:
+        chs=''
+        for c in part['chapters']:
+            path=f'rulebook/{part["id"]}/{c["id"]}/'
+            ss=''.join(navlink(sec['title'],path+sec['id']+'/' if c.get('split') else path+'#'+sec['id']) for sec in c['sections'])
+            chs+=branch(c['title'],path,ss)
+        rule_parts+=branch(part['title'],f'rulebook/{part["id"]}/',chs)
+    rule_nav=view('explore',navlink('Rulebook','rulebook/'))+branch('Rulebook','rulebook/',rule_parts,True)
+    field_nav=branch('Field Guide','field-guide/',''.join(view('play',navlink(sec['title'],'field-guide/'+sec['id']+'/')) if sec['id'] in MECHANICAL_CATALOGS else navlink(sec['title'],'field-guide/'+sec['id']+'/') for sec in e.navigation['field_guide']['sections']))
+    navigation_html=navlink('Home','')+setting_nav+rule_nav+field_nav+navlink('Adventures','adventures/')+navlink('Glossary','glossary/')+'<label class="st-mode-control"><input type="checkbox" data-reader-toggle checked> Show game mechanics</label>'
+
     data={'glossary':e.navigation['glossary'],'records':search_records(e),'aliases':e.aliases}
     section_for={r:sec['title'] for sec in e.navigation['field_guide']['sections'] for r in sec['record_ids']}
     for r,d in data['records'].items():
@@ -51,26 +69,27 @@ def build(export_dir, output, base):
 function resolve(target){let [rid,a]=target.split('#'),seen=new Set();while(data.aliases[rid]){if(seen.has(rid))throw Error('Alias cycle');seen.add(rid);rid=data.aliases[rid]}return rid+(a?'#'+a:'')}
 function route(target){let [rid,a]=resolve(target).split('#');return base+'records/'+encodeURIComponent(rid)+'/'+(a?'#'+encodeURIComponent(a):'')}
 StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.error('Navigation initialization failed',e));''')
-    def page(path,title,content,related=(),artwork='',context='Division 12',onpage=(),home=False):
+    def page(path,title,content,related=(),artwork='',context='Division 12',onpage=(),home=False,full=False):
         p=output/path/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
         # Shared component renderers provide semantic fragments. Jekyll owns the page
         # shell, asset links, home navigation, overlays, and final static publishing.
         metadata={
-            'layout':'default', 'title':title, 'hero':bool(artwork), 'home':home,
+            'layout':'default', 'title':title, 'hero':bool(artwork), 'home':home, 'full_content':full or str(path).startswith('rulebook'),
             'entry_url':route(e.navigation['entry_record']),
             'permalink':'/' if path==Path('.') else '/'+path.as_posix()+'/',
             'render_with_liquid':False,
-            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base),
+            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base,navigation_html=navigation_html),
             'artwork':artwork, 'side_nav_html':side_nav(onpage),
             'footer_html':footer(context),
             'site_footer_html':site_footer(related,base,rights_notice=config['fan_project_notice']),
         }
         p.write_text('---\n'+yaml.safe_dump(metadata,allow_unicode=True,sort_keys=False,width=100000)+'---\n'+content,encoding='utf-8')
     def links(ids):
-        return '<ul>'+''.join(f'<li><a href="{esc(route(r))}">{esc(e.records[e.resolve(r).split("#")[0]]["metadata"]["title"])}</a></li>' for r in ids)+'</ul>'
+        return '<ul>'+''.join(f'<li data-reader-view="play"><a href="{esc(route(r))}">{esc(e.records[e.resolve(r).split("#")[0]]["metadata"]["title"])}</a></li>' for r in ids)+'</ul>'
     def listing(title,kind,items):
         return major_heading(title,kind)+items
     bodies={}
+    reading_info={}
     add_context=linker(e,route)
     catalog_locations={r:(sec['title'],base+'field-guide/'+sec['id']+'/') for sec in e.navigation['field_guide']['sections'] for r in sec['record_ids']}
     reading_locations={}
@@ -83,6 +102,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
     def crumbs(r,meta):
         items=[('Home',base)]
         if r in catalog_locations:items.extend([('Field Guide',base+'field-guide/'),catalog_locations[r]])
+        elif r in SETTING:items.append(('Division 12',base+'universe/'))
         elif r.startswith(('reference.playtest-','reference.quick-playtest-','reference.mixed-scale-playtest-')):items.append(('Adventures',base+'adventures/'))
         elif r in reading_locations:items.extend([('Rulebook',base+'rulebook/'),reading_locations[r]])
         else:items.append(('Rulebook',base+'rulebook/'))
@@ -94,6 +114,11 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         rendered=render_body(source,meta,route,related=related)
         body=add_context(html.fragment_fromstring(rendered),rid)
         bodies[rid]=html.tostring(body,encoding='unicode')
+        summary,descriptive=extract(rid,meta,bodies[rid])
+        descriptive=descriptive_links(descriptive,reading_config,route)
+        audience=classification(rid,meta,summary)
+        reading_info[rid]={'audience':audience,'explore_summary':summary,'explore_html':descriptive,'explore_text':html.fragment_fromstring(descriptive,create_parent='div').text_content() if descriptive else ''}
+        data['records'][rid].update(reading_info[rid])
         if rid=='species.vulcan':
             # Replace only each known derived trait table, checking its actual rows against export associations.
             for anchor,key in groups.items():
@@ -112,8 +137,12 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             target=e.resolve(ref);related.append((target,route(target),e.records[target.split('#')[0]]['metadata']['title']))
         label='Field Guide / Species' if rid=='species.vulcan' else MANIFEST['record_families'][meta['type']]['label']
         art_html=hero_art(base+'assets/vulcan.webp','Vulcans overlook a red desert landscape') if rid=='species.vulcan' and art.exists() else ''
-        content=crumbs(rid,meta)+major_heading(meta['title'],label,id=rid,aside_html=package_ap(meta['stats']['package_ap']) if rid=='species.vulcan' else None)+html.tostring(body,encoding='unicode')
-        page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage)
+        full_body=html.tostring(body,encoding='unicode')
+        if audience!='mechanical':
+            full_body=view('explore',descriptive or '<p>Descriptive material is not yet available.</p>')+view('play',full_body)
+        aside=view('play',package_ap(meta['stats']['package_ap'])) if rid=='species.vulcan' else None
+        content=crumbs(rid,meta)+major_heading(meta['title'],label,id=rid,aside_html=aside)+full_body
+        page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage,full=audience=='mechanical')
     def mini(rid):
         rid=e.resolve(rid).split('#')[0]
         meta=e.records[rid]['metadata']
@@ -126,12 +155,30 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
                 for n in node.xpath('.//*[@id]'):del n.attrib['id']
                 for a in node.xpath('.//a[starts-with(@href,"#")]'):a.set('href',route(rid)+a.get('href'))
                 detail=html.tostring(node,encoding='unicode')
+        info=reading_info[rid]
+        if info['audience']!='mechanical':
+            return mini_entry(meta,route(rid),detail,info['explore_summary'],info['explore_html'] or '<p>Descriptive material is not yet available.</p>')
         return mini_entry(meta,route(rid),detail)
     for r,d in data['records'].items():d['mini']=mini(r)
     render_architecture(e,architecture,review,page,route,base,mini,bodies,data['records'])
+    setting_pages(e,page,base,route,reading_info,data['records'])
+    # Contextual definitions reuse actual selected prose, even where the RPG term points to a Trait.
+    for g in data['glossary']:
+        target=e.resolve(g['primary_target']).split('#')[0]
+        g['explore_target']=target if reading_info[target]['audience']!='mechanical' else None
+        g['explore_summary']=reading_info[target]['explore_summary'] if g['explore_target'] else ''
+        mapped=reading_config['glossary'].get(g['term'])
+        if mapped:
+            # Paragraph text is joined by the renderer; match sentence by explicit prefix.
+            # Use source paragraphs rather than concatenated text to preserve boundaries.
+            nodes=html.fragment_fromstring(reading_info[mapped['record']]['explore_html'],create_parent='div').xpath('.//p')
+            candidates=[sentence for p in nodes for sentence in sentences(p.text_content()) if sentence.startswith(mapped['starts'])]
+            assert len(candidates)==1,(g['term'],candidates)
+            g['explore_target']=mapped['record'];g['explore_summary']=candidates[0]
+        if not g['explore_summary']:g['explore_target']=None
     page(Path('.'),'Home',listing('Division 12','Discover a Universe of Endless Wonder',''),home=True)
     sections=e.navigation['field_guide']['sections']
-    page(Path('field-guide'),'Field Guide',listing('Field Guide','Division 12','<div class="st-filter-bar"><button type="button" data-catalog-search>Search Field Guide</button></div><div class="st-portal">'+''.join(f'<a href="{base}field-guide/{s["id"]}/">{esc(s["title"])}</a>' for s in sections)+'</div>'))
+    page(Path('field-guide'),'Field Guide',listing('Field Guide','Division 12','<div class="st-filter-bar"><button type="button" data-catalog-search>Search Field Guide</button></div><div class="st-portal">'+''.join(f'<a '+('data-reader-view="play" ' if s['id'] in MECHANICAL_CATALOGS else '')+f'href="{base}field-guide/{s["id"]}/">{esc(s["title"])}</a>' for s in sections)+'</div>'))
     for s in sections:
         rows=[]; filters=set()
         for r in s['record_ids']:
@@ -147,8 +194,9 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r)}</div>')
         mode='st-catalog-gallery' if s['id'] in ('species','starships','lifeforms-individuals','artifacts') else 'st-trait-list'
         controls='<div class="st-filter-bar"><label>Find an entry <input type="search" data-catalog-query></label><label>Filter <select data-catalog-filter><option value="">All entries</option>'+''.join(f'<option>{esc(t)}</option>' for t in sorted(filters))+'</select></label><span role="status" data-catalog-count></span></div>'
-        page(Path('field-guide')/s['id'],s['title'],reading_links([('Home',base),('Field Guide',base+'field-guide/'),(s['title'],None)])[0]+listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'))
-    page(Path('glossary'),'Glossary',listing('Glossary','Division 12','<button type="button" data-st-glossary>Search Glossary</button>'+''.join(glossary_entry(x,route(x['primary_target'])) for x in e.navigation['glossary'])))
+        page(Path('field-guide')/s['id'],s['title'],reading_links([('Home',base),('Field Guide',base+'field-guide/'),(s['title'],None)])[0]+listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'),full=s['id'] in MECHANICAL_CATALOGS)
+    page(Path('glossary'),'Glossary',listing('Glossary','Division 12','<button type="button" data-st-glossary>Search Glossary</button>'+''.join(view('play',glossary_entry(x,route(x['primary_target'])))+(view('explore',glossary_entry({**x,'summary':x['explore_summary'],'primary_target':x['explore_target'],'explore_view':True},route(x['explore_target']))) if x['explore_target'] else '') for x in data['glossary'])))
+    print('Explore descriptive coverage:',sum(bool(x['explore_text']) for x in reading_info.values()),'records; partial or missing profiles remain editorial work.')
     (assets/'search.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
     # Old IDs redirect without changing the canonical destination; preserve fragments.
     for alias in e.aliases:

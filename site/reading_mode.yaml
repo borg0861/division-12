@@ -1,0 +1,35 @@
+# Curated setting reading sequence; no new facts or duplicated rules.
+chapters:
+- id: welcome
+  title: Welcome to Division 12
+  records: [rule.foundation-15-1-the-mandate]
+- id: starfleet
+  title: Starfleet and the Federation
+  # Current source covers custodial traditions and Federation administration.
+  records: [rule.foundation-15-6-the-principal-facility-and-satellite-sites]
+- id: special-collections
+  title: Special Collections
+  records: [rule.foundation-15-4-special-collections, rule.foundation-15-5-historical-succession]
+- id: artifacts
+  title: Artifacts and Anomalies
+  records: [rule.foundation-15-2-what-makes-an-artifact]
+  catalogs: [artifacts, anomalies-phenomena]
+- id: peoples
+  title: The Peoples of the Galaxy
+  catalogs: [species, lifeforms-individuals]
+- id: technology
+  title: Technology and Exploration
+  catalogs: [equipment, starships]
+- id: life
+  title: Life in Division 12
+# Explicit fictional definitions available in already-approved Vulcan descriptive prose.
+glossary:
+  Mind Meld:
+    record: species.vulcan
+    starts: Mind melds take this ability further
+  Pon Farr:
+    record: species.vulcan
+    starts: Vulcans are also subject to
+  Touch Telepathy:
+    record: species.vulcan
+    starts: Through physical contact
