@@ -141,3 +141,57 @@ An entire galaxy awaits, filled with civilizations, their histories, their treas
 For generations, the people of the Warehouses have had the privilege of exploring and discovering these marvels.
 
 Now we welcome you to an entire universe of endless wonder.
+
+## Artifacts and Anomalies
+
+In a universe where people travel faster than light, transport themselves from one world to another and carry on conversations with computers, what qualifies as extraordinary?
+
+Starfleet has encountered beings capable of altering reality, civilizations that exist outside our conventional understanding of time, and natural phenomena that challenge some of our most fundamental scientific principles. Things that would have seemed utterly impossible centuries ago are now part of everyday life in the Federation.
+
+And yet, the universe continues to surprise us.
+
+### Anomalies
+
+An anomaly is something that defies our current understanding of the universe. It might be an unusual natural phenomenon, an unfamiliar form of life or the unexpected behavior of an otherwise familiar technology.
+
+Many anomalies eventually yield to scientific investigation. Understanding them can lead to remarkable discoveries, entirely new fields of research and technologies that improve the lives of countless people.
+
+Others continue to confound even the most brilliant minds in the Federation.
+
+### Artifacts
+
+Among the most peculiar discoveries investigated by Division 12 are objects known as artifacts.
+
+An artifact might be an ancient ceremonial mask, a child's favorite toy, a piece of sophisticated technology or something as seemingly insignificant as a handwritten letter. Artifacts can also be substances, structures or even entire regions of space.
+
+What makes an artifact extraordinary is not necessarily its age, origin or appearance, but the properties it possesses that established science cannot adequately explain.
+
+The most unassuming object in a room might turn out to be its greatest mystery.
+
+### Understanding the Extraordinary
+
+Division 12 operates on the assumption that there is a scientific explanation for every artifact, even if discovering that explanation remains beyond our capabilities.
+
+Over the centuries, researchers have learned a great deal about individual artifacts. They have discovered how to activate their properties, reproduce their effects, contain them and, in some cases, put them to beneficial use.
+
+Understanding why an artifact behaves the way it does is another matter entirely. Researchers may spend centuries working with an artifact without discovering the underlying principles that make its extraordinary properties possible.
+
+### Where Do Artifacts Come From?
+
+There are many possible origins for artifacts. Some may arise from naturally occurring phenomena, exposure to unusual environments or extraordinary biological processes. Others may be the products of scientific experiments, unfamiliar technologies or interactions with other realities.
+
+Many artifacts have no identifiable origin at all.
+
+One particularly fascinating discovery is that the properties of certain artifacts are demonstrably connected to the experiences or inclinations of people associated with them.
+
+Did those people somehow impart their qualities to the objects? Did the objects influence the people? Or is there something else at work that accounts for both?
+
+Despite decades of dedicated research into this question, scientists are no closer to an answer.
+
+### Every Artifact Has a Story
+
+Artifacts invite us to explore more than their unusual properties. Every object has a history. Who made it? Who treasured it? What has it witnessed? How did it come to possess such extraordinary qualities?
+
+Sometimes, understanding the people connected to an artifact is every bit as important as understanding the artifact itself.
+
+For the investigators of Special Collections, uncovering these stories is one of the great joys of their work. Every discovery adds to our understanding of the universe, and every unanswered question presents another opportunity to explore it.
