@@ -21,7 +21,8 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The loss of records during World War III is consistent with this gap. Do not establish whether Claudia was the wartime successor's immediate predecessor.
 - Preserve the already authoritative history in [Historical succession](../canonical/rules/foundation-15-5-historical-succession.md). Do not establish an exact date for Warehouse 13's destruction or Warehouse 14's establishment without further approval.
 
-- In the aftermath of World War III, the surviving Warehouse was unknown even to world leaders. An as-yet unspecified event brought its existence back to the attention of the nascent United Earth government. The nature and timing of that event remain open.
+- In the aftermath of World War III, the surviving Warehouse was unknown even to world leaders. An incident involving an escaped artifact brought its existence back to the attention of the nascent United Earth government. The specific artifact, circumstances and timing remain open.
+- The incident's investigators were initially not particularly flexible-minded. On examining surviving records, they were astonished by the extent of the Warehouse's work and how effectively its existence had been kept secret. The discovery prompted debate, after which United Earth decided to support the program and preserve its classified status.
 
 ### Reference candidates
 
