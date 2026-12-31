@@ -30,7 +30,8 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 
 - The formation of the Federation was already well advanced when its prospective member civilizations reached the agreed final-stage exchange of state secrets. They proceeded with the exchange despite considerable apprehension about disclosing sensitive programs.
 - United Earth was particularly nervous about revealing the existence of the Warehouses, given the Vulcan emphasis on logic and the inexplicable properties of the holdings. To humanity's relief and surprise, the Vulcans revealed a comparable program of their own.
-- Do not establish the exact nature, name or history of the Vulcan program, nor the individual revelations of the other founding members, without further approval.
+- The Vulcan program predates Earth's Warehouse tradition, but was not overall more advanced. Vulcan emphasis on careful examination and exhaustive research slowed its rate of advancement while giving its researchers a deeper understanding and greater ability to use certain artifacts.
+- The exact name, dates, detailed history and holdings of the Vulcan program remain open; so do the particular revelations of the other founding members.
 
 ### Reference candidates
 
