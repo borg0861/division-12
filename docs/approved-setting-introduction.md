@@ -195,3 +195,73 @@ Artifacts invite us to explore more than their unusual properties. Every object 
 Sometimes, understanding the people connected to an artifact is every bit as important as understanding the artifact itself.
 
 For the investigators of Special Collections, uncovering these stories is one of the great joys of their work. Every discovery adds to our understanding of the universe, and every unanswered question presents another opportunity to explore it.
+
+## Life in Division 12
+
+What sort of person chooses to spend their life investigating the unexplained?
+
+As it turns out, all sorts of people!
+
+Division 12 brings together people from across the Federation, united by their curiosity and a desire to better understand the universe. Their backgrounds, interests, personalities and reasons for joining are as varied as the mysteries they investigate.
+
+### The People
+
+You might encounter a historian fascinated by the folklore of distant worlds, an engineer who delights in taking apart unfamiliar technology, or a physician whose research into unusual biological phenomena has taken their career in an unexpected direction.
+
+Some personnel have spent decades serving aboard Starfleet vessels. Others have devoted much of their lives to academic research. Some are natural adventurers, while others would much rather spend an afternoon in the archives.
+
+Everyone brings their own experiences and perspectives to the work. An observation that seems insignificant to one person might be the very thing that allows another to unravel a mystery.
+
+You never quite know whose peculiar interests are going to come in handy.
+
+### A Flexible Mind
+
+Expertise is enormously valuable in Division 12, but so is the willingness to question the very things you've spent your life learning.
+
+Investigating the extraordinary requires a certain intellectual flexibility. Sometimes the most promising explanation for a phenomenon seems utterly absurd. Sometimes every reasonable explanation turns out to be wrong. And sometimes, despite your best efforts, there simply isn't an explanation to be found with what you currently know.
+
+The people who thrive in Division 12 are those who can say, “I don't know,” with genuine enthusiasm. They are willing to entertain peculiar ideas, reconsider their assumptions and take seriously observations that others might readily dismiss.
+
+This doesn't mean abandoning scientific rigor or accepting every outlandish theory that comes along. It means recognizing the limitations of our knowledge without allowing those limitations to dictate what we believe is possible.
+
+After all, discovering that something you thought you understood is far stranger than you ever imagined can be a rather wonderful experience.
+
+### The Work
+
+Life in Division 12 can take many forms. Researchers might spend years studying a particularly fascinating phenomenon, while field investigators travel from world to world following up on reports of unusual occurrences.
+
+Special Collections personnel have the added privilege and responsibility of working directly with artifacts. Some specialize in recovering them, others in understanding their properties, preserving them or finding ways to safely put them to use.
+
+An assignment might take you to an archaeological excavation, a diplomatic reception, a remote research station or a small community where something decidedly peculiar has been happening.
+
+Even the most routine assignment has the potential to become something extraordinary.
+
+### The Community
+
+Imagine the conversations that take place over dinner when your colleagues spend their days investigating the inexplicable.
+
+Working in Division 12 offers the opportunity to develop friendships with people whose lives and experiences might be remarkably different from your own. You'll encounter fascinating personalities, unconventional thinkers, passionate researchers and people with wonderfully obscure areas of expertise.
+
+Among the personnel of Special Collections, there is also the camaraderie that comes from sharing a rather extraordinary secret. There are experiences that are difficult to explain to anyone who hasn't encountered an artifact firsthand.
+
+These are the people with whom you'll share your discoveries, celebrate your successes and laugh about the occasional mishap long after everyone has recovered from it.
+
+### The Responsibility
+
+The discoveries made by Division 12 can have profound implications for individuals, communities and entire civilizations.
+
+Understanding a phenomenon is sometimes easier than deciding what ought to be done about it. An artifact might be dangerous but hold tremendous cultural significance to the people who possess it. A remarkable discovery might offer enormous benefits while presenting equally extraordinary risks.
+
+These questions rarely have simple answers. Compassion, integrity and good judgment are every bit as valuable as scientific expertise.
+
+For the personnel of Special Collections, the responsibility is particularly significant. They are entrusted with discoveries that few others know exist and must often make difficult decisions about their care and use.
+
+### Finding Your Place
+
+Perhaps you've always dreamed of exploring distant worlds. Perhaps there's a particular mystery you've spent your life trying to unravel. Or perhaps your interests have led you somewhere you never expected to find yourself.
+
+Whatever brought you here, Division 12 offers an opportunity to pursue your passions, share in the discoveries of others and contribute something meaningful to our understanding of the universe.
+
+There's room for all sorts of people here.
+
+What will you discover?
