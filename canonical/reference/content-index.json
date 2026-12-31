@@ -1,0 +1,4568 @@
+{
+  "stunt.a-stitch-in-time": {
+    "path": "stunt/a-stitch-in-time.md",
+    "title": "A Stitch in Time",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.adapt": {
+    "path": "stunt/adapt.md",
+    "title": "Adapt",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.an-honorable-death": {
+    "path": "stunt/an-honorable-death.md",
+    "title": "An Honorable Death",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.back-door": {
+    "path": "stunt/back-door.md",
+    "title": "Back Door",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.back-on-your-feet": {
+    "path": "stunt/back-on-your-feet.md",
+    "title": "Back on Your Feet",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.blockade": {
+    "path": "stunt/blockade.md",
+    "title": "Blockade",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.brace": {
+    "path": "stunt/brace.md",
+    "title": "Brace",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.breaching-fire": {
+    "path": "stunt/breaching-fire.md",
+    "title": "Breaching Fire",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.breakthrough": {
+    "path": "stunt/breakthrough.md",
+    "title": "Breakthrough",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.buy-time": {
+    "path": "stunt/buy-time.md",
+    "title": "Buy Time",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.bypass": {
+    "path": "stunt/bypass.md",
+    "title": "Bypass",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.captivating-presence": {
+    "path": "stunt/captivating-presence.md",
+    "title": "Captivating Presence",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.catch-your-breath": {
+    "path": "stunt/catch-your-breath.md",
+    "title": "Catch Your Breath",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.cellular-disruption": {
+    "path": "stunt/cellular-disruption.md",
+    "title": "Cellular Disruption",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.challenge": {
+    "path": "stunt/challenge.md",
+    "title": "Challenge",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.common-ground": {
+    "path": "stunt/common-ground.md",
+    "title": "Common Ground",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.concentrated-fire": {
+    "path": "stunt/concentrated-fire.md",
+    "title": "Concentrated Fire",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.concession": {
+    "path": "stunt/concession.md",
+    "title": "Concession",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.conservation": {
+    "path": "stunt/conservation.md",
+    "title": "Conservation",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.contingency": {
+    "path": "stunt/contingency.md",
+    "title": "Contingency",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.controlled-experiment": {
+    "path": "stunt/controlled-experiment.md",
+    "title": "Controlled Experiment",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.coordinated-assault": {
+    "path": "stunt/coordinated-assault.md",
+    "title": "Coordinated Assault",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.cover-your-tracks": {
+    "path": "stunt/cover-your-tracks.md",
+    "title": "Cover Your Tracks",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.create-advantage": {
+    "path": "stunt/create-advantage.md",
+    "title": "Create Advantage",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.crossfire": {
+    "path": "stunt/crossfire.md",
+    "title": "Crossfire",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.deduction": {
+    "path": "stunt/deduction.md",
+    "title": "Deduction",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.defensive-flourish": {
+    "path": "stunt/defensive-flourish.md",
+    "title": "Defensive Flourish",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.defuse": {
+    "path": "stunt/defuse.md",
+    "title": "Defuse",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.destabilize": {
+    "path": "stunt/destabilize.md",
+    "title": "Destabilize",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.devastating-blow": {
+    "path": "stunt/devastating-blow.md",
+    "title": "Devastating Blow",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.direct-assistance": {
+    "path": "stunt/direct-assistance.md",
+    "title": "Direct Assistance",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.disable": {
+    "path": "stunt/disable.md",
+    "title": "Disable",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.disarm": {
+    "path": "stunt/disarm.md",
+    "title": "Disarm",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.discrepancy": {
+    "path": "stunt/discrepancy.md",
+    "title": "Discrepancy",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.disintegrate": {
+    "path": "stunt/disintegrate.md",
+    "title": "Disintegrate",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.double-team": {
+    "path": "stunt/double-team.md",
+    "title": "Double-Team",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.draw-their-fire": {
+    "path": "stunt/draw-their-fire.md",
+    "title": "Draw Their Fire",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.duck-and-weave": {
+    "path": "stunt/duck-and-weave.md",
+    "title": "Duck and Weave",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.effective-treatment": {
+    "path": "stunt/effective-treatment.md",
+    "title": "Effective Treatment",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.exploit-weakness": {
+    "path": "stunt/exploit-weakness.md",
+    "title": "Exploit Weakness",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.expose": {
+    "path": "stunt/expose.md",
+    "title": "Expose",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.fail-safe": {
+    "path": "stunt/fail-safe.md",
+    "title": "Fail-Safe",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.ferocious-assault": {
+    "path": "stunt/ferocious-assault.md",
+    "title": "Ferocious Assault",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.find-the-opening": {
+    "path": "stunt/find-the-opening.md",
+    "title": "Find the Opening",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.follow-the-trail": {
+    "path": "stunt/follow-the-trail.md",
+    "title": "Follow the Trail",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.follow-through": {
+    "path": "stunt/follow-through.md",
+    "title": "Follow Through",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.fortune-favors-the-bold": {
+    "path": "stunt/fortune-favors-the-bold.md",
+    "title": "Fortune Favors the Bold",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.ghost-in-the-machine": {
+    "path": "stunt/ghost-in-the-machine.md",
+    "title": "Ghost in the Machine",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.give-nothing-away": {
+    "path": "stunt/give-nothing-away.md",
+    "title": "Give Nothing Away",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.good-instincts": {
+    "path": "stunt/good-instincts.md",
+    "title": "Good Instincts",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.grapple": {
+    "path": "stunt/grapple.md",
+    "title": "Grapple",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.group-tactics": {
+    "path": "stunt/group-tactics.md",
+    "title": "Group Tactics",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.guarded-strike": {
+    "path": "stunt/guarded-strike.md",
+    "title": "Guarded Strike",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.guardian-angel": {
+    "path": "stunt/guardian-angel.md",
+    "title": "Guardian Angel",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.hamstring": {
+    "path": "stunt/hamstring.md",
+    "title": "Hamstring",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.hard-evidence": {
+    "path": "stunt/hard-evidence.md",
+    "title": "Hard Evidence",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.hidden-message": {
+    "path": "stunt/hidden-message.md",
+    "title": "Hidden Message",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.hinder": {
+    "path": "stunt/hinder.md",
+    "title": "Hinder",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.history-repeats-itself": {
+    "path": "stunt/history-repeats-itself.md",
+    "title": "History Repeats Itself",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.hold-your-ground": {
+    "path": "stunt/hold-your-ground.md",
+    "title": "Hold Your Ground",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.hook-and-pull": {
+    "path": "stunt/hook-and-pull.md",
+    "title": "Hook and Pull",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.identify-vulnerability": {
+    "path": "stunt/identify-vulnerability.md",
+    "title": "Identify Vulnerability",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.inside-job": {
+    "path": "stunt/inside-job.md",
+    "title": "Inside Job",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.insight": {
+    "path": "stunt/insight.md",
+    "title": "Insight",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.integrated-care": {
+    "path": "stunt/integrated-care.md",
+    "title": "Integrated Care",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.interpose": {
+    "path": "stunt/interpose.md",
+    "title": "Interpose",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.jury-rig": {
+    "path": "stunt/jury-rig.md",
+    "title": "Jury Rig",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.keep-their-heads-down": {
+    "path": "stunt/keep-their-heads-down.md",
+    "title": "Keep Their Heads Down",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.knock-prone": {
+    "path": "stunt/knock-prone.md",
+    "title": "Knock Prone",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.layers-of-deception": {
+    "path": "stunt/layers-of-deception.md",
+    "title": "Layers of Deception",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.lead-by-example": {
+    "path": "stunt/lead-by-example.md",
+    "title": "Lead by Example",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.make-it-so": {
+    "path": "stunt/make-it-so.md",
+    "title": "Make It So",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.make-progress": {
+    "path": "stunt/make-progress.md",
+    "title": "Make Progress",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.mass-treatment": {
+    "path": "stunt/mass-treatment.md",
+    "title": "Mass Treatment",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.misdirection": {
+    "path": "stunt/misdirection.md",
+    "title": "Misdirection",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.nerve-pinch": {
+    "path": "stunt/nerve-pinch.md",
+    "title": "Nerve Pinch",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.one-two-punch": {
+    "path": "stunt/one-two-punch.md",
+    "title": "One-Two Punch",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.optimize": {
+    "path": "stunt/optimize.md",
+    "title": "Optimize",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.overclock": {
+    "path": "stunt/overclock.md",
+    "title": "Overclock",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.pattern-recognition": {
+    "path": "stunt/pattern-recognition.md",
+    "title": "Pattern Recognition",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.peer-review": {
+    "path": "stunt/peer-review.md",
+    "title": "Peer Review",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.penetrating-strike": {
+    "path": "stunt/penetrating-strike.md",
+    "title": "Penetrating Strike",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.perfect-timing": {
+    "path": "stunt/perfect-timing.md",
+    "title": "Perfect Timing",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.plant-doubt": {
+    "path": "stunt/plant-doubt.md",
+    "title": "Plant Doubt",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.pounce": {
+    "path": "stunt/pounce.md",
+    "title": "Pounce",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.precise-strike": {
+    "path": "stunt/precise-strike.md",
+    "title": "Precise Strike",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.protect-another": {
+    "path": "stunt/protect-another.md",
+    "title": "Protect Another",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.quick-thinking": {
+    "path": "stunt/quick-thinking.md",
+    "title": "Quick Thinking",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.rally": {
+    "path": "stunt/rally.md",
+    "title": "Rally",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.rapid-intervention": {
+    "path": "stunt/rapid-intervention.md",
+    "title": "Rapid Intervention",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.read-the-room": {
+    "path": "stunt/read-the-room.md",
+    "title": "Read the Room",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.reconstruction": {
+    "path": "stunt/reconstruction.md",
+    "title": "Reconstruction",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.remote-access": {
+    "path": "stunt/remote-access.md",
+    "title": "Remote Access",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.reposition": {
+    "path": "stunt/reposition.md",
+    "title": "Reposition",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.repurpose": {
+    "path": "stunt/repurpose.md",
+    "title": "Repurpose",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.reputation-precedes-you": {
+    "path": "stunt/reputation-precedes-you.md",
+    "title": "Reputation Precedes You",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.second-wind": {
+    "path": "stunt/second-wind.md",
+    "title": "Second Wind",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.seize-the-initiative": {
+    "path": "stunt/seize-the-initiative.md",
+    "title": "Seize the Initiative",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.set-up": {
+    "path": "stunt/set-up.md",
+    "title": "Set Up",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.shield-disruption": {
+    "path": "stunt/shield-disruption.md",
+    "title": "Shield Disruption",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.silver-tongue": {
+    "path": "stunt/silver-tongue.md",
+    "title": "Silver Tongue",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.skirmish": {
+    "path": "stunt/skirmish.md",
+    "title": "Skirmish",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.soothe": {
+    "path": "stunt/soothe.md",
+    "title": "Soothe",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.spectral-tracking": {
+    "path": "stunt/spectral-tracking.md",
+    "title": "Spectral Tracking",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.spray-and-pray": {
+    "path": "stunt/spray-and-pray.md",
+    "title": "Spray and Pray",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.stabilize": {
+    "path": "stunt/stabilize.md",
+    "title": "Stabilize",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.stagger": {
+    "path": "stunt/stagger.md",
+    "title": "Stagger",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.staggered-volley": {
+    "path": "stunt/staggered-volley.md",
+    "title": "Staggered Volley",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.steady-nerves": {
+    "path": "stunt/steady-nerves.md",
+    "title": "Steady Nerves",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.subdue": {
+    "path": "stunt/subdue.md",
+    "title": "Subdue",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.suppressing-fire": {
+    "path": "stunt/suppressing-fire.md",
+    "title": "Suppressing Fire",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.sway-the-crowd": {
+    "path": "stunt/sway-the-crowd.md",
+    "title": "Sway the Crowd",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.sweeping-strike": {
+    "path": "stunt/sweeping-strike.md",
+    "title": "Sweeping Strike",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.symptom-management": {
+    "path": "stunt/symptom-management.md",
+    "title": "Symptom Management",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.take-cover": {
+    "path": "stunt/take-cover.md",
+    "title": "Take Cover",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.take-responsibility": {
+    "path": "stunt/take-responsibility.md",
+    "title": "Take Responsibility",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.targeted-barrage": {
+    "path": "stunt/targeted-barrage.md",
+    "title": "Targeted Barrage",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.the-right-question": {
+    "path": "stunt/the-right-question.md",
+    "title": "The Right Question",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.this-isnt-right": {
+    "path": "stunt/this-isnt-right.md",
+    "title": "This Isn’t Right",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.threefold-assault": {
+    "path": "stunt/threefold-assault.md",
+    "title": "Threefold Assault",
+    "type": "stunt",
+    "source": "Foundations §12.7"
+  },
+  "stunt.trailblazer": {
+    "path": "stunt/trailblazer.md",
+    "title": "Trailblazer",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.vicious-strike": {
+    "path": "stunt/vicious-strike.md",
+    "title": "Vicious Strike",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "stunt.warning-cry": {
+    "path": "stunt/warning-cry.md",
+    "title": "Warning Cry",
+    "type": "stunt",
+    "source": "Foundations §11.3"
+  },
+  "stunt.weapon-bind": {
+    "path": "stunt/weapon-bind.md",
+    "title": "Weapon Bind",
+    "type": "stunt",
+    "source": "Foundations §6.9"
+  },
+  "adversary.assimilation-drone": {
+    "path": "adversary/assimilation-drone.md",
+    "title": "Assimilation drone",
+    "type": "adversary",
+    "source": "Personal Bestiary / Borg personnel"
+  },
+  "adversary.border-commander": {
+    "path": "adversary/border-commander.md",
+    "title": "Border commander",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.borg-maintenance-detail": {
+    "path": "adversary/borg-maintenance-detail.md",
+    "title": "Borg maintenance detail",
+    "type": "adversary",
+    "source": "Personal Bestiary / Borg personnel"
+  },
+  "adversary.cardassian-boarding-detail": {
+    "path": "adversary/cardassian-boarding-detail.md",
+    "title": "Cardassian boarding detail",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.cardassian-interrogator": {
+    "path": "adversary/cardassian-interrogator.md",
+    "title": "Cardassian interrogator",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.civil-registrar": {
+    "path": "adversary/civil-registrar.md",
+    "title": "Civil registrar",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.collection-custodian": {
+    "path": "adversary/collection-custodian.md",
+    "title": "Collection custodian",
+    "type": "adversary",
+    "source": "Personal Bestiary / Civilian and covert personnel"
+  },
+  "adversary.collective-representative": {
+    "path": "adversary/collective-representative.md",
+    "title": "Collective representative",
+    "type": "adversary",
+    "source": "Personal Bestiary / Borg personnel"
+  },
+  "adversary.engineer": {
+    "path": "adversary/engineer.md",
+    "title": "Engineer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.ferengi-arms-dealer": {
+    "path": "adversary/ferengi-arms-dealer.md",
+    "title": "Ferengi arms dealer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Civilian and covert personnel"
+  },
+  "adversary.founder-infiltrator": {
+    "path": "adversary/founder-infiltrator.md",
+    "title": "Founder infiltrator",
+    "type": "adversary",
+    "source": "Personal Bestiary / Dominion personnel"
+  },
+  "adversary.freight-broker": {
+    "path": "adversary/freight-broker.md",
+    "title": "Freight broker",
+    "type": "adversary",
+    "source": "Personal Bestiary / Civilian and covert personnel"
+  },
+  "adversary.giant-burrowing-arthropod": {
+    "path": "adversary/giant-burrowing-arthropod.md",
+    "title": "Giant burrowing arthropod",
+    "type": "adversary",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "adversary.gorn-commander": {
+    "path": "adversary/gorn-commander.md",
+    "title": "Gorn commander",
+    "type": "adversary",
+    "source": "Personal Bestiary / Gorn encounters"
+  },
+  "adversary.gorn-hatchling": {
+    "path": "adversary/gorn-hatchling.md",
+    "title": "Gorn hatchling",
+    "type": "adversary",
+    "source": "Personal Bestiary / Gorn encounters"
+  },
+  "adversary.horta": {
+    "path": "adversary/horta.md",
+    "title": "Horta",
+    "type": "adversary",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "adversary.house-champion": {
+    "path": "adversary/house-champion.md",
+    "title": "House champion",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.house-retainer": {
+    "path": "adversary/house-retainer.md",
+    "title": "House retainer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.jemhadar-fire-team": {
+    "path": "adversary/jemhadar-fire-team.md",
+    "title": "Jem’Hadar fire team",
+    "type": "adversary",
+    "source": "Personal Bestiary / Dominion personnel"
+  },
+  "adversary.jemhadar-first": {
+    "path": "adversary/jemhadar-first.md",
+    "title": "Jem’Hadar First",
+    "type": "adversary",
+    "source": "Personal Bestiary / Dominion personnel"
+  },
+  "adversary.jemhadar-sentry": {
+    "path": "adversary/jemhadar-sentry.md",
+    "title": "Jem’Hadar sentry",
+    "type": "adversary",
+    "source": "Personal Bestiary / Dominion personnel"
+  },
+  "adversary.klingon-boarding-party": {
+    "path": "adversary/klingon-boarding-party.md",
+    "title": "Klingon boarding party",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.klingon-expedition-leader": {
+    "path": "adversary/klingon-expedition-leader.md",
+    "title": "Klingon expedition leader",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.le-matya": {
+    "path": "adversary/le-matya.md",
+    "title": "Le-matya",
+    "type": "adversary",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "adversary.line-officer": {
+    "path": "adversary/line-officer.md",
+    "title": "Line officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.m-113-salt-creature": {
+    "path": "adversary/m-113-salt-creature.md",
+    "title": "M-113 salt creature",
+    "type": "adversary",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "adversary.medical-officer": {
+    "path": "adversary/medical-officer.md",
+    "title": "Medical officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.mercenary-escort-leader": {
+    "path": "adversary/mercenary-escort-leader.md",
+    "title": "Mercenary escort leader",
+    "type": "adversary",
+    "source": "Personal Bestiary / Civilian and covert personnel"
+  },
+  "adversary.military-investigator": {
+    "path": "adversary/military-investigator.md",
+    "title": "Military investigator",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.mugato": {
+    "path": "adversary/mugato.md",
+    "title": "Mugato",
+    "type": "adversary",
+    "source": "Personal Bestiary / Wildlife"
+  },
+  "adversary.obsidian-order-operative": {
+    "path": "adversary/obsidian-order-operative.md",
+    "title": "Obsidian Order operative",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.officer-in-command": {
+    "path": "adversary/officer-in-command.md",
+    "title": "Officer in command",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.patrol-officer": {
+    "path": "adversary/patrol-officer.md",
+    "title": "Patrol officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Cardassian personnel"
+  },
+  "adversary.romulan-mission-commander": {
+    "path": "adversary/romulan-mission-commander.md",
+    "title": "Romulan mission commander",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.romulan-research-officer": {
+    "path": "adversary/romulan-research-officer.md",
+    "title": "Romulan research officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.romulan-security-detail": {
+    "path": "adversary/romulan-security-detail.md",
+    "title": "Romulan security detail",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.romulan-watch-officer": {
+    "path": "adversary/romulan-watch-officer.md",
+    "title": "Romulan watch officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.science-officer": {
+    "path": "adversary/science-officer.md",
+    "title": "Science officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.section-31-field-operative": {
+    "path": "adversary/section-31-field-operative.md",
+    "title": "Section 31 field operative",
+    "type": "adversary",
+    "source": "Personal Bestiary / Civilian and covert personnel"
+  },
+  "adversary.section-31-mission-director": {
+    "path": "adversary/section-31-mission-director.md",
+    "title": "Section 31 mission director",
+    "type": "adversary",
+    "source": "Personal Bestiary / Civilian and covert personnel"
+  },
+  "adversary.security-officer": {
+    "path": "adversary/security-officer.md",
+    "title": "Security officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.sehlat": {
+    "path": "adversary/sehlat.md",
+    "title": "Sehlat",
+    "type": "adversary",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "adversary.special-collections-agent": {
+    "path": "adversary/special-collections-agent.md",
+    "title": "Special Collections agent",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.starfleet-security-detail": {
+    "path": "adversary/starfleet-security-detail.md",
+    "title": "Starfleet security detail",
+    "type": "adversary",
+    "source": "Personal Bestiary / Starfleet personnel"
+  },
+  "adversary.tactical-drone": {
+    "path": "adversary/tactical-drone.md",
+    "title": "Tactical drone",
+    "type": "adversary",
+    "source": "Personal Bestiary / Borg personnel"
+  },
+  "adversary.tal-shiar-case-officer": {
+    "path": "adversary/tal-shiar-case-officer.md",
+    "title": "Tal Shiar case officer",
+    "type": "adversary",
+    "source": "Personal Bestiary / Klingon and Romulan personnel"
+  },
+  "adversary.targ": {
+    "path": "adversary/targ.md",
+    "title": "Targ",
+    "type": "adversary",
+    "source": "Personal Bestiary / Wildlife"
+  },
+  "adversary.vinculum-custodian": {
+    "path": "adversary/vinculum-custodian.md",
+    "title": "Vinculum custodian",
+    "type": "adversary",
+    "source": "Personal Bestiary / Borg personnel"
+  },
+  "adversary.vorta-field-administrator": {
+    "path": "adversary/vorta-field-administrator.md",
+    "title": "Vorta field administrator",
+    "type": "adversary",
+    "source": "Personal Bestiary / Dominion personnel"
+  },
+  "adversary.vorta-negotiator": {
+    "path": "adversary/vorta-negotiator.md",
+    "title": "Vorta negotiator",
+    "type": "adversary",
+    "source": "Personal Bestiary / Dominion personnel"
+  },
+  "archetype.academic": {
+    "path": "archetype/academic.md",
+    "title": "Academic",
+    "type": "archetype",
+    "source": "Professional Archetypes / Civilian"
+  },
+  "archetype.commanding-officer": {
+    "path": "archetype/commanding-officer.md",
+    "title": "Commanding Officer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Command"
+  },
+  "archetype.communications-officer": {
+    "path": "archetype/communications-officer.md",
+    "title": "Communications Officer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Communications"
+  },
+  "archetype.counselor": {
+    "path": "archetype/counselor.md",
+    "title": "Counselor",
+    "type": "archetype",
+    "source": "Professional Archetypes / Medical"
+  },
+  "archetype.cultural-specialist": {
+    "path": "archetype/cultural-specialist.md",
+    "title": "Cultural Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Diplomatic Services"
+  },
+  "archetype.damage-control-specialist": {
+    "path": "archetype/damage-control-specialist.md",
+    "title": "Damage Control Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Engineering"
+  },
+  "archetype.diplomat": {
+    "path": "archetype/diplomat.md",
+    "title": "Diplomat",
+    "type": "archetype",
+    "source": "Professional Archetypes / Diplomatic Services"
+  },
+  "archetype.executive-officer": {
+    "path": "archetype/executive-officer.md",
+    "title": "Executive Officer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Command"
+  },
+  "archetype.field-operative": {
+    "path": "archetype/field-operative.md",
+    "title": "Field Operative",
+    "type": "archetype",
+    "source": "Professional Archetypes / Intelligence"
+  },
+  "archetype.intelligence-analyst": {
+    "path": "archetype/intelligence-analyst.md",
+    "title": "Intelligence Analyst",
+    "type": "archetype",
+    "source": "Professional Archetypes / Intelligence"
+  },
+  "archetype.investigator": {
+    "path": "archetype/investigator.md",
+    "title": "Investigator",
+    "type": "archetype",
+    "source": "Professional Archetypes / Security and Tactical"
+  },
+  "archetype.journalist": {
+    "path": "archetype/journalist.md",
+    "title": "Journalist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Civilian"
+  },
+  "archetype.life-scientist": {
+    "path": "archetype/life-scientist.md",
+    "title": "Life Scientist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Science"
+  },
+  "archetype.linguist": {
+    "path": "archetype/linguist.md",
+    "title": "Linguist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Communications"
+  },
+  "archetype.logistics-specialist": {
+    "path": "archetype/logistics-specialist.md",
+    "title": "Logistics Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Coordination"
+  },
+  "archetype.merchant": {
+    "path": "archetype/merchant.md",
+    "title": "Merchant",
+    "type": "archetype",
+    "source": "Professional Archetypes / Civilian"
+  },
+  "archetype.navigator": {
+    "path": "archetype/navigator.md",
+    "title": "Navigator",
+    "type": "archetype",
+    "source": "Professional Archetypes / Flight Control"
+  },
+  "archetype.nurse": {
+    "path": "archetype/nurse.md",
+    "title": "Nurse",
+    "type": "archetype",
+    "source": "Professional Archetypes / Medical"
+  },
+  "archetype.operations-chief": {
+    "path": "archetype/operations-chief.md",
+    "title": "Operations Chief",
+    "type": "archetype",
+    "source": "Professional Archetypes / Coordination"
+  },
+  "archetype.physical-scientist": {
+    "path": "archetype/physical-scientist.md",
+    "title": "Physical Scientist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Science"
+  },
+  "archetype.physician": {
+    "path": "archetype/physician.md",
+    "title": "Physician",
+    "type": "archetype",
+    "source": "Professional Archetypes / Medical"
+  },
+  "archetype.research-specialist": {
+    "path": "archetype/research-specialist.md",
+    "title": "Research Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Science"
+  },
+  "archetype.security-officer": {
+    "path": "archetype/security-officer.md",
+    "title": "Security Officer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Security and Tactical"
+  },
+  "archetype.small-craft-pilot": {
+    "path": "archetype/small-craft-pilot.md",
+    "title": "Small Craft Pilot",
+    "type": "archetype",
+    "source": "Professional Archetypes / Flight Control"
+  },
+  "archetype.social-scientist": {
+    "path": "archetype/social-scientist.md",
+    "title": "Social Scientist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Science"
+  },
+  "archetype.starship-engineer": {
+    "path": "archetype/starship-engineer.md",
+    "title": "Starship Engineer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Engineering"
+  },
+  "archetype.starship-pilot": {
+    "path": "archetype/starship-pilot.md",
+    "title": "Starship Pilot",
+    "type": "archetype",
+    "source": "Professional Archetypes / Flight Control"
+  },
+  "archetype.surgeon": {
+    "path": "archetype/surgeon.md",
+    "title": "Surgeon",
+    "type": "archetype",
+    "source": "Professional Archetypes / Medical"
+  },
+  "archetype.systems-engineer": {
+    "path": "archetype/systems-engineer.md",
+    "title": "Systems Engineer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Engineering"
+  },
+  "archetype.tactical-officer": {
+    "path": "archetype/tactical-officer.md",
+    "title": "Tactical Officer",
+    "type": "archetype",
+    "source": "Professional Archetypes / Security and Tactical"
+  },
+  "archetype.technician": {
+    "path": "archetype/technician.md",
+    "title": "Technician",
+    "type": "archetype",
+    "source": "Professional Archetypes / Civilian"
+  },
+  "archetype.warp-specialist": {
+    "path": "archetype/warp-specialist.md",
+    "title": "Warp Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Engineering"
+  },
+  "archetype.weapons-specialist": {
+    "path": "archetype/weapons-specialist.md",
+    "title": "Weapons Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes / Security and Tactical"
+  },
+  "archetype.yeoman": {
+    "path": "archetype/yeoman.md",
+    "title": "Yeoman",
+    "type": "archetype",
+    "source": "Professional Archetypes / Command"
+  },
+  "asset.adaptive-expertise": {
+    "path": "asset/adaptive-expertise.md",
+    "title": "Adaptive Expertise",
+    "type": "asset",
+    "source": "Assets and Complications / Division 12"
+  },
+  "asset.air-of-mystery": {
+    "path": "asset/air-of-mystery.md",
+    "title": "Air of Mystery",
+    "type": "asset",
+    "source": "Assets and Complications / 26"
+  },
+  "asset.allure": {
+    "path": "asset/allure.md",
+    "title": "Allure",
+    "type": "asset",
+    "source": "Assets and Complications / 26"
+  },
+  "asset.alternate-identity": {
+    "path": "asset/alternate-identity.md",
+    "title": "Alternate Identity",
+    "type": "asset",
+    "source": "Assets and Complications / 26"
+  },
+  "asset.ambidextrous": {
+    "path": "asset/ambidextrous.md",
+    "title": "Ambidextrous",
+    "type": "asset",
+    "source": "Assets and Complications / 26"
+  },
+  "asset.animal-empathy": {
+    "path": "asset/animal-empathy.md",
+    "title": "Animal Empathy",
+    "type": "asset",
+    "source": "Assets and Complications / 27"
+  },
+  "asset.attuned-to-nature": {
+    "path": "asset/attuned-to-nature.md",
+    "title": "Attuned to Nature",
+    "type": "asset",
+    "source": "Assets and Complications / 27"
+  },
+  "asset.attuned-to-technology": {
+    "path": "asset/attuned-to-technology.md",
+    "title": "Attuned to Technology",
+    "type": "asset",
+    "source": "Assets and Complications / 27"
+  },
+  "asset.blue-blood": {
+    "path": "asset/blue-blood.md",
+    "title": "Blue Blood",
+    "type": "asset",
+    "source": "Assets and Complications / 27"
+  },
+  "asset.born-behind-the-wheel": {
+    "path": "asset/born-behind-the-wheel.md",
+    "title": "Born Behind the Wheel",
+    "type": "asset",
+    "source": "Assets and Complications / 27"
+  },
+  "asset.brawler": {
+    "path": "asset/brawler.md",
+    "title": "Brawler",
+    "type": "asset",
+    "source": "Assets and Complications / 28"
+  },
+  "asset.combat-ready": {
+    "path": "asset/combat-ready.md",
+    "title": "Combat Ready",
+    "type": "asset",
+    "source": "Assets and Complications / 28"
+  },
+  "asset.contacts": {
+    "path": "asset/contacts.md",
+    "title": "Contacts",
+    "type": "asset",
+    "source": "Assets and Complications / 28"
+  },
+  "asset.danger-sense": {
+    "path": "asset/danger-sense.md",
+    "title": "Danger Sense",
+    "type": "asset",
+    "source": "Assets and Complications / 28"
+  },
+  "asset.destiny": {
+    "path": "asset/destiny.md",
+    "title": "Destiny",
+    "type": "asset",
+    "source": "Assets and Complications / 28"
+  },
+  "asset.devoted-to-a-cause": {
+    "path": "asset/devoted-to-a-cause.md",
+    "title": "Devoted to a Cause",
+    "type": "asset",
+    "source": "Assets and Complications / 28"
+  },
+  "asset.enhanced-communication": {
+    "path": "asset/enhanced-communication.md",
+    "title": "Enhanced Communication",
+    "type": "asset",
+    "source": "Assets and Complications / 29"
+  },
+  "asset.enhanced-manipulation": {
+    "path": "asset/enhanced-manipulation.md",
+    "title": "Enhanced Manipulation",
+    "type": "asset",
+    "source": "Assets and Complications / 29"
+  },
+  "asset.enhanced-movement": {
+    "path": "asset/enhanced-movement.md",
+    "title": "Enhanced Movement",
+    "type": "asset",
+    "source": "Assets and Complications / 29"
+  },
+  "asset.enhanced-senses": {
+    "path": "asset/enhanced-senses.md",
+    "title": "Enhanced Senses",
+    "type": "asset",
+    "source": "Assets and Complications / 29"
+  },
+  "asset.faith": {
+    "path": "asset/faith.md",
+    "title": "Faith",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.fast-healer": {
+    "path": "asset/fast-healer.md",
+    "title": "Fast Healer",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.fast-on-your-feet": {
+    "path": "asset/fast-on-your-feet.md",
+    "title": "Fast on Your Feet",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.focused-hunter": {
+    "path": "asset/focused-hunter.md",
+    "title": "Focused Hunter",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.formidable-presence": {
+    "path": "asset/formidable-presence.md",
+    "title": "Formidable Presence",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.genetic-augmentation": {
+    "path": "asset/genetic-augmentation.md",
+    "title": "Genetic Augmentation",
+    "type": "asset",
+    "source": "Assets and Complications / Division 12"
+  },
+  "asset.good-natured": {
+    "path": "asset/good-natured.md",
+    "title": "Good Natured",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.hardy-constitution": {
+    "path": "asset/hardy-constitution.md",
+    "title": "Hardy Constitution",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.head-for-numbers": {
+    "path": "asset/head-for-numbers.md",
+    "title": "Head for Numbers",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.healers-touch": {
+    "path": "asset/healers-touch.md",
+    "title": "Healer’s Touch",
+    "type": "asset",
+    "source": "Assets and Complications / 30"
+  },
+  "asset.hideout": {
+    "path": "asset/hideout.md",
+    "title": "Hideout",
+    "type": "asset",
+    "source": "Assets and Complications / 31"
+  },
+  "asset.higher-education": {
+    "path": "asset/higher-education.md",
+    "title": "Higher Education",
+    "type": "asset",
+    "source": "Assets and Complications / 31"
+  },
+  "asset.immune": {
+    "path": "asset/immune.md",
+    "title": "Immune",
+    "type": "asset",
+    "source": "Assets and Complications / 31"
+  },
+  "asset.improvised-arms": {
+    "path": "asset/improvised-arms.md",
+    "title": "Improvised Arms",
+    "type": "asset",
+    "source": "Assets and Complications / Division 12"
+  },
+  "asset.in-plain-sight": {
+    "path": "asset/in-plain-sight.md",
+    "title": "In Plain Sight",
+    "type": "asset",
+    "source": "Assets and Complications / 31"
+  },
+  "asset.inherent-armor": {
+    "path": "asset/inherent-armor.md",
+    "title": "Inherent Armor",
+    "type": "asset",
+    "source": "Assets and Complications / 32"
+  },
+  "asset.inherent-weapons": {
+    "path": "asset/inherent-weapons.md",
+    "title": "Inherent Weapons",
+    "type": "asset",
+    "source": "Assets and Complications / 32"
+  },
+  "asset.intuitive-leaps": {
+    "path": "asset/intuitive-leaps.md",
+    "title": "Intuitive Leaps",
+    "type": "asset",
+    "source": "Assets and Complications / 32"
+  },
+  "asset.liberated-borg": {
+    "path": "asset/liberated-borg.md",
+    "title": "Liberated Borg",
+    "type": "asset",
+    "source": "Assets and Complications / Division 12"
+  },
+  "asset.light-sleeper": {
+    "path": "asset/light-sleeper.md",
+    "title": "Light Sleeper",
+    "type": "asset",
+    "source": "Assets and Complications / 32"
+  },
+  "asset.lightning-reflexes": {
+    "path": "asset/lightning-reflexes.md",
+    "title": "Lightning Reflexes",
+    "type": "asset",
+    "source": "Assets and Complications / 32"
+  },
+  "asset.lucky": {
+    "path": "asset/lucky.md",
+    "title": "Lucky",
+    "type": "asset",
+    "source": "Assets and Complications / 33"
+  },
+  "asset.natural-athlete": {
+    "path": "asset/natural-athlete.md",
+    "title": "Natural Athlete",
+    "type": "asset",
+    "source": "Assets and Complications / 33"
+  },
+  "asset.natural-leader": {
+    "path": "asset/natural-leader.md",
+    "title": "Natural Leader",
+    "type": "asset",
+    "source": "Assets and Complications / 33"
+  },
+  "asset.natural-linguist": {
+    "path": "asset/natural-linguist.md",
+    "title": "Natural Linguist",
+    "type": "asset",
+    "source": "Assets and Complications / 33"
+  },
+  "asset.photographic-memory": {
+    "path": "asset/photographic-memory.md",
+    "title": "Photographic Memory",
+    "type": "asset",
+    "source": "Assets and Complications / 33"
+  },
+  "asset.quick-learner": {
+    "path": "asset/quick-learner.md",
+    "title": "Quick Learner",
+    "type": "asset",
+    "source": "Assets and Complications / 33"
+  },
+  "asset.rank-and-privilege": {
+    "path": "asset/rank-and-privilege.md",
+    "title": "Rank and Privilege",
+    "type": "asset",
+    "source": "Assets and Complications / 34"
+  },
+  "asset.reputation": {
+    "path": "asset/reputation.md",
+    "title": "Reputation",
+    "type": "asset",
+    "source": "Assets and Complications / 34"
+  },
+  "asset.shadow": {
+    "path": "asset/shadow.md",
+    "title": "Shadow",
+    "type": "asset",
+    "source": "Assets and Complications / 34"
+  },
+  "asset.signature-item": {
+    "path": "asset/signature-item.md",
+    "title": "Signature Item",
+    "type": "asset",
+    "source": "Assets and Complications / 34"
+  },
+  "asset.simple-needs": {
+    "path": "asset/simple-needs.md",
+    "title": "Simple Needs",
+    "type": "asset",
+    "source": "Assets and Complications / 34"
+  },
+  "asset.steady-calm": {
+    "path": "asset/steady-calm.md",
+    "title": "Steady Calm",
+    "type": "asset",
+    "source": "Assets and Complications / 34"
+  },
+  "asset.sure-footed": {
+    "path": "asset/sure-footed.md",
+    "title": "Sure Footed",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.talented": {
+    "path": "asset/talented.md",
+    "title": "Talented",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.tough": {
+    "path": "asset/tough.md",
+    "title": "Tough",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.two-handed-fighting": {
+    "path": "asset/two-handed-fighting.md",
+    "title": "Two-Handed Fighting",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.unbreakable-will": {
+    "path": "asset/unbreakable-will.md",
+    "title": "Unbreakable Will",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.uncommon-knowledge": {
+    "path": "asset/uncommon-knowledge.md",
+    "title": "Uncommon Knowledge",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.unnatural-healing": {
+    "path": "asset/unnatural-healing.md",
+    "title": "Unnatural Healing",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "asset.wealthy": {
+    "path": "asset/wealthy.md",
+    "title": "Wealthy",
+    "type": "asset",
+    "source": "Assets and Complications / 35"
+  },
+  "complication.absent-minded": {
+    "path": "complication/absent-minded.md",
+    "title": "Absent Minded",
+    "type": "complication",
+    "source": "Assets and Complications / 38"
+  },
+  "complication.addiction": {
+    "path": "complication/addiction.md",
+    "title": "Addiction",
+    "type": "complication",
+    "source": "Assets and Complications / 38"
+  },
+  "complication.allergy": {
+    "path": "complication/allergy.md",
+    "title": "Allergy",
+    "type": "complication",
+    "source": "Assets and Complications / 38"
+  },
+  "complication.amnesia": {
+    "path": "complication/amnesia.md",
+    "title": "Amnesia",
+    "type": "complication",
+    "source": "Assets and Complications / 38"
+  },
+  "complication.amorous": {
+    "path": "complication/amorous.md",
+    "title": "Amorous",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.anger-issues": {
+    "path": "complication/anger-issues.md",
+    "title": "Anger Issues",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.animal-enmity": {
+    "path": "complication/animal-enmity.md",
+    "title": "Animal Enmity",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.anomalous-residue": {
+    "path": "complication/anomalous-residue.md",
+    "title": "Anomalous Residue",
+    "type": "complication",
+    "source": "Assets and Complications / Division 12"
+  },
+  "complication.bleeder": {
+    "path": "complication/bleeder.md",
+    "title": "Bleeder",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.combat-paralysis": {
+    "path": "complication/combat-paralysis.md",
+    "title": "Combat Paralysis",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.complex-needs": {
+    "path": "complication/complex-needs.md",
+    "title": "Complex Needs",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.contrarian": {
+    "path": "complication/contrarian.md",
+    "title": "Contrarian",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.coward": {
+    "path": "complication/coward.md",
+    "title": "Coward",
+    "type": "complication",
+    "source": "Assets and Complications / 39"
+  },
+  "complication.criminal-past": {
+    "path": "complication/criminal-past.md",
+    "title": "Criminal Past",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.crude": {
+    "path": "complication/crude.md",
+    "title": "Crude",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.dead-broke": {
+    "path": "complication/dead-broke.md",
+    "title": "Dead Broke",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.dead-inside": {
+    "path": "complication/dead-inside.md",
+    "title": "Dead Inside",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.displaced": {
+    "path": "complication/displaced.md",
+    "title": "Displaced",
+    "type": "complication",
+    "source": "Assets and Complications / Division 12"
+  },
+  "complication.duty": {
+    "path": "complication/duty.md",
+    "title": "Duty",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.eerie-presence": {
+    "path": "complication/eerie-presence.md",
+    "title": "Eerie Presence",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.forked-tongue": {
+    "path": "complication/forked-tongue.md",
+    "title": "Forked Tongue",
+    "type": "complication",
+    "source": "Assets and Complications / 40"
+  },
+  "complication.fragile": {
+    "path": "complication/fragile.md",
+    "title": "Fragile",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.glory-hound": {
+    "path": "complication/glory-hound.md",
+    "title": "Glory Hound",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.greedy": {
+    "path": "complication/greedy.md",
+    "title": "Greedy",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.gullible": {
+    "path": "complication/gullible.md",
+    "title": "Gullible",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.honest-to-a-fault": {
+    "path": "complication/honest-to-a-fault.md",
+    "title": "Honest to a Fault",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.hooked": {
+    "path": "complication/hooked.md",
+    "title": "Hooked",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.idealist": {
+    "path": "complication/idealist.md",
+    "title": "Idealist",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.illiterate": {
+    "path": "complication/illiterate.md",
+    "title": "Illiterate",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.illness": {
+    "path": "complication/illness.md",
+    "title": "Illness",
+    "type": "complication",
+    "source": "Assets and Complications / 41"
+  },
+  "complication.impaired-communication": {
+    "path": "complication/impaired-communication.md",
+    "title": "Impaired Communication",
+    "type": "complication",
+    "source": "Assets and Complications / 42"
+  },
+  "complication.impaired-manipulation": {
+    "path": "complication/impaired-manipulation.md",
+    "title": "Impaired Manipulation",
+    "type": "complication",
+    "source": "Assets and Complications / 42"
+  },
+  "complication.impaired-movement": {
+    "path": "complication/impaired-movement.md",
+    "title": "Impaired Movement",
+    "type": "complication",
+    "source": "Assets and Complications / 42"
+  },
+  "complication.impaired-senses": {
+    "path": "complication/impaired-senses.md",
+    "title": "Impaired Senses",
+    "type": "complication",
+    "source": "Assets and Complications / 42"
+  },
+  "complication.infamy": {
+    "path": "complication/infamy.md",
+    "title": "Infamy",
+    "type": "complication",
+    "source": "Assets and Complications / 42"
+  },
+  "complication.insatiable-curiosity": {
+    "path": "complication/insatiable-curiosity.md",
+    "title": "Insatiable Curiosity",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.klepto": {
+    "path": "complication/klepto.md",
+    "title": "Klepto",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.klutz": {
+    "path": "complication/klutz.md",
+    "title": "Klutz",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.lazy": {
+    "path": "complication/lazy.md",
+    "title": "Lazy",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.lightweight": {
+    "path": "complication/lightweight.md",
+    "title": "Lightweight",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.low-pain-threshold": {
+    "path": "complication/low-pain-threshold.md",
+    "title": "Low Pain Threshold",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.memorable": {
+    "path": "complication/memorable.md",
+    "title": "Memorable",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.neatfreak": {
+    "path": "complication/neatfreak.md",
+    "title": "Neatfreak",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.nonhealing": {
+    "path": "complication/nonhealing.md",
+    "title": "Nonhealing",
+    "type": "complication",
+    "source": "Assets and Complications / 44"
+  },
+  "complication.on-the-run": {
+    "path": "complication/on-the-run.md",
+    "title": "On the Run",
+    "type": "complication",
+    "source": "Assets and Complications / 44"
+  },
+  "complication.out-for-blood": {
+    "path": "complication/out-for-blood.md",
+    "title": "Out for Blood",
+    "type": "complication",
+    "source": "Assets and Complications / 44"
+  },
+  "complication.overconfident": {
+    "path": "complication/overconfident.md",
+    "title": "Overconfident",
+    "type": "complication",
+    "source": "Assets and Complications / 44"
+  },
+  "complication.overweight": {
+    "path": "complication/overweight.md",
+    "title": "Overweight",
+    "type": "complication",
+    "source": "Assets and Complications / 44"
+  },
+  "complication.pacifist": {
+    "path": "complication/pacifist.md",
+    "title": "Pacifist",
+    "type": "complication",
+    "source": "Assets and Complications / 44"
+  },
+  "complication.paranoid": {
+    "path": "complication/paranoid.md",
+    "title": "Paranoid",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.phobia": {
+    "path": "complication/phobia.md",
+    "title": "Phobia",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.prejudice": {
+    "path": "complication/prejudice.md",
+    "title": "Prejudice",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.pyro": {
+    "path": "complication/pyro.md",
+    "title": "Pyro",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.rebellious": {
+    "path": "complication/rebellious.md",
+    "title": "Rebellious",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.rival": {
+    "path": "complication/rival.md",
+    "title": "Rival",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.rotten-luck": {
+    "path": "complication/rotten-luck.md",
+    "title": "Rotten Luck",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.shy": {
+    "path": "complication/shy.md",
+    "title": "Shy",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.small-stature": {
+    "path": "complication/small-stature.md",
+    "title": "Small Stature",
+    "type": "complication",
+    "source": "Assets and Complications / 43"
+  },
+  "complication.smartass": {
+    "path": "complication/smartass.md",
+    "title": "Smartass",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.stingy": {
+    "path": "complication/stingy.md",
+    "title": "Stingy",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.strange-luck": {
+    "path": "complication/strange-luck.md",
+    "title": "Strange Luck",
+    "type": "complication",
+    "source": "Assets and Complications / 45"
+  },
+  "complication.superstitious": {
+    "path": "complication/superstitious.md",
+    "title": "Superstitious",
+    "type": "complication",
+    "source": "Assets and Complications / 46"
+  },
+  "complication.toes-the-line": {
+    "path": "complication/toes-the-line.md",
+    "title": "Toes the Line",
+    "type": "complication",
+    "source": "Assets and Complications / 46"
+  },
+  "complication.traumatic-responses": {
+    "path": "complication/traumatic-responses.md",
+    "title": "Traumatic Responses",
+    "type": "complication",
+    "source": "Assets and Complications / 46"
+  },
+  "complication.ugly": {
+    "path": "complication/ugly.md",
+    "title": "Ugly",
+    "type": "complication",
+    "source": "Assets and Complications / 46"
+  },
+  "complication.unstable": {
+    "path": "complication/unstable.md",
+    "title": "Unstable",
+    "type": "complication",
+    "source": "Assets and Complications / 46"
+  },
+  "complication.weak-stomach": {
+    "path": "complication/weak-stomach.md",
+    "title": "Weak Stomach",
+    "type": "complication",
+    "source": "Assets and Complications / 46"
+  },
+  "weapon.assault-rifle": {
+    "path": "equipment/assault-rifle.md",
+    "title": "Assault rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.axe": {
+    "path": "equipment/axe.md",
+    "title": "Axe",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.batleth": {
+    "path": "equipment/batleth.md",
+    "title": "Bat’leth",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.cardassian-phase-disruptor-pistol": {
+    "path": "equipment/cardassian-phase-disruptor-pistol.md",
+    "title": "Cardassian phase-disruptor pistol",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.club": {
+    "path": "equipment/club.md",
+    "title": "Club",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.compression-phaser-rifle": {
+    "path": "equipment/compression-phaser-rifle.md",
+    "title": "Compression phaser rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "consumable.consumable-demolition-charge": {
+    "path": "equipment/consumable-demolition-charge.md",
+    "title": "Demolition charge",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emergency-force-field-generator": {
+    "path": "equipment/consumable-emergency-force-field-generator.md",
+    "title": "Emergency force-field generator",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emergency-power-cell": {
+    "path": "equipment/consumable-emergency-power-cell.md",
+    "title": "Emergency power cell",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emergency-stasis-pouch": {
+    "path": "equipment/consumable-emergency-stasis-pouch.md",
+    "title": "Emergency stasis pouch",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emergency-suppression-canister": {
+    "path": "equipment/consumable-emergency-suppression-canister.md",
+    "title": "Emergency Suppression Canister",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emergency-transporter-armband": {
+    "path": "equipment/consumable-emergency-transporter-armband.md",
+    "title": "Emergency transporter armband",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emergency-transporter-transponder": {
+    "path": "equipment/consumable-emergency-transporter-transponder.md",
+    "title": "Emergency transporter transponder",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-emp-grenade": {
+    "path": "equipment/consumable-emp-grenade.md",
+    "title": "EMP grenade",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-environmental-inoculation": {
+    "path": "equipment/consumable-environmental-inoculation.md",
+    "title": "Environmental inoculation",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-escape-transporter": {
+    "path": "equipment/consumable-escape-transporter.md",
+    "title": "Escape transporter",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-folding-survival-shelter": {
+    "path": "equipment/consumable-folding-survival-shelter.md",
+    "title": "Folding survival shelter",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-gravitic-grenade": {
+    "path": "equipment/consumable-gravitic-grenade.md",
+    "title": "Gravitic grenade",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-holographic-decoy": {
+    "path": "equipment/consumable-holographic-decoy.md",
+    "title": "Holographic decoy",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-hull-sealant-canister": {
+    "path": "equipment/consumable-hull-sealant-canister.md",
+    "title": "Hull sealant canister",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-isolinear-data-warrant": {
+    "path": "equipment/consumable-isolinear-data-warrant.md",
+    "title": "Isolinear data warrant",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-metabolic-suppressant": {
+    "path": "equipment/consumable-metabolic-suppressant.md",
+    "title": "Metabolic suppressant",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-neural-inhibitor": {
+    "path": "equipment/consumable-neural-inhibitor.md",
+    "title": "Neural inhibitor",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-neural-recording-interface": {
+    "path": "equipment/consumable-neural-recording-interface.md",
+    "title": "Neural recording interface",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-personal-shield-emitter": {
+    "path": "equipment/consumable-personal-shield-emitter.md",
+    "title": "Personal shield emitter",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-phase-discriminator": {
+    "path": "equipment/consumable-phase-discriminator.md",
+    "title": "Phase discriminator",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-photon-grenade": {
+    "path": "equipment/consumable-photon-grenade.md",
+    "title": "Photon grenade",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-portable-holographic-disguise": {
+    "path": "equipment/consumable-portable-holographic-disguise.md",
+    "title": "Portable holographic disguise",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-rescue-buoy": {
+    "path": "equipment/consumable-rescue-buoy.md",
+    "title": "Rescue buoy",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-sensor-ghost": {
+    "path": "equipment/consumable-sensor-ghost.md",
+    "title": "Sensor ghost",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-smoke-grenade": {
+    "path": "equipment/consumable-smoke-grenade.md",
+    "title": "Smoke grenade",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-subcutaneous-transponder": {
+    "path": "equipment/consumable-subcutaneous-transponder.md",
+    "title": "Subcutaneous transponder",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "consumable.consumable-transporter-inhibitor": {
+    "path": "equipment/consumable-transporter-inhibitor.md",
+    "title": "Transporter inhibitor",
+    "type": "consumable",
+    "source": "Foundations §6.12"
+  },
+  "weapon.disruptor-rifle": {
+    "path": "equipment/disruptor-rifle.md",
+    "title": "Disruptor rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.dk-tahg": {
+    "path": "equipment/dk-tahg.md",
+    "title": "D’k tahg",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "explosive.explosive-anesthezine-grenade": {
+    "path": "equipment/explosive-anesthezine-grenade.md",
+    "title": "Anesthezine grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-concussion-grenade": {
+    "path": "equipment/explosive-concussion-grenade.md",
+    "title": "Concussion grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-demolition-charge": {
+    "path": "equipment/explosive-demolition-charge.md",
+    "title": "Demolition charge",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-emp-grenade": {
+    "path": "equipment/explosive-emp-grenade.md",
+    "title": "EMP grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-flash-grenade": {
+    "path": "equipment/explosive-flash-grenade.md",
+    "title": "Flash grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-fragmentation-grenade": {
+    "path": "equipment/explosive-fragmentation-grenade.md",
+    "title": "Fragmentation grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-gravitic-grenade": {
+    "path": "equipment/explosive-gravitic-grenade.md",
+    "title": "Gravitic grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-high-yield-charge": {
+    "path": "equipment/explosive-high-yield-charge.md",
+    "title": "High-yield charge",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-overloaded-romulan-disruptor": {
+    "path": "equipment/explosive-overloaded-romulan-disruptor.md",
+    "title": "Overloaded Romulan disruptor",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-photon-grenade": {
+    "path": "equipment/explosive-photon-grenade.md",
+    "title": "Photon grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-plasma-grenade": {
+    "path": "equipment/explosive-plasma-grenade.md",
+    "title": "Plasma grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-smoke-grenade": {
+    "path": "equipment/explosive-smoke-grenade.md",
+    "title": "Smoke grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "explosive.explosive-stun-grenade": {
+    "path": "equipment/explosive-stun-grenade.md",
+    "title": "Stun grenade",
+    "type": "explosive",
+    "source": "Foundations §6.10"
+  },
+  "armor.heavy-armor": {
+    "path": "equipment/heavy-armor.md",
+    "title": "Heavy armor",
+    "type": "armor",
+    "source": "Foundations §6.11"
+  },
+  "weapon.heavy-energy-cannon": {
+    "path": "equipment/heavy-energy-cannon.md",
+    "title": "Heavy energy cannon",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.holdout-pistol": {
+    "path": "equipment/holdout-pistol.md",
+    "title": "Holdout pistol",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.improvised": {
+    "path": "equipment/improvised.md",
+    "title": "Improvised",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.jemhadar-plasma-rifle": {
+    "path": "equipment/jemhadar-plasma-rifle.md",
+    "title": "Jem’Hadar plasma rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.kartakin": {
+    "path": "equipment/kartakin.md",
+    "title": "Kar’takin",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.klingon-disruptor": {
+    "path": "equipment/klingon-disruptor.md",
+    "title": "Klingon disruptor",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.knife": {
+    "path": "equipment/knife.md",
+    "title": "Knife",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "armor.light-armor": {
+    "path": "equipment/light-armor.md",
+    "title": "Light armor",
+    "type": "armor",
+    "source": "Foundations §6.11"
+  },
+  "weapon.lirpa": {
+    "path": "equipment/lirpa.md",
+    "title": "Lirpa",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.machine-gun": {
+    "path": "equipment/machine-gun.md",
+    "title": "Machine gun",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "armor.medium-armor": {
+    "path": "equipment/medium-armor.md",
+    "title": "Medium armor",
+    "type": "armor",
+    "source": "Foundations §6.11"
+  },
+  "weapon.mekleth": {
+    "path": "equipment/mekleth.md",
+    "title": "Mek’leth",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.pistol": {
+    "path": "equipment/pistol.md",
+    "title": "Pistol",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "armor.powered-armor": {
+    "path": "equipment/powered-armor.md",
+    "title": "Powered armor",
+    "type": "armor",
+    "source": "Foundations §6.11"
+  },
+  "weapon.precision-rifle": {
+    "path": "equipment/precision-rifle.md",
+    "title": "Precision rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.romulan-disruptor": {
+    "path": "equipment/romulan-disruptor.md",
+    "title": "Romulan disruptor",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.spear": {
+    "path": "equipment/spear.md",
+    "title": "Spear",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.staff": {
+    "path": "equipment/staff.md",
+    "title": "Staff",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.submachine-gun": {
+    "path": "equipment/submachine-gun.md",
+    "title": "Submachine gun",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.sword": {
+    "path": "equipment/sword.md",
+    "title": "Sword",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "technology.technology-biobeds-and-medical-stasis": {
+    "path": "equipment/technology-biobeds-and-medical-stasis.md",
+    "title": "Biobeds and medical stasis",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-communicator-and-universal-translator": {
+    "path": "equipment/technology-communicator-and-universal-translator.md",
+    "title": "Communicator and universal translator",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-dermal-regenerator-osteogenic-stimulator-and-surgical-tools": {
+    "path": "equipment/technology-dermal-regenerator-osteogenic-stimulator-and-surgical-tools.md",
+    "title": "Dermal regenerator, osteogenic stimulator and surgical tools",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-engineering-toolkit": {
+    "path": "equipment/technology-engineering-toolkit.md",
+    "title": "Engineering toolkit",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-force-fields-and-holodecks": {
+    "path": "equipment/technology-force-fields-and-holodecks.md",
+    "title": "Force fields and holodecks",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-handling-gloves-and-containment-bags": {
+    "path": "equipment/technology-handling-gloves-and-containment-bags.md",
+    "title": "Handling gloves and containment bags",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-medical-tricorder": {
+    "path": "equipment/technology-medical-tricorder.md",
+    "title": "Medical tricorder",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-medkit-and-hypospray": {
+    "path": "equipment/technology-medkit-and-hypospray.md",
+    "title": "Medkit and hypospray",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-padd": {
+    "path": "equipment/technology-padd.md",
+    "title": "PADD",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-pattern-enhancers": {
+    "path": "equipment/technology-pattern-enhancers.md",
+    "title": "Pattern enhancers",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-phaser": {
+    "path": "equipment/technology-phaser.md",
+    "title": "Phaser",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-probes-and-holographic-recorders": {
+    "path": "equipment/technology-probes-and-holographic-recorders.md",
+    "title": "Probes and holographic recorders",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-sample-kits-spectrometers-and-field-laboratories": {
+    "path": "equipment/technology-sample-kits-spectrometers-and-field-laboratories.md",
+    "title": "Sample kits, spectrometers and field laboratories",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-transporter-beacon": {
+    "path": "equipment/technology-transporter-beacon.md",
+    "title": "Transporter beacon",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-transporters-and-replicators": {
+    "path": "equipment/technology-transporters-and-replicators.md",
+    "title": "Transporters and replicators",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-tricorder": {
+    "path": "equipment/technology-tricorder.md",
+    "title": "Tricorder",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "technology.technology-turbolifts-gravity-inertial-dampeners-and-structural-integrity-fields": {
+    "path": "equipment/technology-turbolifts-gravity-inertial-dampeners-and-structural-integrity-fields.md",
+    "title": "Turbolifts, gravity, inertial dampeners and structural integrity fields",
+    "type": "technology",
+    "source": "Foundations §6.6"
+  },
+  "weapon.telescoping-baton": {
+    "path": "equipment/telescoping-baton.md",
+    "title": "Telescoping baton",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.tr-116-rifle": {
+    "path": "equipment/tr-116-rifle.md",
+    "title": "TR-116 rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.type-1-cricket-phaser": {
+    "path": "equipment/type-1-cricket-phaser.md",
+    "title": "Type-1 cricket phaser",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.type-2-phaser": {
+    "path": "equipment/type-2-phaser.md",
+    "title": "Type-2 phaser",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.type-3-phaser-rifle": {
+    "path": "equipment/type-3-phaser-rifle.md",
+    "title": "Type-3 phaser rifle",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.unarmed": {
+    "path": "equipment/unarmed.md",
+    "title": "Unarmed",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "weapon.ushaan-tor": {
+    "path": "equipment/ushaan-tor.md",
+    "title": "Ushaan-tor",
+    "type": "weapon",
+    "source": "Foundations §6.8"
+  },
+  "reference.mixed-scale-playtest-one-array-left": {
+    "path": "reference/mixed-scale-playtest-one-array-left.md",
+    "title": "Mixed-scale playtest · One array left",
+    "type": "reference",
+    "source": "Foundations Mixed-scale playtest · One array left"
+  },
+  "reference.quick-glossary": {
+    "path": "reference/quick-glossary.md",
+    "title": "Glossary — at the table",
+    "type": "reference",
+    "source": "Foundations Quick glossary"
+  },
+  "reference.quick-playtest-the-failed-transfer": {
+    "path": "reference/quick-playtest-the-failed-transfer.md",
+    "title": "Quick playtest · The failed transfer",
+    "type": "reference",
+    "source": "Foundations Quick playtest · The failed transfer"
+  },
+  "reference.reference-checks-and-additional-playtest-questions": {
+    "path": "reference/reference-checks-and-additional-playtest-questions.md",
+    "title": "Reference checks and additional playtest questions",
+    "type": "reference",
+    "source": "Foundations Reference checks and additional playtest questions"
+  },
+  "rule.action-resolution": {
+    "path": "rules/action-resolution.md",
+    "title": "Action Resolution",
+    "type": "rule",
+    "source": "Foundations §1.1–1.3"
+  },
+  "rule.activations": {
+    "path": "rules/activations.md",
+    "title": "Activations",
+    "type": "rule",
+    "source": "Foundations §2.2–2.3"
+  },
+  "rule.advantages": {
+    "path": "rules/advantages.md",
+    "title": "Advantages and Disadvantages",
+    "type": "rule",
+    "source": "Foundations §4.2"
+  },
+  "rule.artifact-interference": {
+    "path": "rules/artifact-interference.md",
+    "title": "Artifact authorization and interference",
+    "type": "rule",
+    "source": "Foundations §6.2"
+  },
+  "rule.assistance": {
+    "path": "rules/assistance.md",
+    "title": "Assistance",
+    "type": "rule",
+    "source": "Foundations §1.6"
+  },
+  "rule.attacks": {
+    "path": "rules/attacks.md",
+    "title": "Attacks",
+    "type": "rule",
+    "source": "Foundations §3.1"
+  },
+  "rule.breaking-points": {
+    "path": "rules/breaking-points.md",
+    "title": "Breaking Points and Death",
+    "type": "rule",
+    "source": "Foundations §3.3–3.4"
+  },
+  "rule.called-shots": {
+    "path": "rules/called-shots.md",
+    "title": "Called Shots",
+    "type": "rule",
+    "source": "Foundations §3.1"
+  },
+  "rule.chapter-10-overview": {
+    "path": "rules/chapter-10-overview.md",
+    "title": "Assets and Complications",
+    "type": "rule",
+    "source": "Foundations §10"
+  },
+  "rule.chapter-13-overview": {
+    "path": "rules/chapter-13-overview.md",
+    "title": "Advancement",
+    "type": "rule",
+    "source": "Foundations §13"
+  },
+  "rule.chapter-15-overview": {
+    "path": "rules/chapter-15-overview.md",
+    "title": "Artifacts, Special Collections and Division 12",
+    "type": "rule",
+    "source": "Foundations §15"
+  },
+  "rule.chapter-16-overview": {
+    "path": "rules/chapter-16-overview.md",
+    "title": "Technological interaction",
+    "type": "rule",
+    "source": "Foundations §16"
+  },
+  "rule.chapter-19-overview": {
+    "path": "rules/chapter-19-overview.md",
+    "title": "Starframe construction and reference vessels",
+    "type": "rule",
+    "source": "Foundations §19"
+  },
+  "rule.clocks": {
+    "path": "rules/clocks.md",
+    "title": "Clocks",
+    "type": "rule",
+    "source": "Foundations §1.6"
+  },
+  "rule.collisions": {
+    "path": "rules/collisions.md",
+    "title": "Collisions and Ramming",
+    "type": "rule",
+    "source": "Foundations §5.2"
+  },
+  "rule.conditions": {
+    "path": "rules/conditions.md",
+    "title": "Conditions",
+    "type": "rule",
+    "source": "Foundations §3.6"
+  },
+  "rule.consequences": {
+    "path": "rules/consequences.md",
+    "title": "Consequences",
+    "type": "rule",
+    "source": "Foundations §1.4"
+  },
+  "rule.consumables-and-division-12": {
+    "path": "rules/consumables-and-division-12.md",
+    "title": "Consumables and Division 12",
+    "type": "rule",
+    "source": "Foundations §6.12"
+  },
+  "rule.defense-thresholds": {
+    "path": "rules/defense-thresholds.md",
+    "title": "Defense and Injury Thresholds",
+    "type": "rule",
+    "source": "Foundations §3.1"
+  },
+  "rule.dice-pools": {
+    "path": "rules/dice-pools.md",
+    "title": "Dice Pools",
+    "type": "rule",
+    "source": "Foundations §1.2–1.3"
+  },
+  "rule.dice-ratings": {
+    "path": "rules/dice-ratings.md",
+    "title": "Dice Ratings",
+    "type": "rule",
+    "source": "Foundations §1.2"
+  },
+  "rule.equipment-access": {
+    "path": "rules/equipment-access.md",
+    "title": "Equipment and access",
+    "type": "rule",
+    "source": "Foundations §6.1, 6.4, 6.6"
+  },
+  "rule.equipment-damage": {
+    "path": "rules/equipment-damage.md",
+    "title": "Equipment damage",
+    "type": "rule",
+    "source": "Foundations §6.7"
+  },
+  "rule.explosives": {
+    "path": "rules/explosives.md",
+    "title": "Explosive devices",
+    "type": "rule",
+    "source": "Foundations §6.10"
+  },
+  "rule.foundation-10-1-acquisition-and-availability": {
+    "path": "rules/foundation-10-1-acquisition-and-availability.md",
+    "title": "Acquisition and availability",
+    "type": "rule",
+    "source": "Foundations §10.1"
+  },
+  "rule.foundation-10-10-klutz-and-traumatic-responses": {
+    "path": "rules/foundation-10-10-klutz-and-traumatic-responses.md",
+    "title": "Klutz and Traumatic Responses",
+    "type": "rule",
+    "source": "Foundations §10.10"
+  },
+  "rule.foundation-10-11-checkpoint-and-open-work": {
+    "path": "rules/foundation-10-11-checkpoint-and-open-work.md",
+    "title": "Checkpoint and open work",
+    "type": "rule",
+    "source": "Foundations §10.11"
+  },
+  "rule.foundation-10-2-actions-and-initiative": {
+    "path": "rules/foundation-10-2-actions-and-initiative.md",
+    "title": "Actions and initiative",
+    "type": "rule",
+    "source": "Foundations §10.2"
+  },
+  "rule.foundation-10-3-personal-movement": {
+    "path": "rules/foundation-10-3-personal-movement.md",
+    "title": "Personal movement",
+    "type": "rule",
+    "source": "Foundations §10.3"
+  },
+  "rule.foundation-10-4-healing-and-recovery": {
+    "path": "rules/foundation-10-4-healing-and-recovery.md",
+    "title": "Healing and recovery",
+    "type": "rule",
+    "source": "Foundations §10.4"
+  },
+  "rule.foundation-10-5-durability-and-damage": {
+    "path": "rules/foundation-10-5-durability-and-damage.md",
+    "title": "Durability and damage",
+    "type": "rule",
+    "source": "Foundations §10.5"
+  },
+  "rule.foundation-10-6-plot-points-and-exertion": {
+    "path": "rules/foundation-10-6-plot-points-and-exertion.md",
+    "title": "Plot Points and exertion",
+    "type": "rule",
+    "source": "Foundations §10.6"
+  },
+  "rule.foundation-10-7-luck-and-destiny": {
+    "path": "rules/foundation-10-7-luck-and-destiny.md",
+    "title": "Luck and destiny",
+    "type": "rule",
+    "source": "Foundations §10.7"
+  },
+  "rule.foundation-10-8-physiological-complications": {
+    "path": "rules/foundation-10-8-physiological-complications.md",
+    "title": "Physiological Complications",
+    "type": "rule",
+    "source": "Foundations §10.8"
+  },
+  "rule.foundation-10-9-personal-resources": {
+    "path": "rules/foundation-10-9-personal-resources.md",
+    "title": "Personal resources",
+    "type": "rule",
+    "source": "Foundations §10.9"
+  },
+  "rule.foundation-11-1-access-and-spending": {
+    "path": "rules/foundation-11-1-access-and-spending.md",
+    "title": "Access and spending",
+    "type": "rule",
+    "source": "Foundations §11.1"
+  },
+  "rule.foundation-11-2-conditions-and-durations": {
+    "path": "rules/foundation-11-2-conditions-and-durations.md",
+    "title": "Conditions and durations",
+    "type": "rule",
+    "source": "Foundations §11.2"
+  },
+  "rule.foundation-11-3-reading-the-catalog": {
+    "path": "rules/foundation-11-3-reading-the-catalog.md",
+    "title": "Reading the catalog",
+    "type": "rule",
+    "source": "Foundations §11.3"
+  },
+  "rule.foundation-11-4-playtest-checks": {
+    "path": "rules/foundation-11-4-playtest-checks.md",
+    "title": "Playtest checks",
+    "type": "rule",
+    "source": "Foundations §11.4"
+  },
+  "rule.foundation-12-1-starting-ap": {
+    "path": "rules/foundation-12-1-starting-ap.md",
+    "title": "Starting AP",
+    "type": "rule",
+    "source": "Foundations §12.1"
+  },
+  "rule.foundation-12-10-starfleet-organization": {
+    "path": "rules/foundation-12-10-starfleet-organization.md",
+    "title": "Starfleet organization",
+    "type": "rule",
+    "source": "Foundations §12.10"
+  },
+  "rule.foundation-12-11-rank-authority-and-permanent-command": {
+    "path": "rules/foundation-12-11-rank-authority-and-permanent-command.md",
+    "title": "Rank, authority and permanent command",
+    "type": "rule",
+    "source": "Foundations §12.11"
+  },
+  "rule.foundation-12-2-package-design-advanced-guidance-for-creating-species": {
+    "path": "rules/foundation-12-2-package-design-advanced-guidance-for-creating-species.md",
+    "title": "Package design · Advanced guidance for creating species",
+    "type": "rule",
+    "source": "Foundations §12.2"
+  },
+  "rule.foundation-12-3-mixed-ancestry-optional-advanced-rule": {
+    "path": "rules/foundation-12-3-mixed-ancestry-optional-advanced-rule.md",
+    "title": "Mixed ancestry · Optional advanced rule",
+    "type": "rule",
+    "source": "Foundations §12.3"
+  },
+  "rule.foundation-12-4-species-ledger": {
+    "path": "rules/foundation-12-4-species-ledger.md",
+    "title": "Species ledger",
+    "type": "rule",
+    "source": "Foundations §12.4"
+  },
+  "rule.foundation-12-5-shared-expressions-and-cultural-choices": {
+    "path": "rules/foundation-12-5-shared-expressions-and-cultural-choices.md",
+    "title": "Shared expressions and cultural choices",
+    "type": "rule",
+    "source": "Foundations §12.5"
+  },
+  "rule.foundation-12-6-profiles-and-options": {
+    "path": "rules/foundation-12-6-profiles-and-options.md",
+    "title": "Profiles and options",
+    "type": "rule",
+    "source": "Foundations §12.6"
+  },
+  "rule.foundation-12-7-granted-stunts-from-traits": {
+    "path": "rules/foundation-12-7-granted-stunts-from-traits.md",
+    "title": "Granted Stunts from Traits",
+    "type": "rule",
+    "source": "Foundations §12.7"
+  },
+  "rule.foundation-12-8-balance-checks-and-next-work": {
+    "path": "rules/foundation-12-8-balance-checks-and-next-work.md",
+    "title": "Balance checks and next work",
+    "type": "rule",
+    "source": "Foundations §12.8"
+  },
+  "rule.foundation-12-8a-artificial-persons-advanced-options": {
+    "path": "rules/foundation-12-8a-artificial-persons-advanced-options.md",
+    "title": "Artificial persons · Advanced options",
+    "type": "rule",
+    "source": "Foundations §12.8a"
+  },
+  "rule.foundation-12-8b-supplemental-traits": {
+    "path": "rules/foundation-12-8b-supplemental-traits.md",
+    "title": "Supplemental Traits",
+    "type": "rule",
+    "source": "Foundations §12.8b"
+  },
+  "rule.foundation-12-9-optional-training-and-archetypes": {
+    "path": "rules/foundation-12-9-optional-training-and-archetypes.md",
+    "title": "Optional training and archetypes",
+    "type": "rule",
+    "source": "Foundations §12.9"
+  },
+  "rule.foundation-13-1-encounter-awards": {
+    "path": "rules/foundation-13-1-encounter-awards.md",
+    "title": "Encounter awards",
+    "type": "rule",
+    "source": "Foundations §13.1"
+  },
+  "rule.foundation-13-2-session-recognition": {
+    "path": "rules/foundation-13-2-session-recognition.md",
+    "title": "Session recognition",
+    "type": "rule",
+    "source": "Foundations §13.2"
+  },
+  "rule.foundation-13-3-ship-awards": {
+    "path": "rules/foundation-13-3-ship-awards.md",
+    "title": "Ship awards",
+    "type": "rule",
+    "source": "Foundations §13.3"
+  },
+  "rule.foundation-14-1-competence": {
+    "path": "rules/foundation-14-1-competence.md",
+    "title": "Competence",
+    "type": "rule",
+    "source": "Foundations §14.1"
+  },
+  "rule.foundation-14-2-categories-and-baselines": {
+    "path": "rules/foundation-14-2-categories-and-baselines.md",
+    "title": "Categories and baselines",
+    "type": "rule",
+    "source": "Foundations §14.2"
+  },
+  "rule.foundation-14-3-minion-squads-and-squadrons": {
+    "path": "rules/foundation-14-3-minion-squads-and-squadrons.md",
+    "title": "Minion squads and squadrons",
+    "type": "rule",
+    "source": "Foundations §14.3"
+  },
+  "rule.foundation-14-4-solos": {
+    "path": "rules/foundation-14-4-solos.md",
+    "title": "Solos",
+    "type": "rule",
+    "source": "Foundations §14.4"
+  },
+  "rule.foundation-14-5-abilities": {
+    "path": "rules/foundation-14-5-abilities.md",
+    "title": "Abilities",
+    "type": "rule",
+    "source": "Foundations §14.5"
+  },
+  "rule.foundation-14-6-adjusting-an-opponent": {
+    "path": "rules/foundation-14-6-adjusting-an-opponent.md",
+    "title": "Adjusting an opponent",
+    "type": "rule",
+    "source": "Foundations §14.6"
+  },
+  "rule.foundation-14-7-choosing-opposition": {
+    "path": "rules/foundation-14-7-choosing-opposition.md",
+    "title": "Choosing opposition",
+    "type": "rule",
+    "source": "Foundations §14.7"
+  },
+  "rule.foundation-14-8-adversary-vessels": {
+    "path": "rules/foundation-14-8-adversary-vessels.md",
+    "title": "NPC vessels",
+    "type": "rule",
+    "source": "Foundations §14.8"
+  },
+  "rule.foundation-14-9-example-vessel-abilities": {
+    "path": "rules/foundation-14-9-example-vessel-abilities.md",
+    "title": "Example vessel abilities",
+    "type": "rule",
+    "source": "Foundations §14.9"
+  },
+  "rule.foundation-15-1-the-mandate": {
+    "path": "rules/foundation-15-1-the-mandate.md",
+    "title": "The mandate",
+    "type": "rule",
+    "source": "Foundations §15.1"
+  },
+  "rule.foundation-15-2-what-makes-an-artifact": {
+    "path": "rules/foundation-15-2-what-makes-an-artifact.md",
+    "title": "What makes an artifact?",
+    "type": "rule",
+    "source": "Foundations §15.2"
+  },
+  "rule.foundation-15-3-running-artifacts": {
+    "path": "rules/foundation-15-3-running-artifacts.md",
+    "title": "Running artifacts",
+    "type": "rule",
+    "source": "Foundations §15.3"
+  },
+  "rule.foundation-15-4-special-collections": {
+    "path": "rules/foundation-15-4-special-collections.md",
+    "title": "Special Collections",
+    "type": "rule",
+    "source": "Foundations §15.4"
+  },
+  "rule.foundation-15-5-historical-succession": {
+    "path": "rules/foundation-15-5-historical-succession.md",
+    "title": "Historical succession",
+    "type": "rule",
+    "source": "Foundations §15.5"
+  },
+  "rule.foundation-15-6-the-principal-facility-and-satellite-sites": {
+    "path": "rules/foundation-15-6-the-principal-facility-and-satellite-sites.md",
+    "title": "The principal facility and satellite sites",
+    "type": "rule",
+    "source": "Foundations §15.6"
+  },
+  "rule.foundation-15-7-selected-holdings": {
+    "path": "rules/foundation-15-7-selected-holdings.md",
+    "title": "Selected holdings",
+    "type": "rule",
+    "source": "Foundations §15.7"
+  },
+  "rule.foundation-16-1-replication": {
+    "path": "rules/foundation-16-1-replication.md",
+    "title": "Replication",
+    "type": "rule",
+    "source": "Foundations §16.1"
+  },
+  "rule.foundation-16-2-transporters-and-anomalous-effects": {
+    "path": "rules/foundation-16-2-transporters-and-anomalous-effects.md",
+    "title": "Transporters and anomalous effects",
+    "type": "rule",
+    "source": "Foundations §16.2"
+  },
+  "rule.foundation-16-3-sensors-scanners-and-interference": {
+    "path": "rules/foundation-16-3-sensors-scanners-and-interference.md",
+    "title": "Sensors, scanners and interference",
+    "type": "rule",
+    "source": "Foundations §16.3"
+  },
+  "rule.foundation-16-4-force-fields": {
+    "path": "rules/foundation-16-4-force-fields.md",
+    "title": "Force fields",
+    "type": "rule",
+    "source": "Foundations §16.4"
+  },
+  "rule.foundation-16-5-computer-systems": {
+    "path": "rules/foundation-16-5-computer-systems.md",
+    "title": "Computer systems",
+    "type": "rule",
+    "source": "Foundations §16.5"
+  },
+  "rule.foundation-16-6-scientific-improvisation": {
+    "path": "rules/foundation-16-6-scientific-improvisation.md",
+    "title": "Scientific improvisation",
+    "type": "rule",
+    "source": "Foundations §16.6"
+  },
+  "rule.foundation-16-7-technological-adaptation": {
+    "path": "rules/foundation-16-7-technological-adaptation.md",
+    "title": "Technological adaptation",
+    "type": "rule",
+    "source": "Foundations §16.7"
+  },
+  "rule.foundation-16-8-borg-assimilation": {
+    "path": "rules/foundation-16-8-borg-assimilation.md",
+    "title": "Borg assimilation",
+    "type": "rule",
+    "source": "Foundations §16.8"
+  },
+  "rule.foundation-16-9-synthetic-life-forms": {
+    "path": "rules/foundation-16-9-synthetic-life-forms.md",
+    "title": "Synthetic life forms",
+    "type": "rule",
+    "source": "Foundations §16.9"
+  },
+  "rule.foundation-17-1-choose-the-approach": {
+    "path": "rules/foundation-17-1-choose-the-approach.md",
+    "title": "Choose the approach",
+    "type": "rule",
+    "source": "Foundations §17.1"
+  },
+  "rule.foundation-17-2-social-combat": {
+    "path": "rules/foundation-17-2-social-combat.md",
+    "title": "Social combat",
+    "type": "rule",
+    "source": "Foundations §17.2"
+  },
+  "rule.foundation-17-3-negotiation": {
+    "path": "rules/foundation-17-3-negotiation.md",
+    "title": "Negotiation",
+    "type": "rule",
+    "source": "Foundations §17.3"
+  },
+  "rule.foundation-17-4-offers": {
+    "path": "rules/foundation-17-4-offers.md",
+    "title": "Offers",
+    "type": "rule",
+    "source": "Foundations §17.4"
+  },
+  "rule.foundation-18-1-choose-a-model-for-each-mystery": {
+    "path": "rules/foundation-18-1-choose-a-model-for-each-mystery.md",
+    "title": "Choose a model for each mystery",
+    "type": "rule",
+    "source": "Foundations §18.1"
+  },
+  "rule.foundation-18-2-clue-clock": {
+    "path": "rules/foundation-18-2-clue-clock.md",
+    "title": "Clue clock",
+    "type": "rule",
+    "source": "Foundations §18.2"
+  },
+  "rule.foundation-18-3-test-a-hypothesis": {
+    "path": "rules/foundation-18-3-test-a-hypothesis.md",
+    "title": "Test a hypothesis",
+    "type": "rule",
+    "source": "Foundations §18.3"
+  },
+  "rule.foundation-18-4-new-evidence-and-revised-hypotheses": {
+    "path": "rules/foundation-18-4-new-evidence-and-revised-hypotheses.md",
+    "title": "New evidence and revised hypotheses",
+    "type": "rule",
+    "source": "Foundations §18.4"
+  },
+  "rule.foundation-18-5-final-attempts-and-catastrophic-discovery": {
+    "path": "rules/foundation-18-5-final-attempts-and-catastrophic-discovery.md",
+    "title": "Final attempts and catastrophic discovery",
+    "type": "rule",
+    "source": "Foundations §18.5"
+  },
+  "rule.foundation-18-6-player-created-clues": {
+    "path": "rules/foundation-18-6-player-created-clues.md",
+    "title": "Player-created clues",
+    "type": "rule",
+    "source": "Foundations §18.6"
+  },
+  "rule.foundation-18-7-experiments-and-exploration": {
+    "path": "rules/foundation-18-7-experiments-and-exploration.md",
+    "title": "Experiments and exploration",
+    "type": "rule",
+    "source": "Foundations §18.7"
+  },
+  "rule.foundation-19-1-size-and-durability": {
+    "path": "rules/foundation-19-1-size-and-durability.md",
+    "title": "Size and durability",
+    "type": "rule",
+    "source": "Foundations §19.1"
+  },
+  "rule.foundation-19-2-fixed-attributes": {
+    "path": "rules/foundation-19-2-fixed-attributes.md",
+    "title": "Fixed attributes",
+    "type": "rule",
+    "source": "Foundations §19.2"
+  },
+  "rule.foundation-19-3-systems-and-facilities": {
+    "path": "rules/foundation-19-3-systems-and-facilities.md",
+    "title": "Systems and facilities",
+    "type": "rule",
+    "source": "Foundations §19.3"
+  },
+  "rule.foundation-19-4-weapons": {
+    "path": "rules/foundation-19-4-weapons.md",
+    "title": "Weapons",
+    "type": "rule",
+    "source": "Foundations §19.4"
+  },
+  "rule.foundation-19-5-inherent-starframe-traits": {
+    "path": "rules/foundation-19-5-inherent-starframe-traits.md",
+    "title": "Inherent starframe traits",
+    "type": "rule",
+    "source": "Foundations §19.5"
+  },
+  "rule.foundation-19-6-stations-and-layout": {
+    "path": "rules/foundation-19-6-stations-and-layout.md",
+    "title": "Stations and layout",
+    "type": "rule",
+    "source": "Foundations §19.6"
+  },
+  "rule.foundation-19-7-using-reference-configurations": {
+    "path": "rules/foundation-19-7-using-reference-configurations.md",
+    "title": "Using reference configurations",
+    "type": "rule",
+    "source": "Foundations §19.7"
+  },
+  "rule.foundation-19-8-calibration-notes-for-the-gm": {
+    "path": "rules/foundation-19-8-calibration-notes-for-the-gm.md",
+    "title": "Calibration notes for the GM",
+    "type": "rule",
+    "source": "Foundations §19.8"
+  },
+  "rule.foundation-19-9-exceptional-system-assets": {
+    "path": "rules/foundation-19-9-exceptional-system-assets.md",
+    "title": "Exceptional System Assets",
+    "type": "rule",
+    "source": "Foundations §19.9"
+  },
+  "rule.foundation-7-1-determine-what-can-be-harmed": {
+    "path": "rules/foundation-7-1-determine-what-can-be-harmed.md",
+    "title": "Determine what can be harmed",
+    "type": "rule",
+    "source": "Foundations §7.1"
+  },
+  "rule.foundation-7-2-starframes-and-stations": {
+    "path": "rules/foundation-7-2-starframes-and-stations.md",
+    "title": "Starframes and stations",
+    "type": "rule",
+    "source": "Foundations §7.2"
+  },
+  "rule.foundation-7-3-crew-and-movement": {
+    "path": "rules/foundation-7-3-crew-and-movement.md",
+    "title": "Crew and movement",
+    "type": "rule",
+    "source": "Foundations §7.3"
+  },
+  "rule.foundation-7-4-fire-a-salvo": {
+    "path": "rules/foundation-7-4-fire-a-salvo.md",
+    "title": "Fire a salvo",
+    "type": "rule",
+    "source": "Foundations §7.4"
+  },
+  "rule.foundation-7-5-shields-hull-and-power": {
+    "path": "rules/foundation-7-5-shields-hull-and-power.md",
+    "title": "Shields, Hull and power",
+    "type": "rule",
+    "source": "Foundations §7.5"
+  },
+  "rule.foundation-7-6-zero-hull": {
+    "path": "rules/foundation-7-6-zero-hull.md",
+    "title": "Zero Hull",
+    "type": "rule",
+    "source": "Foundations §7.6"
+  },
+  "rule.foundation-7-7-recovery": {
+    "path": "rules/foundation-7-7-recovery.md",
+    "title": "Recovery",
+    "type": "rule",
+    "source": "Foundations §7.7"
+  },
+  "rule.foundation-7-8-advancement-and-replacement": {
+    "path": "rules/foundation-7-8-advancement-and-replacement.md",
+    "title": "Advancement and replacement",
+    "type": "rule",
+    "source": "Foundations §7.8"
+  },
+  "rule.foundation-8-1-build-a-hero": {
+    "path": "rules/foundation-8-1-build-a-hero.md",
+    "title": "Build a character",
+    "type": "rule",
+    "source": "Foundations §8.1"
+  },
+  "rule.foundation-8-2-price-every-step": {
+    "path": "rules/foundation-8-2-price-every-step.md",
+    "title": "Price every step",
+    "type": "rule",
+    "source": "Foundations §8.2"
+  },
+  "rule.foundation-9-1-training-and-scope": {
+    "path": "rules/foundation-9-1-training-and-scope.md",
+    "title": "Training and scope",
+    "type": "rule",
+    "source": "Foundations §9.1"
+  },
+  "rule.foundation-9-2-general-skill-catalog": {
+    "path": "rules/foundation-9-2-general-skill-catalog.md",
+    "title": "General Skill catalog",
+    "type": "rule",
+    "source": "Foundations §9.2"
+  },
+  "rule.foundation-9-3-professional-qualifications": {
+    "path": "rules/foundation-9-3-professional-qualifications.md",
+    "title": "Professional Qualifications",
+    "type": "rule",
+    "source": "Foundations §9.3"
+  },
+  "rule.granted-weapon-stunts": {
+    "path": "rules/granted-weapon-stunts.md",
+    "title": "Granted weapon Stunts",
+    "type": "rule",
+    "source": "Foundations §6.9"
+  },
+  "rule.grappling": {
+    "path": "rules/grappling.md",
+    "title": "Grappling and Tractor Beams",
+    "type": "rule",
+    "source": "Foundations §3.1"
+  },
+  "rule.hazards": {
+    "path": "rules/hazards.md",
+    "title": "Hazards",
+    "type": "rule",
+    "source": "Foundations §5.2"
+  },
+  "rule.heroic-tiers": {
+    "path": "rules/heroic-tiers.md",
+    "title": "Resource Tiers",
+    "type": "rule",
+    "source": "Foundations §4"
+  },
+  "rule.initiative": {
+    "path": "rules/initiative.md",
+    "title": "Initiative",
+    "type": "rule",
+    "source": "Foundations §2.1–2.2"
+  },
+  "rule.injuries": {
+    "path": "rules/injuries.md",
+    "title": "Injuries and Health Tracks",
+    "type": "rule",
+    "source": "Foundations §3.2, §3.7"
+  },
+  "rule.minimum-results": {
+    "path": "rules/minimum-results.md",
+    "title": "Minimum Results",
+    "type": "rule",
+    "source": "Foundations §1.3"
+  },
+  "rule.plot-points": {
+    "path": "rules/plot-points.md",
+    "title": "Plot Points",
+    "type": "rule",
+    "source": "Foundations §1.5"
+  },
+  "rule.protection": {
+    "path": "rules/protection.md",
+    "title": "Cover, armor and environmental protection",
+    "type": "rule",
+    "source": "Foundations §6.3, 6.11"
+  },
+  "rule.purchasing-power": {
+    "path": "rules/purchasing-power.md",
+    "title": "Personal purchasing power",
+    "type": "rule",
+    "source": "Foundations §6.5"
+  },
+  "rule.reactions": {
+    "path": "rules/reactions.md",
+    "title": "Reaction Rolls",
+    "type": "rule",
+    "source": "Foundations §5.1"
+  },
+  "rule.recovery": {
+    "path": "rules/recovery.md",
+    "title": "Recovery",
+    "type": "rule",
+    "source": "Foundations §3.5"
+  },
+  "rule.requisition": {
+    "path": "rules/requisition.md",
+    "title": "Requisition and consumables",
+    "type": "rule",
+    "source": "Foundations §6.1, 6.12"
+  },
+  "rule.restraint": {
+    "path": "rules/restraint.md",
+    "title": "Restraint and Capture",
+    "type": "rule",
+    "source": "Foundations §3.1"
+  },
+  "rule.saving-throws": {
+    "path": "rules/saving-throws.md",
+    "title": "Saving Throws",
+    "type": "rule",
+    "source": "Foundations §3.6"
+  },
+  "rule.stealth-detection": {
+    "path": "rules/stealth-detection.md",
+    "title": "Stealth and Detection",
+    "type": "rule",
+    "source": "Foundations §2.4, §3.1"
+  },
+  "rule.step-modifiers": {
+    "path": "rules/step-modifiers.md",
+    "title": "Step Modifiers",
+    "type": "rule",
+    "source": "Foundations §1.2"
+  },
+  "rule.stunt-generation": {
+    "path": "rules/stunt-generation.md",
+    "title": "Stunt Generation",
+    "type": "rule",
+    "source": "Foundations §1.4"
+  },
+  "rule.target-numbers": {
+    "path": "rules/target-numbers.md",
+    "title": "Target Numbers",
+    "type": "rule",
+    "source": "Foundations §1.1"
+  },
+  "rule.technology-primer": {
+    "path": "rules/technology-primer.md",
+    "title": "Technology primer",
+    "type": "rule",
+    "source": "Foundations §6.6"
+  },
+  "rule.threat": {
+    "path": "rules/threat.md",
+    "title": "Threat",
+    "type": "rule",
+    "source": "Foundations §4.3"
+  },
+  "rule.weapon-use": {
+    "path": "rules/weapon-use.md",
+    "title": "Weapon use and keywords",
+    "type": "rule",
+    "source": "Foundations §6.3, 6.8"
+  },
+  "rule.zones": {
+    "path": "rules/zones.md",
+    "title": "Zones and Movement",
+    "type": "rule",
+    "source": "Foundations §2.4"
+  },
+  "skill.administration": {
+    "path": "skill/administration.md",
+    "title": "Administration",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.arts": {
+    "path": "skill/arts.md",
+    "title": "Arts",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.athletics": {
+    "path": "skill/athletics.md",
+    "title": "Athletics",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.close-combat": {
+    "path": "skill/close-combat.md",
+    "title": "Close Combat",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.computer-systems": {
+    "path": "skill/computer-systems.md",
+    "title": "Computer Systems",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.covert": {
+    "path": "skill/covert.md",
+    "title": "Covert",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.crafting": {
+    "path": "skill/crafting.md",
+    "title": "Crafting",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.discipline": {
+    "path": "skill/discipline.md",
+    "title": "Discipline",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.engineering": {
+    "path": "skill/engineering.md",
+    "title": "Engineering",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.influence": {
+    "path": "skill/influence.md",
+    "title": "Influence",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.knowledge": {
+    "path": "skill/knowledge.md",
+    "title": "Knowledge",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.life-sciences": {
+    "path": "skill/life-sciences.md",
+    "title": "Life Sciences",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.linguistics": {
+    "path": "skill/linguistics.md",
+    "title": "Linguistics",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.medicine": {
+    "path": "skill/medicine.md",
+    "title": "Medicine",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.perception": {
+    "path": "skill/perception.md",
+    "title": "Perception",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.physical-sciences": {
+    "path": "skill/physical-sciences.md",
+    "title": "Physical Sciences",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.piloting": {
+    "path": "skill/piloting.md",
+    "title": "Piloting",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.ranged-weapons": {
+    "path": "skill/ranged-weapons.md",
+    "title": "Ranged Weapons",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.social-sciences": {
+    "path": "skill/social-sciences.md",
+    "title": "Social Sciences",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.survival": {
+    "path": "skill/survival.md",
+    "title": "Survival",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "skill.weapon-systems": {
+    "path": "skill/weapon-systems.md",
+    "title": "Weapon Systems",
+    "type": "skill",
+    "source": "Skills and Specialties / General Skills"
+  },
+  "species.aenar": {
+    "path": "species/aenar.md",
+    "title": "Aenar",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.andorian": {
+    "path": "species/andorian.md",
+    "title": "Andorian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.bajoran": {
+    "path": "species/bajoran.md",
+    "title": "Bajoran",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.benzite": {
+    "path": "species/benzite.md",
+    "title": "Benzite",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.betazoid": {
+    "path": "species/betazoid.md",
+    "title": "Betazoid",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.bolian": {
+    "path": "species/bolian.md",
+    "title": "Bolian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.caitian": {
+    "path": "species/caitian.md",
+    "title": "Caitian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.cardassian": {
+    "path": "species/cardassian.md",
+    "title": "Cardassian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.deltan": {
+    "path": "species/deltan.md",
+    "title": "Deltan",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.denobulan": {
+    "path": "species/denobulan.md",
+    "title": "Denobulan",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.edosian": {
+    "path": "species/edosian.md",
+    "title": "Edosian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.el-aurian": {
+    "path": "species/el-aurian.md",
+    "title": "El-Aurian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.human": {
+    "path": "species/human.md",
+    "title": "Human",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.joined-trill": {
+    "path": "species/joined-trill.md",
+    "title": "Joined Trill",
+    "type": "species",
+    "source": "Foundations §12.6"
+  },
+  "species.klingon": {
+    "path": "species/klingon.md",
+    "title": "Klingon",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.romulan": {
+    "path": "species/romulan.md",
+    "title": "Romulan",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.saurian": {
+    "path": "species/saurian.md",
+    "title": "Saurian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.tamarian": {
+    "path": "species/tamarian.md",
+    "title": "Tamarian",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.tellarite": {
+    "path": "species/tellarite.md",
+    "title": "Tellarite",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.trill": {
+    "path": "species/trill.md",
+    "title": "Trill",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "species.vulcan": {
+    "path": "species/vulcan.md",
+    "title": "Vulcan",
+    "type": "species",
+    "source": "Foundations §§12.4, 12.6"
+  },
+  "starframe.akira-carrier": {
+    "path": "starframe/akira-carrier.md",
+    "title": "Akira carrier",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.akira-weapons-platform": {
+    "path": "starframe/akira-weapons-platform.md",
+    "title": "Akira weapons platform",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.ambassador": {
+    "path": "starframe/ambassador.md",
+    "title": "Ambassador",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.armed-type-6": {
+    "path": "starframe/armed-type-6.md",
+    "title": "Armed Type 6",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.athena": {
+    "path": "starframe/athena.md",
+    "title": "Athena",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.breen-warship-wartime": {
+    "path": "starframe/breen-warship-wartime.md",
+    "title": "Breen warship · Wartime",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.breen-warship": {
+    "path": "starframe/breen-warship.md",
+    "title": "Breen warship",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.brel": {
+    "path": "starframe/brel.md",
+    "title": "B’rel",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.california": {
+    "path": "starframe/california.md",
+    "title": "California",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.constitution-iii": {
+    "path": "starframe/constitution-iii.md",
+    "title": "Constitution III",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.constitution-refit": {
+    "path": "starframe/constitution-refit.md",
+    "title": "Constitution refit",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.constitution": {
+    "path": "starframe/constitution.md",
+    "title": "Constitution",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.cube": {
+    "path": "starframe/cube.md",
+    "title": "Cube",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.danube-runabout": {
+    "path": "starframe/danube-runabout.md",
+    "title": "Danube runabout",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.dderidex": {
+    "path": "starframe/dderidex.md",
+    "title": "D’deridex",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.defiant-escort": {
+    "path": "starframe/defiant-escort.md",
+    "title": "Defiant escort",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.discovery": {
+    "path": "starframe/discovery.md",
+    "title": "Discovery",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.dominion-battlecruiser": {
+    "path": "starframe/dominion-battlecruiser.md",
+    "title": "Dominion battlecruiser",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.enterprise-e-refit": {
+    "path": "starframe/enterprise-e-refit.md",
+    "title": "Enterprise-E refit",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.excelsior": {
+    "path": "starframe/excelsior.md",
+    "title": "Excelsior",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.galaxy-explorer": {
+    "path": "starframe/galaxy-explorer.md",
+    "title": "Galaxy explorer",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.galor": {
+    "path": "starframe/galor.md",
+    "title": "Galor",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.hideki": {
+    "path": "starframe/hideki.md",
+    "title": "Hideki",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.intrepid": {
+    "path": "starframe/intrepid.md",
+    "title": "Intrepid",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.jemhadar-attack-ship": {
+    "path": "starframe/jemhadar-attack-ship.md",
+    "title": "Jem’Hadar attack ship",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.kaplan-f17": {
+    "path": "starframe/kaplan-f17.md",
+    "title": "Kaplan F17",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.keldon": {
+    "path": "starframe/keldon.md",
+    "title": "Keldon",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.miranda": {
+    "path": "starframe/miranda.md",
+    "title": "Miranda",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.nebula": {
+    "path": "starframe/nebula.md",
+    "title": "Nebula",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.neghvar": {
+    "path": "starframe/neghvar.md",
+    "title": "Negh’Var",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.nova-survey-vessel": {
+    "path": "starframe/nova-survey-vessel.md",
+    "title": "Nova survey vessel",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.nx": {
+    "path": "starframe/nx.md",
+    "title": "NX",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.oberth": {
+    "path": "starframe/oberth.md",
+    "title": "Oberth",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.odyssey": {
+    "path": "starframe/odyssey.md",
+    "title": "Odyssey",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.peregrine-fighter": {
+    "path": "starframe/peregrine-fighter.md",
+    "title": "Peregrine fighter",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.probe": {
+    "path": "starframe/probe.md",
+    "title": "Probe",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.prometheus": {
+    "path": "starframe/prometheus.md",
+    "title": "Prometheus",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.protostar": {
+    "path": "starframe/protostar.md",
+    "title": "Protostar",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.queens-vessel": {
+    "path": "starframe/queens-vessel.md",
+    "title": "Queen’s vessel",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.romulan-scout": {
+    "path": "starframe/romulan-scout.md",
+    "title": "Romulan scout",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.saber-escort": {
+    "path": "starframe/saber-escort.md",
+    "title": "Saber escort",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.scout": {
+    "path": "starframe/scout.md",
+    "title": "Scout",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.sovereign": {
+    "path": "starframe/sovereign.md",
+    "title": "Sovereign",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.sphere": {
+    "path": "starframe/sphere.md",
+    "title": "Sphere",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.steamrunner-cruiser": {
+    "path": "starframe/steamrunner-cruiser.md",
+    "title": "Steamrunner cruiser",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.steamrunner-light-carrier": {
+    "path": "starframe/steamrunner-light-carrier.md",
+    "title": "Steamrunner light carrier",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.tactical-cube": {
+    "path": "starframe/tactical-cube.md",
+    "title": "Tactical Cube",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.valdore-type": {
+    "path": "starframe/valdore-type.md",
+    "title": "Valdore type",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "starframe.vorcha": {
+    "path": "starframe/vorcha.md",
+    "title": "Vor’cha",
+    "type": "starframe",
+    "source": "Starframe Catalog / Reference craft"
+  },
+  "artifact.the-bajoran-votive-candle": {
+    "path": "equipment/artifact-the-bajoran-votive-candle-from-a-shrine-that-survived-its-settlement-s-destruction.md",
+    "title": "The Bajoran Votive Candle",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-martian-pocket-watch": {
+    "path": "equipment/artifact-the-martian-pocket-watch-found-beneath-an-early-colonial-settlement.md",
+    "title": "The Martian Pocket Watch",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-janitor-s-key": {
+    "path": "equipment/artifact-the-janitor-s-key-brass-key-from-a-demolished-san-francisco-maintenance-facility.md",
+    "title": "The Janitor’s Key",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-andorian-snow-globe": {
+    "path": "equipment/artifact-the-andorian-snow-globe-a-model-settlement-beneath-an-ice-shelf.md",
+    "title": "The Andorian Snow Globe",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-glass-cicada": {
+    "path": "equipment/artifact-the-glass-cicada-crystalline-model-of-an-unidentified-insect.md",
+    "title": "The Glass Cicada",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-mirror-fragment": {
+    "path": "equipment/artifact-the-mirror-fragment-recovered-after-a-failed-interdimensional-transport-experiment.md",
+    "title": "The Mirror Fragment",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-ferengi-s-last-slip": {
+    "path": "equipment/artifact-the-ferengi-s-last-slip-latinum-bearing-an-obsolete-commercial-seal.md",
+    "title": "The Ferengi’s Last Slip",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-architect-s-chalk": {
+    "path": "equipment/artifact-the-architect-s-chalk-white-chalk-from-an-abandoned-archaeological-expedition.md",
+    "title": "The Architect’s Chalk",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-ambassador-s-calling-card": {
+    "path": "equipment/artifact-the-ambassador-s-calling-card-embossed-card-from-a-federation-diplomat-s-effects.md",
+    "title": "The Ambassador’s Calling Card",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-cardassian-evidence-pouch": {
+    "path": "equipment/artifact-the-cardassian-evidence-pouch-numbered-obsidian-order-property.md",
+    "title": "The Cardassian Evidence Pouch",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-redshirt-s-insignia": {
+    "path": "equipment/artifact-the-redshirt-s-insignia-identical-microscopic-imperfections-appear-on-specimens-from-unrelated-digs.md",
+    "title": "The Redshirt’s Insignia",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "artifact.the-dead-man-s-communicator": {
+    "path": "equipment/artifact-the-dead-man-s-communicator-salvaged-from-a-lost-starfleet-vessel-with-no-survivors.md",
+    "title": "The Dead Man’s Communicator",
+    "type": "artifact",
+    "source": "Foundations §6.12"
+  },
+  "species.positronic-android": {
+    "path": "species/positronic-android.md",
+    "title": "Positronic Android",
+    "type": "species",
+    "source": "Foundations §12.8a"
+  },
+  "species.biological-synthetic": {
+    "path": "species/biological-synthetic.md",
+    "title": "Biological Synthetic",
+    "type": "species",
+    "source": "Foundations §12.8a"
+  },
+  "species.holographic-individual": {
+    "path": "species/holographic-individual.md",
+    "title": "Holographic Individual",
+    "type": "species",
+    "source": "Foundations §12.8a"
+  },
+  "species.autonomous-machine": {
+    "path": "species/autonomous-machine.md",
+    "title": "Autonomous Machine",
+    "type": "species",
+    "source": "Foundations §12.8a"
+  },
+  "species.distributed-intelligence": {
+    "path": "species/distributed-intelligence.md",
+    "title": "Distributed Intelligence",
+    "type": "species",
+    "source": "Foundations §12.8a"
+  },
+  "encounter.tribbles": {
+    "path": "encounter/tribbles.md",
+    "title": "Tribbles",
+    "type": "encounter",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "encounter.telepathic-lure": {
+    "path": "encounter/telepathic-lure.md",
+    "title": "Telepathic lure",
+    "type": "encounter",
+    "source": "Personal Bestiary / Additional wildlife and anomalous encounters"
+  },
+  "asset.loyal-companion": {
+    "title": "Loyal Companion",
+    "type": "asset",
+    "source": "Foundations §10.1",
+    "path": "asset/loyal-companion.md"
+  },
+  "rule.rounding": {
+    "path": "rules/rounding.md",
+    "title": "Rounding",
+    "type": "rule",
+    "source": "Foundations opening rules conventions"
+  },
+  "reference.getting-started": {
+    "path": "reference/getting-started.md",
+    "title": "Where to start and at the table",
+    "type": "reference",
+    "source": "Foundations opening material"
+  },
+  "reference.foundations-1-examples": {
+    "path": "reference/foundations-1-examples.md",
+    "title": "Resolving actions — source examples and context",
+    "type": "reference",
+    "source": "Foundations §1"
+  },
+  "reference.foundations-2-examples": {
+    "path": "reference/foundations-2-examples.md",
+    "title": "Action economy — source examples and context",
+    "type": "reference",
+    "source": "Foundations §2"
+  },
+  "reference.foundations-3-examples": {
+    "path": "reference/foundations-3-examples.md",
+    "title": "Combat and survival — source examples and context",
+    "type": "reference",
+    "source": "Foundations §3"
+  },
+  "reference.foundations-4-examples": {
+    "path": "reference/foundations-4-examples.md",
+    "title": "Resource tiers, PP and Threat — source examples and context",
+    "type": "reference",
+    "source": "Foundations §4"
+  },
+  "reference.foundations-5-examples": {
+    "path": "reference/foundations-5-examples.md",
+    "title": "Reactions and hazards — source examples and context",
+    "type": "reference",
+    "source": "Foundations §5"
+  },
+  "reference.mission-equipment-and-protection-examples": {
+    "path": "reference/mission-equipment-and-protection-examples.md",
+    "title": "Mission equipment and protection examples",
+    "type": "reference",
+    "source": "Foundations §§6.1, 6.3–6.4, 6.11"
+  },
+  "qualification.starfleet-flight-controller": {
+    "path": "qualification/starfleet-flight-controller.md",
+    "title": "Starfleet Flight Controller",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-tactical-officer": {
+    "path": "qualification/starfleet-tactical-officer.md",
+    "title": "Starfleet Tactical Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-engineering-officer": {
+    "path": "qualification/starfleet-engineering-officer.md",
+    "title": "Starfleet Engineering Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-science-officer": {
+    "path": "qualification/starfleet-science-officer.md",
+    "title": "Starfleet Science Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-operations-officer": {
+    "path": "qualification/starfleet-operations-officer.md",
+    "title": "Starfleet Operations Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-communications-officer": {
+    "path": "qualification/starfleet-communications-officer.md",
+    "title": "Starfleet Communications Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-medical-officer": {
+    "path": "qualification/starfleet-medical-officer.md",
+    "title": "Starfleet Medical Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.starfleet-bridge-officer": {
+    "path": "qualification/starfleet-bridge-officer.md",
+    "title": "Starfleet Bridge Officer",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "qualification.division-12-artifact-containment": {
+    "path": "qualification/division-12-artifact-containment.md",
+    "title": "Division 12 Artifact Containment",
+    "type": "qualification",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "reference.professional-qualification-catalog-guide": {
+    "path": "reference/professional-qualification-catalog-guide.md",
+    "title": "Field Guide — Professional Qualifications",
+    "type": "reference",
+    "source": "Skills and Specialties · Professional Qualifications"
+  },
+  "archetype.special-collections-field-agent": {
+    "path": "archetype/special-collections-field-agent.md",
+    "title": "Special Collections Field Agent",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.anomaly-investigator": {
+    "path": "archetype/anomaly-investigator.md",
+    "title": "Anomaly Investigator",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.anomalous-phenomena-researcher": {
+    "path": "archetype/anomalous-phenomena-researcher.md",
+    "title": "Anomalous Phenomena Researcher",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.artifact-investigator": {
+    "path": "archetype/artifact-investigator.md",
+    "title": "Artifact Investigator",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.containment-specialist": {
+    "path": "archetype/containment-specialist.md",
+    "title": "Containment Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.artifact-recovery-specialist": {
+    "path": "archetype/artifact-recovery-specialist.md",
+    "title": "Artifact Recovery Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.artifact-conservator": {
+    "path": "archetype/artifact-conservator.md",
+    "title": "Artifact Conservator",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.collections-archivist": {
+    "path": "archetype/collections-archivist.md",
+    "title": "Collections Archivist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.artifact-historian": {
+    "path": "archetype/artifact-historian.md",
+    "title": "Artifact Historian",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.anomalous-medicine-specialist": {
+    "path": "archetype/anomalous-medicine-specialist.md",
+    "title": "Anomalous Medicine Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.interference-analyst": {
+    "path": "archetype/interference-analyst.md",
+    "title": "Interference Analyst",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.combat-medic": {
+    "path": "archetype/combat-medic.md",
+    "title": "Combat Medic",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.boarding-specialist": {
+    "path": "archetype/boarding-specialist.md",
+    "title": "Boarding Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.search-and-rescue": {
+    "path": "archetype/search-and-rescue.md",
+    "title": "Search and Rescue",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.hazardous-environment-specialist": {
+    "path": "archetype/hazardous-environment-specialist.md",
+    "title": "Hazardous Environment Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.first-contact-specialist": {
+    "path": "archetype/first-contact-specialist.md",
+    "title": "First Contact Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.counterintelligence-specialist": {
+    "path": "archetype/counterintelligence-specialist.md",
+    "title": "Counterintelligence Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.undercover-operative": {
+    "path": "archetype/undercover-operative.md",
+    "title": "Undercover Operative",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.transporter-specialist": {
+    "path": "archetype/transporter-specialist.md",
+    "title": "Transporter Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.temporal-investigations": {
+    "path": "archetype/temporal-investigations.md",
+    "title": "Temporal Investigations",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.artificial-intelligence-specialist": {
+    "path": "archetype/artificial-intelligence-specialist.md",
+    "title": "Artificial Intelligence Specialist",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.stellar-cartographer": {
+    "path": "archetype/stellar-cartographer.md",
+    "title": "Stellar Cartographer",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "archetype.diplomatic-protection": {
+    "path": "archetype/diplomatic-protection.md",
+    "title": "Diplomatic Protection",
+    "type": "archetype",
+    "source": "Professional Archetypes · Specialized training"
+  },
+  "reference.archetype-and-specialized-training-guide": {
+    "path": "reference/archetype-and-specialized-training-guide.md",
+    "title": "Field Guide — Archetypes",
+    "type": "reference",
+    "source": "Professional Archetypes introduction and specialized training"
+  },
+  "reference.classic-trait-name-lookup": {
+    "path": "reference/classic-trait-name-lookup.md",
+    "title": "Classic Trait name lookup",
+    "type": "reference",
+    "source": "Assets and Complications · Classic name lookup"
+  },
+  "reference.skills-and-specialties-catalog-guide": {
+    "path": "reference/skills-and-specialties-catalog-guide.md",
+    "title": "Field Guide — Skills & Specialties",
+    "type": "reference",
+    "source": "Skills and Specialties §§Choosing a Specialty–Character creation cross-checks"
+  },
+  "reference.playtest-the-empty-berth": {
+    "path": "reference/playtest-the-empty-berth.md",
+    "title": "The empty berth",
+    "type": "reference",
+    "source": "Personal Bestiary · The empty berth"
+  },
+  "reference.playtest-the-second-manifest": {
+    "path": "reference/playtest-the-second-manifest.md",
+    "title": "The Second Manifest",
+    "type": "reference",
+    "source": "Personal Bestiary · The Second Manifest"
+  },
+  "reference.playtest-a-claim-on-the-living": {
+    "path": "reference/playtest-a-claim-on-the-living.md",
+    "title": "A claim on the living",
+    "type": "reference",
+    "source": "Personal Bestiary · A claim on the living"
+  },
+  "reference.playtest-the-last-familiar-voice": {
+    "path": "reference/playtest-the-last-familiar-voice.md",
+    "title": "The last familiar voice",
+    "type": "reference",
+    "source": "Personal Bestiary · The last familiar voice"
+  },
+  "reference.playtest-both-parties-agree": {
+    "path": "reference/playtest-both-parties-agree.md",
+    "title": "Both parties agree",
+    "type": "reference",
+    "source": "Personal Bestiary · Both parties agree"
+  },
+  "reference.bestiary-starfleet-personnel": {
+    "path": "reference/bestiary-starfleet-personnel.md",
+    "title": "Field Guide — Starfleet personnel",
+    "type": "reference",
+    "source": "Personal Bestiary · Starfleet personnel"
+  },
+  "reference.bestiary-cardassian-personnel": {
+    "path": "reference/bestiary-cardassian-personnel.md",
+    "title": "Field Guide — Cardassian personnel",
+    "type": "reference",
+    "source": "Personal Bestiary · Cardassian personnel"
+  },
+  "reference.bestiary-klingon-and-romulan-personnel": {
+    "path": "reference/bestiary-klingon-and-romulan-personnel.md",
+    "title": "Field Guide — Klingon and Romulan personnel",
+    "type": "reference",
+    "source": "Personal Bestiary · Klingon and Romulan personnel"
+  },
+  "reference.bestiary-gorn-encounters": {
+    "path": "reference/bestiary-gorn-encounters.md",
+    "title": "Field Guide — Gorn encounters",
+    "type": "reference",
+    "source": "Personal Bestiary · Gorn encounters"
+  },
+  "reference.bestiary-wildlife": {
+    "path": "reference/bestiary-wildlife.md",
+    "title": "Field Guide — Wildlife",
+    "type": "reference",
+    "source": "Personal Bestiary · Wildlife"
+  },
+  "reference.bestiary-dominion-personnel": {
+    "path": "reference/bestiary-dominion-personnel.md",
+    "title": "Field Guide — Dominion personnel",
+    "type": "reference",
+    "source": "Personal Bestiary · Dominion personnel"
+  },
+  "reference.bestiary-borg-personnel": {
+    "path": "reference/bestiary-borg-personnel.md",
+    "title": "Field Guide — Borg personnel",
+    "type": "reference",
+    "source": "Personal Bestiary · Borg personnel"
+  },
+  "reference.bestiary-additional-wildlife-and-anomalous-encounters": {
+    "path": "reference/bestiary-additional-wildlife-and-anomalous-encounters.md",
+    "title": "Field Guide — Additional wildlife and anomalous encounters",
+    "type": "reference",
+    "source": "Personal Bestiary · Additional wildlife and anomalous encounters"
+  },
+  "reference.bestiary-civilian-and-covert-personnel": {
+    "path": "reference/bestiary-civilian-and-covert-personnel.md",
+    "title": "Field Guide — Civilian and covert personnel",
+    "type": "reference",
+    "source": "Personal Bestiary · Civilian and covert personnel"
+  },
+  "reference.personal-bestiary-guide": {
+    "path": "reference/personal-bestiary-guide.md",
+    "title": "Field Guide — Lifeforms & Individuals",
+    "type": "reference",
+    "source": "Personal Bestiary · Using a profile"
+  },
+  "reference.starframe-catalog-guide": {
+    "path": "reference/starframe-catalog-guide.md",
+    "title": "Field Guide — Starships",
+    "type": "reference",
+    "source": "Starframe Catalog · Introduction and quick reference"
+  },
+  "reference.starframe-development-checklist": {
+    "path": "reference/starframe-development-checklist.md",
+    "title": "Starframe development checklist",
+    "type": "reference",
+    "source": "Starframe Catalog · Planned profiles and Class entry checklist"
+  },
+  "reference.trait-profile-index": {
+    "path": "reference/trait-profile-index.md",
+    "title": "Field Guide — Assets & Complications",
+    "type": "reference",
+    "source": "Assets and Complications · integrated modular profiles"
+  },
+  "reference.ruleset-authority": {
+    "path": "reference/ruleset-authority.md",
+    "title": "Ruleset authority and source precedence",
+    "type": "reference",
+    "source": "Phase 6 migration · authorized modular cutover"
+  },
+  "reference.starframe-context-akira-carrier": {
+    "path": "reference/starframe-context-akira-carrier.md",
+    "title": "Akira class · Heavy cruiser — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-ambassador": {
+    "path": "reference/starframe-context-ambassador.md",
+    "title": "Federation explorers and support vessels — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-breen-warship-wartime": {
+    "path": "reference/starframe-context-breen-warship-wartime.md",
+    "title": "Dominion War · Patrols, occupation and fleet actions — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-brel": {
+    "path": "reference/starframe-context-brel.md",
+    "title": "Klingon and Romulan vessels · Late 24th century — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-california": {
+    "path": "reference/starframe-context-california.md",
+    "title": "Second contact, fleet exploration and civilian freight — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-constitution-refit": {
+    "path": "reference/starframe-context-constitution-refit.md",
+    "title": "Historical Starfleet vessels — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-cube": {
+    "path": "reference/starframe-context-cube.md",
+    "title": "Borg Collective · Late 24th century — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-enterprise-e-refit": {
+    "path": "reference/starframe-context-enterprise-e-refit.md",
+    "title": "Sovereign class · Heavy explorer — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "reference.starframe-context-steamrunner-cruiser": {
+    "path": "reference/starframe-context-steamrunner-cruiser.md",
+    "title": "Steamrunner class · Heavy escort and tactical cruiser — shared profile context",
+    "type": "reference",
+    "source": "Starframe Catalog · shared context"
+  },
+  "asset.touch-telepathy": {
+    "path": "asset/touch-telepathy.md",
+    "title": "Touch Telepathy",
+    "type": "asset",
+    "source": "Foundations §§12.3, 12.5, 12.6"
+  },
+  "asset.mind-meld": {
+    "path": "asset/mind-meld.md",
+    "title": "Mind Meld",
+    "type": "asset",
+    "source": "Foundations §§12.3, 12.5, 12.6; Vulcan pilot decision"
+  },
+  "asset.vulcan-resilience": {
+    "path": "asset/vulcan-resilience.md",
+    "title": "Vulcan Resilience",
+    "type": "asset",
+    "source": "Foundations §12.6; Vulcan pilot decision"
+  },
+  "complication.pon-farr": {
+    "path": "complication/pon-farr.md",
+    "title": "Pon Farr",
+    "type": "complication",
+    "source": "Foundations §12.6; Vulcan pilot decision"
+  },
+  "asset.environmental-adaptation": {
+    "path": "asset/environmental-adaptation.md",
+    "title": "Environmental Adaptation",
+    "type": "asset",
+    "source": "Foundations §12.5; Vulcan pilot decision"
+  },
+  "complication.sensory-sensitivity": {
+    "path": "complication/sensory-sensitivity.md",
+    "title": "Sensory Sensitivity",
+    "type": "complication",
+    "source": "Foundations §12.5"
+  },
+  "complication.telepathic-sensitivity": {
+    "path": "complication/telepathic-sensitivity.md",
+    "title": "Telepathic Sensitivity",
+    "type": "complication",
+    "source": "Foundations §12.5; Vulcan pilot decision"
+  },
+  "asset.nerve-pinch": {
+    "path": "asset/nerve-pinch.md",
+    "title": "Nerve Pinch",
+    "type": "asset",
+    "source": "Foundations §12.7"
+  },
+  "asset.katric-transfer": {
+    "path": "asset/katric-transfer.md",
+    "title": "Katric Transfer",
+    "type": "asset",
+    "source": "Foundations §12.7"
+  }
+}

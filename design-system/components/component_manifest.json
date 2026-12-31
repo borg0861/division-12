@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "version": "0.4.6",
+  "source_contract": {
+    "export_schema_version": 1,
+    "entry": "ruleset.json",
+    "canonical_id_field": "records[id].metadata.id",
+    "body_field": "records[id].path"
+  },
+  "tokens": "styles/tokens.css",
+  "styles": "styles/components.css",
+  "asset_registry": "assets/dice/registry.json",
+  "die_sprite": "assets/dice/dice-sprite.svg",
+  "die_sprite_mount": "Mount once at document root; Dice references registry symbols. The numbers are independent accessible HTML labels. Large unrolled dice use unnumbered artwork; compact ratings and rolled faces display their values unless explicitly suppressed.",
+  "rules": {
+    "page_local_css": false,
+    "page_local_dice_art": false,
+    "duplicate_mechanics": false,
+    "plain_prose_dice_notation": "Keep source text intact. Use a die expression for standalone rating cells, profile quick facts, dedicated dice diagrams, and explicit UI tokens.",
+    "heading_numbers": "Only from actual chapter or section sequences; not catalog entries or invented labels.",
+    "themes": "Override tokens under a theme scope; never fork content or component markup.",
+    "unknown_semantics": "Report an unmapped semantic block or family rather than silently styling it at random.",
+    "resource_marks": "PP / AP / SP / THREAT only; full accessible labels; display values supplied, never infer caps.",
+    "parallelogram": "Identical 2:1 width-to-height and 38% cut; overlap transparent bounding boxes by 52% of height for a 24%-of-height visual gutter. Scale uniformly and never mirror. Major heading triplets align just above the thin rule.",
+    "heading_icons": "Disabled. Retain supplied section numbers; unnumbered shoulders stay empty. Do not render category or shoulder icon drafts.",
+    "callout_frame": "Every semantic kind and density uses the same angled two-bracket frame. Compact changes padding only.",
+    "footer": "Use chapter accent tokens; supply page number and facing side from print layout. Mirror shoulder geometry and placement only, never slant direction or text. Web footer omits page number.",
+    "operations": "Explicit display-only operations; do not infer meaning from dice expressions or implement rule behavior. Accessible label required; inline and display sizes share the glyph. Compact add/remove use the words add/remove next to the icon and unsigned operand, not a second +/− sign.",
+    "rule_alignment": "Above the rule, align the visible bottom of the major classification with the bottom of the triplet; below the footer rule, align the identity cap top with the top of the triplet. Both use --st-rule-gap (3px), with text-box trimming and a font-leading fallback.",
+    "visual_dice_quantity": "One glyph per die for visual notation: 2d12 becomes two adjacent d12 glyphs, without a written quantity prefix. Preserve exact accessible source notation and operators. Plain text remains unchanged.",
+    "resource_tracks": "Read-only rectangular segments: exactly one per supplied capacity point and exactly value filled, with accessible meter values; distinct from angled clocks. Wrap at narrow widths if needed. Do not invent values, maxima, or game mechanics.",
+    "governing_rules": "Never display Governing rules as a heading. Extract reference-only lead paragraphs into post-footer Related rules links. Preserve any substantive source mechanics and anchors. Collect links during body rendering and use the related_rules component after the footer.",
+    "species_review": "Species layout and trait expansion contents are provisional; not a change to authoritative content. Use optional header aside for package AP.",
+    "hero_pages": "Hero artwork extends to the viewport edges and fades into the page; approved title/shoulder and AP components follow within the reading column. Hero navigation initially overlays artwork and becomes fixed after scrolling; ordinary pages use the sticky compact header.",
+    "search": "Independent rules search indexes canonical record text, titles, summaries and glossary aliases; opens record routes, not the Glossary. Standalone previews inspect canonical summaries, not a deployed website.",
+    "functional_footer": "After decorative footer, render compact columns for rights/credits, Home, Glossary and related rules. Require owner-approved publication notice and actual site home route for deployment. Preview only may link Home to sample top.",
+    "trait_disclosure": "Use native details with a responsive summary containing trait name, supplied ratings, brief description, and one accessible toggle. Detail is a sibling of summary and spans the entire entry. Pass reader-facing body only; exclude separate authoring/control fields without removing mechanics or rewriting prose."
+  },
+  "semantic_blocks": {
+    "example": {
+      "label": "Rules example",
+      "component": "Callout"
+    },
+    "exception": {
+      "label": "Exception",
+      "component": "Callout"
+    },
+    "gm-principle": {
+      "label": "GM guidance",
+      "component": "Callout"
+    },
+    "optional-rule": {
+      "label": "Optional rule",
+      "component": "Callout"
+    },
+    "setting-note": {
+      "label": "Setting note",
+      "component": "Callout"
+    },
+    "design-note": {
+      "label": "Design note",
+      "component": "Callout"
+    },
+    "quote": {
+      "label": "Quotation",
+      "component": "Callout"
+    }
+  },
+  "record_families": {
+    "rule": {
+      "label": "Rulebook",
+      "component": "RuleRecord"
+    },
+    "reference": {
+      "label": "Reference",
+      "component": "RuleRecord"
+    },
+    "species": {
+      "label": "Species",
+      "component": "SpeciesProfile"
+    },
+    "archetype": {
+      "label": "Archetype",
+      "component": "TrainingProfile"
+    },
+    "qualification": {
+      "label": "Qualification",
+      "component": "TrainingProfile"
+    },
+    "skill": {
+      "label": "Skill",
+      "component": "SkillProfile"
+    },
+    "asset": {
+      "label": "Asset",
+      "component": "TraitProfile"
+    },
+    "complication": {
+      "label": "Complication",
+      "component": "TraitProfile"
+    },
+    "stunt": {
+      "label": "Stunt",
+      "component": "StuntProfile"
+    },
+    "weapon": {
+      "label": "Weapon",
+      "component": "EquipmentProfile"
+    },
+    "armor": {
+      "label": "Armor",
+      "component": "EquipmentProfile"
+    },
+    "technology": {
+      "label": "Technology",
+      "component": "EquipmentProfile"
+    },
+    "consumable": {
+      "label": "Consumable",
+      "component": "EquipmentProfile"
+    },
+    "explosive": {
+      "label": "Explosive",
+      "component": "EquipmentProfile"
+    },
+    "artifact": {
+      "label": "Artifact",
+      "component": "ArtifactProfile"
+    },
+    "starframe": {
+      "label": "Starship",
+      "component": "StarshipProfile"
+    },
+    "adversary": {
+      "label": "Lifeform or individual",
+      "component": "LifeformProfile"
+    },
+    "encounter": {
+      "label": "Anomaly or phenomenon",
+      "component": "EncounterProfile"
+    }
+  },
+  "components": {
+    "MajorHeading": {
+      "function": "major_heading",
+      "class": "st-major",
+      "inputs": [
+        "title",
+        "kind",
+        "id",
+        "level",
+        "family?",
+        "aside_html?"
+      ]
+    },
+    "Subheading": {
+      "function": "subheading",
+      "class": "st-subhead",
+      "inputs": [
+        "title",
+        "number?",
+        "id?",
+        "level",
+        "family?"
+      ]
+    },
+    "Footer": {
+      "function": "footer",
+      "class": "st-footer",
+      "inputs": [
+        "title",
+        "identity?",
+        "page?",
+        "side?"
+      ]
+    },
+    "Callout": {
+      "function": "callout",
+      "class": "st-callout",
+      "inputs": [
+        "kind",
+        "body_html",
+        "size",
+        "label?"
+      ]
+    },
+    "Die": {
+      "function": "die",
+      "class": "st-die",
+      "inputs": [
+        "sides",
+        "face?",
+        "size",
+        "state?"
+      ]
+    },
+    "DiceExpression": {
+      "function": "notation",
+      "class": "st-dice-expression",
+      "inputs": [
+        "exact_text"
+      ]
+    },
+    "Clock": {
+      "function": "clock",
+      "class": "st-clock",
+      "inputs": [
+        "ticks",
+        "filled",
+        "style",
+        "label",
+        "tn?",
+        "interval?"
+      ]
+    },
+    "ResourceCounter": {
+      "function": "counter",
+      "class": "st-counter",
+      "inputs": [
+        "resource",
+        "value",
+        "maximum?"
+      ]
+    },
+    "Track": {
+      "function": "track",
+      "class": "st-track",
+      "inputs": [
+        "resource",
+        "value",
+        "maximum"
+      ]
+    },
+    "ResponsiveTable": {
+      "function": "table",
+      "class": "st-table-wrap",
+      "inputs": [
+        "headers",
+        "rows",
+        "caption?",
+        "plain_columns?"
+      ]
+    },
+    "CatalogCard": {
+      "function": "catalog_card",
+      "class": "st-card",
+      "inputs": [
+        "record_metadata",
+        "href"
+      ]
+    },
+    "ProfileFacts": {
+      "function": "profile_facts",
+      "class": "st-stat-grid",
+      "inputs": [
+        "record_metadata"
+      ]
+    },
+    "RecordBody": {
+      "function": "render_body",
+      "class": "st-record-body",
+      "inputs": [
+        "compiled_markdown",
+        "record_metadata",
+        "route",
+        "anchor_policy"
+      ]
+    },
+    "GlossaryEntry": {
+      "function": "glossary_entry",
+      "class": "st-glossary-entry",
+      "inputs": [
+        "entry",
+        "href"
+      ]
+    },
+    "GlossaryTerm": {
+      "function": "term",
+      "class": "st-term",
+      "inputs": [
+        "term",
+        "label?"
+      ]
+    },
+    "SiteHeader": {
+      "function": "header",
+      "class": "st-header",
+      "inputs": [
+        "identity",
+        "links",
+        "hero?",
+        "context?",
+        "home_href?"
+      ]
+    },
+    "InPageNavigation": {
+      "function": "side_nav",
+      "class": "st-side-nav",
+      "inputs": [
+        "links"
+      ]
+    },
+    "GlossaryOverlay": {
+      "class": "st-overlay",
+      "inputs": [
+        "navigation.glossary"
+      ]
+    },
+    "BackToTop": {
+      "class": "st-top",
+      "inputs": []
+    },
+    "ResourceMark": {
+      "function": "resource_mark",
+      "class": "st-resource-mark",
+      "inputs": [
+        "resource"
+      ]
+    },
+    "Motif": {
+      "function": "motif",
+      "class": "st-motif",
+      "inputs": []
+    },
+    "MechanicalOperation": {
+      "function": "operation",
+      "class": "st-operation",
+      "inputs": [
+        "kind",
+        "size?",
+        "label?"
+      ]
+    },
+    "InlineMechanicalOperation": {
+      "function": "operation_inline",
+      "class": "st-operation-inline",
+      "inputs": [
+        "kind",
+        "operand_text"
+      ]
+    },
+    "RelatedRules": {
+      "function": "related_rules",
+      "inputs": [
+        "links"
+      ],
+      "class": "st-related-rules"
+    },
+    "PackageAP": {
+      "function": "package_ap",
+      "inputs": [
+        "value"
+      ],
+      "class": "st-package-ap"
+    },
+    "HeroArtwork": {
+      "function": "hero_art",
+      "class": "st-hero-art",
+      "inputs": [
+        "image_src",
+        "alt"
+      ]
+    },
+    "SiteFooter": {
+      "function": "site_footer",
+      "class": "st-site-footer",
+      "inputs": [
+        "links",
+        "home_href",
+        "rights_notice?"
+      ]
+    },
+    "TraitEntry": {
+      "function": "trait_entry",
+      "class": "st-trait-entry",
+      "inputs": [
+        "name",
+        "ratings_html",
+        "summary",
+        "detail_html"
+      ]
+    },
+    "TraitList": {
+      "function": "trait_list",
+      "class": "st-trait-list",
+      "inputs": [
+        "entries"
+      ]
+    }
+  },
+  "resources": {
+    "pp": {
+      "label": "Plot Points",
+      "mark": "PP",
+      "color_token": "--st-pp"
+    },
+    "ap": {
+      "label": "Advancement Points",
+      "mark": "AP",
+      "color_token": "--st-ap"
+    },
+    "sp": {
+      "label": "Stunt Points",
+      "mark": "SP",
+      "color_token": "--st-sp"
+    },
+    "threat": {
+      "label": "Threat",
+      "mark": "THREAT",
+      "color_token": "--st-threat"
+    }
+  },
+  "operations": {
+    "step-up": {
+      "label": "Step up",
+      "path": "M5 15L12 8L19 15",
+      "color_token": "--st-op-up"
+    },
+    "step-down": {
+      "label": "Step down",
+      "path": "M5 9L12 16L19 9",
+      "color_token": "--st-op-down"
+    },
+    "add-die": {
+      "label": "Add a die",
+      "path": "M6 12H18M12 6V18",
+      "color_token": "--st-op-add",
+      "inline_verb": "add"
+    },
+    "remove-die": {
+      "label": "Remove a die",
+      "path": "M7 12H17",
+      "color_token": "--st-op-remove",
+      "inline_verb": "remove"
+    }
+  }
+}

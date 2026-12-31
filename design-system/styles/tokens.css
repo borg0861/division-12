@@ -1,0 +1,34 @@
+/* Canonical visual tokens. Theme overrides may only alter these tokens, not component markup. */
+:root {
+  color-scheme: light;
+  --st-paper:#f8f7f2; --st-surface:#fffefa; --st-ink:#17191e; --st-muted:#46545c;
+  --st-line:#b8c5ca; --st-accent:#286c9e; --st-accent-dark:#174c73; --st-accent-tint:#e3ebf0;
+  --st-focus:#8b5700; --st-empty:#d0dbde;
+  --st-example:#286c9e; --st-example-tint:#e7eef2;
+  --st-gm:#79509b; --st-gm-tint:#eee8f4;
+  --st-exception:#a54643; --st-exception-tint:#f7e9e5;
+  --st-optional:#8b5a11; --st-optional-tint:#f8eedb;
+  --st-setting:#23756b; --st-setting-tint:#e4f0ea;
+  --st-design:#536575; --st-design-tint:#e8edf1;
+  --st-quote:#23756b; --st-quote-tint:#e4f0ea;
+  --st-pp:#286c9e; --st-sp:#79509b; --st-ap:#23756b; --st-threat:#a54643;
+  --st-op-up:#23756b; --st-op-down:#a54643; --st-op-add:#286c9e; --st-op-remove:#a54643;
+  --st-health:#23756b; --st-stress:#79509b; --st-wounds:#a54643; --st-shields:#286c9e; --st-hull:#8b5a11;
+  --st-font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --st-font-display:var(--st-font); --st-font-mono:ui-monospace,SFMono-Regular,Consolas,monospace;
+  --st-space-1:4px; --st-space-2:8px; --st-space-3:12px; --st-space-4:16px; --st-space-5:24px; --st-space-6:32px; --st-space-7:48px;
+  --st-measure:76ch; --st-wide:1120px; --st-header-height:72px; --st-cut:13px; --st-bracket-width:36px;
+  --st-radius:4px; --st-die:2.3em;
+  /* One fixed-proportion right-slanted parallelogram. Scale by height only. */
+  --st-motif-ratio:2; --st-motif-cut:38%; --st-motif-overlap:.52; --st-motif-height:7px; --st-rule-gap:3px; --st-clock-segment-height:12px; --st-track-segment-height:15px; --st-track-segment-gap:3px; --st-track-segment-min:6px;
+}
+/* An example theme override, not a finalized alternate era/species theme. */
+[data-st-theme="contrast"] {
+  --st-paper:#fff; --st-surface:#fff; --st-ink:#101216; --st-muted:#303d43;
+  --st-line:#78909a; --st-accent:#174c73; --st-accent-dark:#143c5a; --st-accent-tint:#e6eef5;
+}
+
+/* Chapter accent scopes from the footer reference; other component tokens remain shared. */
+[data-st-chapter-theme="core-resolution"]{--st-accent:#286c9e;--st-accent-dark:#174c73;--st-accent-tint:#e3ebf0}
+[data-st-chapter-theme="hero-creation"]{--st-accent:#b37d24;--st-accent-dark:#795214;--st-accent-tint:#f8eedb}
+[data-st-chapter-theme="mission-design"]{--st-accent:#a54643;--st-accent-dark:#81332f;--st-accent-tint:#f7e9e5}

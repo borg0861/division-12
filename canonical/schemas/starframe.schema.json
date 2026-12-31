@@ -1,0 +1,458 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "stats": {
+      "type": "object",
+      "properties": {
+        "hull": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "shields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "armor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "hero_defense": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "npc_defense": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "installations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "system": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              "rating": {
+                "type": "string",
+                "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+              },
+              "optional": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "system",
+              "rating"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "stations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "attributes": {
+          "type": "object",
+          "required": [
+            "Power",
+            "Maneuverability",
+            "Structural Integrity",
+            "Sensors",
+            "Computing",
+            "Resilience"
+          ],
+          "properties": {
+            "Power": {
+              "anyOf": [
+                {
+                  "const": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              ]
+            },
+            "Maneuverability": {
+              "anyOf": [
+                {
+                  "const": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              ]
+            },
+            "Structural Integrity": {
+              "anyOf": [
+                {
+                  "const": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              ]
+            },
+            "Sensors": {
+              "anyOf": [
+                {
+                  "const": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              ]
+            },
+            "Computing": {
+              "anyOf": [
+                {
+                  "const": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              ]
+            },
+            "Resilience": {
+              "anyOf": [
+                {
+                  "const": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "capacity": {
+          "type": "string",
+          "pattern": "^\\d+\\s*/\\s*\\d+$"
+        },
+        "configurations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "capacity": {
+                "type": "string",
+                "pattern": "^\\d+\\s*/\\s*\\d+$"
+              },
+              "attributes": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "Power": {
+                    "anyOf": [
+                      {
+                        "const": 0
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                      }
+                    ]
+                  },
+                  "Maneuverability": {
+                    "anyOf": [
+                      {
+                        "const": 0
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                      }
+                    ]
+                  },
+                  "Structural Integrity": {
+                    "anyOf": [
+                      {
+                        "const": 0
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                      }
+                    ]
+                  },
+                  "Sensors": {
+                    "anyOf": [
+                      {
+                        "const": 0
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                      }
+                    ]
+                  },
+                  "Computing": {
+                    "anyOf": [
+                      {
+                        "const": 0
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                      }
+                    ]
+                  },
+                  "Resilience": {
+                    "anyOf": [
+                      {
+                        "const": 0
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                      }
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              },
+              "rating": {
+                "type": "string",
+                "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+              },
+              "traits": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              },
+              "add_installations": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              },
+              "replace_installations": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              },
+              "pod": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^(?:d(?:2|4|6|8|10|12)|2d12|d12\\+d(?:2|4|6|8|10))$"
+                }
+              },
+              "remove_installations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "remove_facility_complications": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "choose_one_installation": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "limitations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "remove_pod_effects": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "veteran_milestones": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minimum_encounter_earned_ap": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "cloak_cost_ap": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "laboratory_capacity": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "laboratory_cost_ap": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "capacity_steps": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "shields": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "remaining_refunded_ap": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "pod_launcher_systems": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "conditional_overrides": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "shields": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "size": {
+          "enum": [
+            "Tiny",
+            "Small",
+            "Medium",
+            "Large",
+            "Huge",
+            "Colossal"
+          ]
+        },
+        "thresholds": {
+          "type": "string",
+          "pattern": "^\\d+\\s*/\\s*\\d+$"
+        },
+        "inherent_traits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "trait",
+              "rating"
+            ],
+            "properties": {
+              "trait": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rating": {
+                "type": "string",
+                "pattern": "^d(?:2|4|6|8|10|12)$"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "facility_complications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "system",
+              "trait",
+              "rating"
+            ],
+            "properties": {
+              "system": {
+                "type": "string"
+              },
+              "trait": {
+                "const": "Highly Specialized"
+              },
+              "rating": {
+                "enum": [
+                  "d2",
+                  "d4"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "section_stations": {
+          "type": "object",
+          "minProperties": 2,
+          "additionalProperties": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "Helm",
+                "Tactical",
+                "Engineering",
+                "Science",
+                "Command",
+                "Operations/Communications",
+                "Medical"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "hull",
+        "shields",
+        "hero_defense",
+        "attributes",
+        "installations",
+        "capacity",
+        "size",
+        "armor",
+        "thresholds",
+        "npc_defense"
+      ]
+    }
+  },
+  "required": [
+    "stats"
+  ]
+}

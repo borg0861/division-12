@@ -1,0 +1,1639 @@
+- term: Abilities
+  summary: Passives are ongoing effects, Actions spend an NPC’s meaningful Action, and Threat abilities specify their own cost, timing, and effect.
+  source: Foundations §14.5
+  targets:
+  - rule.foundation-14-5-abilities
+  kind: rule-topic
+  primary_target: rule.foundation-14-5-abilities
+- term: Access and spending
+  summary: Universal Stunts are available to all PCs; choose 3–10 Favored Stunts freely between sessions. Granted Stunts require their source. Spend SP immediately on eligible options.
+  source: Foundations §11.1
+  targets:
+  - rule.foundation-11-1-access-and-spending
+  kind: rule-topic
+  primary_target: rule.foundation-11-1-access-and-spending
+- term: Acquisition and availability
+  summary: Choose Traits with the GM, including at least one starting Asset and one Complication. Starting ratings cannot exceed d12; individual Traits may have lower caps.
+  source: Foundations §10.1
+  targets:
+  - rule.foundation-10-1-acquisition-and-availability
+  kind: rule-topic
+  primary_target: rule.foundation-10-1-acquisition-and-availability
+- term: action
+  summary: A meaningful activity performed on a turn; normally one per turn in addition to a move.
+  source: Canonical rules
+  targets:
+  - rule.activations
+  kind: definition
+  primary_target: rule.activations
+  aliases: []
+- term: Action Resolution
+  summary: For meaningful uncertainty, assemble the pool, roll, and choose two dice (or the only die available). Apply minimums and PP; meet or exceed TN. Resolve Stunts and consequences without reversing the result.
+  source: Foundations §1.1–1.3
+  targets:
+  - rule.action-resolution
+  kind: definition
+  primary_target: rule.action-resolution
+  aliases:
+  - test resolution
+- term: Actions and initiative
+  summary: Trait-specific modifiers to actions, initiative, interruption, and action restrictions, including the shared extra-Action limit.
+  source: Foundations §10.2
+  targets:
+  - rule.foundation-10-2-actions-and-initiative
+  kind: rule-topic
+  primary_target: rule.foundation-10-2-actions-and-initiative
+- term: Activation
+  summary: Take one Move and one meaningful Action. Alternate sides while both can act.
+  source: §§2.2–2.3
+  targets:
+  - rule.activations
+  - rule.initiative
+  kind: definition
+  primary_target: rule.activations
+- term: Activations
+  summary: Take one Move and one meaningful Action in an activation.
+  source: Foundations §2.2–2.3
+  targets:
+  - rule.activations
+  kind: rule-topic
+  primary_target: rule.activations
+- term: Adjusting an opponent
+  summary: Choose an adjustment to a printed NPC profile based on the challenge, rather than automatically scaling statistics to PC AP or tier.
+  source: Foundations §14.6
+  targets:
+  - rule.foundation-14-6-adjusting-an-opponent
+  kind: rule-topic
+  primary_target: rule.foundation-14-6-adjusting-an-opponent
+- term: Advancement
+  summary: Carry forward unspent AP and purchase additional ratings at creation prices, respecting prerequisites, species ranges, and advancement caps.
+  source: Foundations §13
+  targets:
+  - rule.chapter-13-overview
+  kind: rule-topic
+  primary_target: rule.chapter-13-overview
+- term: Advancement and replacement
+  summary: Use one shared ship AP pool for the parent vessel and assigned auxiliary craft; track each vessel’s capacity and upgrade limits separately.
+  source: Foundations §7.8
+  targets:
+  - rule.foundation-7-8-advancement-and-replacement
+  kind: rule-topic
+  primary_target: rule.foundation-7-8-advancement-and-replacement
+- term: Advantage
+  summary: A circumstance anyone with access can exploit. PCs add its dice without a minimum. NPCs add its step count.
+  source: §4.2
+  targets:
+  - rule.advantages
+  kind: definition
+  primary_target: rule.advantages
+- term: Advantages and Disadvantages
+  summary: Rated circumstances add dice for PCs or modify Difficulty and NPC rolls.
+  source: Foundations §4.2
+  targets:
+  - rule.advantages
+  kind: rule-topic
+  primary_target: rule.advantages
+- term: AP
+  summary: Advancement Points pay for creation and advancement. Keep unspent AP. Steps above d12 cost double.
+  source: §§8.2, 13
+  targets:
+  - rule.foundation-8-2-price-every-step
+  - rule.chapter-13-overview
+  kind: definition
+  primary_target: rule.foundation-8-2-price-every-step
+- term: Artifact authorization and interference
+  summary: Authorization limits requisition; tolerance determines interference cost.
+  source: Foundations §6.2
+  targets:
+  - rule.artifact-interference
+  kind: rule-topic
+  primary_target: rule.artifact-interference
+- term: Artifacts, Special Collections and Division 12
+  summary: Campaign continuity for unexplained phenomena, artifact custody, and classified Special Collections operations; disclose information according to character access.
+  source: Foundations §15
+  targets:
+  - rule.chapter-15-overview
+  kind: rule-topic
+  primary_target: rule.chapter-15-overview
+- term: Artificial persons · Advanced options
+  summary: Five artificial-person packages define a starting ledger and inherent capabilities. Choose one as the PC’s species; their personality and occupation are independent.
+  source: Foundations §12.8a
+  targets:
+  - rule.foundation-12-8a-artificial-persons-advanced-options
+  kind: rule-topic
+  primary_target: rule.foundation-12-8a-artificial-persons-advanced-options
+- term: asset
+  summary: A beneficial trait with a rated effect or specific capability.
+  source: Canonical rules
+  targets:
+  - rule.foundation-10-1-acquisition-and-availability
+  kind: definition
+  primary_target: rule.foundation-10-1-acquisition-and-availability
+  aliases: []
+- term: Assets and Complications
+  summary: Use the individual Trait profiles with the shared acquisition, action, recovery, resource, and other Trait rules in this chapter.
+  source: Foundations §10
+  targets:
+  - rule.chapter-10-overview
+  kind: rule-topic
+  primary_target: rule.chapter-10-overview
+- term: Assistance
+  summary: Contribute relevant dice without a separate test or a compound minimum. Spend an Action or 1 PP off-turn.
+  source: §1.6
+  targets:
+  - rule.assistance
+  - rule.clocks
+  kind: definition
+  primary_target: rule.assistance
+- term: Attacks
+  summary: Attack passive Defense; hits deal final total plus weapon bonus and ordinary misses inflict Minor injury.
+  source: Foundations §3.1
+  targets:
+  - rule.attacks
+  kind: rule-topic
+  primary_target: rule.attacks
+- term: attribute
+  summary: An inherent capability used as a die in the character’s tests.
+  source: Canonical rules
+  targets:
+  - rule.foundation-8-1-build-a-hero
+  kind: definition
+  primary_target: rule.foundation-8-1-build-a-hero
+  aliases: []
+- term: authorization
+  summary: The number of artifacts the crew may requisition for use.
+  source: Canonical rules
+  targets:
+  - rule.artifact-interference
+  kind: definition
+  primary_target: rule.artifact-interference
+  aliases: []
+- term: Balance checks and next work
+  summary: Compare species package costs, attribute ranges, and meaningful drawbacks; these checks guide GM approval, not additional required purchases.
+  source: Foundations §12.8
+  targets:
+  - rule.foundation-12-8-balance-checks-and-next-work
+  kind: rule-topic
+  primary_target: rule.foundation-12-8-balance-checks-and-next-work
+- term: Basic
+  summary: Recovery that clears 2 existing marks.
+  source: Canonical rules
+  targets:
+  - rule.recovery
+  kind: definition
+  primary_target: rule.recovery
+  aliases: []
+- term: Borg assimilation
+  summary: A successful injection attack begins or advances a five-segment personal clock. Save against Tenacity 6; the effects of stages are cumulative.
+  source: Foundations §16.8
+  targets:
+  - rule.foundation-16-8-borg-assimilation
+  kind: rule-topic
+  primary_target: rule.foundation-16-8-borg-assimilation
+- term: Breaking Points and Death
+  summary: At full Stress or Wounds, choose how the PC responds.
+  source: Foundations §3.3–3.4
+  targets:
+  - rule.breaking-points
+  kind: rule-topic
+  primary_target: rule.breaking-points
+- term: Build a character
+  summary: Start with the GM’s AP budget (normally 280), select a species package, buy ratings and Traits, and make character and career choices.
+  source: Foundations §8.1
+  targets:
+  - rule.foundation-8-1-build-a-hero
+  kind: rule-topic
+  primary_target: rule.foundation-8-1-build-a-hero
+  aliases:
+  - Build a hero
+- term: Calibration notes for the GM
+  summary: Use salvo durability and expected conflict length as design benchmarks, allowing exceptional vessels and threats to depart from them.
+  source: Foundations §19.8
+  targets:
+  - rule.foundation-19-8-calibration-notes-for-the-gm
+  kind: rule-topic
+  primary_target: rule.foundation-19-8-calibration-notes-for-the-gm
+- term: Called Shots
+  summary: Trade accuracy and injury severity for a precise agreed effect.
+  source: Foundations §3.1
+  targets:
+  - rule.called-shots
+  kind: rule-topic
+  primary_target: rule.called-shots
+- term: Categories and baselines
+  summary: Choose Minion, Standard, Elite, or Solo by encounter role, then apply the listed statistics and activation rules.
+  source: Foundations §14.2
+  targets:
+  - rule.foundation-14-2-categories-and-baselines
+  kind: rule-topic
+  primary_target: rule.foundation-14-2-categories-and-baselines
+- term: character
+  summary: A person or other character in the story, whether controlled by a player or the GM.
+  source: 'Editorial convention: People before roles'
+  targets:
+  - reference.getting-started
+  kind: definition
+  primary_target: reference.getting-started
+  aliases:
+  - people
+  - person
+- term: Checkpoint and open work
+  summary: Worked cross-checks for Trait interactions, health, recovery, and dice penalties; see the governing rules for each mechanic.
+  source: Foundations §10.11
+  targets:
+  - rule.foundation-10-11-checkpoint-and-open-work
+  kind: rule-topic
+  primary_target: rule.foundation-10-11-checkpoint-and-open-work
+- term: Choose a model for each mystery
+  summary: Choose Known Artifact for a prepared explanation or Discovery Through Play for an explanation developed through evidence and hypothesis tests.
+  source: Foundations §18.1
+  targets:
+  - rule.foundation-18-1-choose-a-model-for-each-mystery
+  kind: rule-topic
+  primary_target: rule.foundation-18-1-choose-a-model-for-each-mystery
+- term: Choose the approach
+  summary: Use conversation or an ordinary test for straightforward requests, social combat to overcome opposition, and negotiation to discover acceptable terms.
+  source: Foundations §17.1
+  targets:
+  - rule.foundation-17-1-choose-the-approach
+  kind: rule-topic
+  primary_target: rule.foundation-17-1-choose-the-approach
+- term: Choosing opposition
+  summary: Choose opponents based on who would be present and what they want. Consider negotiation, evasion, surrender, and retreat alongside combat.
+  source: Foundations §14.7
+  targets:
+  - rule.foundation-14-7-choosing-opposition
+  kind: rule-topic
+  primary_target: rule.foundation-14-7-choosing-opposition
+- term: Clock
+  summary: Mark progress toward an outcome. A successful task usually fills one segment, a critical success two. Check special clocks for their own triggers.
+  source: §1.6
+  targets:
+  - rule.assistance
+  - rule.clocks
+  kind: definition
+  primary_target: rule.assistance
+  aliases:
+  - task clock
+- term: Clocks
+  summary: Track work, threats and developing events using ticks.
+  source: Foundations §1.6
+  targets:
+  - rule.clocks
+  kind: rule-topic
+  primary_target: rule.clocks
+- term: Clue clock
+  summary: Create one segment per available clue; mark only discoveries. The crew can test a hypothesis after finding two-thirds of the starting clues, rounded down.
+  source: Foundations §18.2
+  targets:
+  - rule.foundation-18-2-clue-clock
+  kind: rule-topic
+  primary_target: rule.foundation-18-2-clue-clock
+- term: Collisions and Ramming
+  summary: Collisions resolve Impact for each participant; deliberate rams require a hit.
+  source: Foundations §5.2
+  targets:
+  - rule.collisions
+  kind: rule-topic
+  primary_target: rule.collisions
+- term: Competence
+  summary: NPCs normally succeed at unopposed routine work; use d20 + Competence for NPC attacks and judge opposed difficulty from the circumstances.
+  source: Foundations §14.1
+  targets:
+  - rule.foundation-14-1-competence
+  kind: definition
+  primary_target: rule.foundation-14-1-competence
+- term: complication
+  summary: A trait that creates limitations, difficulties or narrative consequences.
+  source: Canonical rules
+  targets:
+  - rule.foundation-10-1-acquisition-and-availability
+  kind: definition
+  primary_target: rule.foundation-10-1-acquisition-and-availability
+  aliases: []
+- term: Compound rating
+  summary: Roll both dice. The smaller die’s maximum supplies one minimum when eligible. A natural 1 stays 1.
+  source: §§1.2–1.3
+  targets:
+  - rule.dice-pools
+  - rule.dice-ratings
+  - rule.step-modifiers
+  - rule.action-resolution
+  - rule.minimum-results
+  kind: definition
+  primary_target: rule.dice-pools
+- term: Computer systems
+  summary: Routine authorized computer work needs no test; use Computer Systems when access, uncertainty, or technical expertise matters.
+  source: Foundations §16.5
+  targets:
+  - rule.foundation-16-5-computer-systems
+  kind: rule-topic
+  primary_target: rule.foundation-16-5-computer-systems
+- term: Condition
+  summary: Record its effect, target and duration. For duplicates keep the worst severity and duration together.
+  source: §3.6
+  targets:
+  - rule.conditions
+  - rule.saving-throws
+  kind: definition
+  primary_target: rule.conditions
+- term: Conditions
+  summary: Conditions have defined effects and removal requirements; Severity and Tenacity are separate.
+  source: Foundations §3.6
+  targets:
+  - rule.conditions
+  kind: rule-topic
+  primary_target: rule.conditions
+- term: Conditions and durations
+  summary: Use the ordinary condition timing rules and identify the relevant turn or vessel deadline. The section also defines vessel-specific timing and saves.
+  source: Foundations §11.2
+  targets:
+  - rule.foundation-11-2-conditions-and-durations
+  kind: rule-topic
+  primary_target: rule.foundation-11-2-conditions-and-durations
+- term: consequence
+  summary: An additional outcome triggered by selected natural faces or a specified rule; it does not reverse the original success or failure.
+  source: Canonical rules
+  targets:
+  - rule.consequences
+  kind: definition
+  primary_target: rule.consequences
+  aliases: []
+- term: Consequences
+  summary: Selected natural ones generate consequences without reversing success or failure.
+  source: Foundations §1.4
+  targets:
+  - rule.consequences
+  kind: rule-topic
+  primary_target: rule.consequences
+- term: Consumables and Division 12
+  summary: Each PC may requisition one Consumable at Tiers 1–2 or two at Tiers 3–4. Minor Artifacts use the ordinary allowance and are exempt from interference.
+  source: Foundations §6.12
+  targets:
+  - rule.consumables-and-division-12
+  kind: rule-topic
+  primary_target: rule.consumables-and-division-12
+- term: Cover, armor and environmental protection
+  summary: Cover raises Defense; armor raises both injury thresholds.
+  source: Foundations §6.3, 6.11
+  targets:
+  - rule.protection
+  kind: rule-topic
+  primary_target: rule.protection
+- term: Crew and movement
+  summary: player-operated ships act through PC turns, without extra background crew activations. Use the appropriate NPC vessel or squadron rules otherwise.
+  source: Foundations §7.3
+  targets:
+  - rule.foundation-7-3-crew-and-movement
+  kind: rule-topic
+  primary_target: rule.foundation-7-3-crew-and-movement
+- term: Defense
+  summary: Meet or beat this number to hit. A normal miss still inflicts one Minor injury.
+  source: §3.1
+  targets:
+  - rule.attacks
+  - rule.called-shots
+  - rule.defense-thresholds
+  - rule.grappling
+  - rule.restraint
+  - rule.stealth-detection
+  kind: definition
+  primary_target: rule.attacks
+- term: Defense and Injury Thresholds
+  summary: Defense determines hits; damage thresholds determine injury tier.
+  source: Foundations §3.1
+  targets:
+  - rule.defense-thresholds
+  kind: rule-topic
+  primary_target: rule.defense-thresholds
+- term: Determine what can be harmed
+  summary: Same-scale attacks resolve normally. Smaller-scale weapons can harm suitable components of larger targets; direct higher-scale hits are catastrophic to lower-scale targets.
+  source: Foundations §7.1
+  targets:
+  - rule.foundation-7-1-determine-what-can-be-harmed
+  kind: rule-topic
+  primary_target: rule.foundation-7-1-determine-what-can-be-harmed
+- term: dice pool
+  summary: The dice assembled for a test, including the applicable attribute, skill or specialty and relevant modifiers.
+  source: Canonical rules
+  targets:
+  - rule.dice-pools
+  kind: definition
+  primary_target: rule.dice-pools
+  aliases:
+  - dice reserve
+- term: Dice Pools
+  summary: Combine relevant Attribute, Skill or Specialty and applicable bonus dice.
+  source: Foundations §1.2–1.3
+  targets:
+  - rule.dice-pools
+  kind: rule-topic
+  primary_target: rule.dice-pools
+- term: Dice Ratings
+  summary: Compound ratings supply physical dice and normally a minimum.
+  source: Foundations §1.2
+  targets:
+  - rule.dice-ratings
+  kind: rule-topic
+  primary_target: rule.dice-ratings
+- term: die rating
+  summary: A die’s size (such as d6 or d8), including compound ratings where specified.
+  source: Canonical rules
+  targets:
+  - rule.dice-ratings
+  kind: definition
+  primary_target: rule.dice-ratings
+  aliases: []
+- term: Diminishing
+  summary: A condition that loses one Severity on each successful save and clears at zero.
+  source: Canonical rules
+  targets:
+  - rule.conditions
+  kind: definition
+  primary_target: rule.conditions
+  aliases: []
+- term: Disadvantage
+  summary: Raise a PC’s TN by half the step count rounded up. Subtract the full step count from an NPC roll.
+  source: §4.2
+  targets:
+  - rule.advantages
+  kind: definition
+  primary_target: rule.advantages
+- term: Durability and damage
+  summary: Trait-specific durability, resistance, inherent weapons, and damage effects, including their limits and interactions.
+  source: Foundations §10.5
+  targets:
+  - rule.foundation-10-5-durability-and-damage
+  kind: rule-topic
+  primary_target: rule.foundation-10-5-durability-and-damage
+- term: Encounter awards
+  summary: Award AP to each participating PC for resolving meaningful encounters, including noncombat challenges and meaningful failures.
+  source: Foundations §13.1
+  targets:
+  - rule.foundation-13-1-encounter-awards
+  kind: rule-topic
+  primary_target: rule.foundation-13-1-encounter-awards
+- term: End of Turn
+  summary: Name the character. The effect ends when they finish the first turn they start after it begins.
+  source: §3.6
+  targets:
+  - rule.conditions
+  - rule.saving-throws
+  kind: definition
+  primary_target: rule.conditions
+- term: Enhanced Senses
+  summary: Choose an enhanced or additional sense. Add the die when it helps.
+  source: Assets and Complications / 29
+  targets:
+  - asset.enhanced-senses
+  kind: definition
+  primary_target: asset.enhanced-senses
+  summary_ref: asset.enhanced-senses
+- term: Environmental Adaptation
+  summary: Add the Trait die to reactions against a specified environmental stress; at d8 ignore the first applicable Deprivation consequence, resetting after returning to a normal environment.
+  source: Foundations §12.5; Vulcan pilot decision
+  targets:
+  - asset.environmental-adaptation
+  kind: definition
+  primary_target: asset.environmental-adaptation
+  summary_ref: asset.environmental-adaptation
+- term: Equipment and access
+  summary: Ordinary professional gear is assumed; exceptional gear is recorded.
+  source: Foundations §6.1, 6.4, 6.6
+  targets:
+  - rule.equipment-access
+  kind: rule-topic
+  primary_target: rule.equipment-access
+- term: Equipment damage
+  summary: Equipment is Functional, Inoperative or Destroyed.
+  source: Foundations §6.7
+  targets:
+  - rule.equipment-damage
+  kind: rule-topic
+  primary_target: rule.equipment-damage
+- term: Example vessel abilities
+  summary: Select abilities reflecting a vessel’s actual equipment, training, and tactics. NPC vessels use listed abilities instead of tracking PC station bonuses and SP.
+  source: Foundations §14.9
+  targets:
+  - rule.foundation-14-9-example-vessel-abilities
+  kind: rule-topic
+  primary_target: rule.foundation-14-9-example-vessel-abilities
+- term: Exceptional System Assets
+  summary: Exceptional installations consume AP and capacity at listed ratings; technological, era, and campaign limits apply, including any embedded drawbacks.
+  source: Foundations §19.9
+  targets:
+  - rule.foundation-19-9-exceptional-system-assets
+  kind: rule-topic
+  primary_target: rule.foundation-19-9-exceptional-system-assets
+- term: Experiments and exploration
+  summary: Research and experiments can reveal evidence, test properties, or create Advantages. Ordinary task clocks track work; Clue clocks track discoveries.
+  source: Foundations §18.7
+  targets:
+  - rule.foundation-18-7-experiments-and-exploration
+  kind: rule-topic
+  primary_target: rule.foundation-18-7-experiments-and-exploration
+- term: Explosive devices
+  summary: Explosives use fixed damage or effects across connected zones.
+  source: Foundations §6.10
+  targets:
+  - rule.explosives
+  kind: rule-topic
+  primary_target: rule.explosives
+- term: Final attempts and catastrophic discovery
+  summary: When the Clue clock fills, each PC may lead one final distinct hypothesis test at TN 7. If all fail, the GM reveals an explanation with an immediate severe consequence without spending Threat.
+  source: Foundations §18.5
+  targets:
+  - rule.foundation-18-5-final-attempts-and-catastrophic-discovery
+  kind: rule-topic
+  primary_target: rule.foundation-18-5-final-attempts-and-catastrophic-discovery
+- term: final total
+  summary: The selected results after minimums and permitted adjustments; compare this total with the TN.
+  source: Canonical rules
+  targets:
+  - rule.action-resolution
+  kind: definition
+  primary_target: rule.action-resolution
+  aliases: []
+- term: Fire a salvo
+  summary: Assign each available weapon to a target within its range, make one shared attack roll, then resolve hits individually. Track spent systems and misses per target.
+  source: Foundations §7.4
+  targets:
+  - rule.foundation-7-4-fire-a-salvo
+  kind: rule-topic
+  primary_target: rule.foundation-7-4-fire-a-salvo
+- term: Fixed attributes
+  summary: Vessels use six fixed Attributes. Combine the relevant vessel Attribute with the operating PC’s Skill when the vessel performs a task.
+  source: Foundations §19.2
+  targets:
+  - rule.foundation-19-2-fixed-attributes
+  kind: rule-topic
+  primary_target: rule.foundation-19-2-fixed-attributes
+- term: Force fields
+  summary: What a field blocks or suppresses depends on its design, power, tolerances, and the situation; use ordinary resolution when disabling it is uncertain.
+  source: Foundations §16.4
+  targets:
+  - rule.foundation-16-4-force-fields
+  kind: rule-topic
+  primary_target: rule.foundation-16-4-force-fields
+- term: Full
+  summary: Recovery that clears all existing marks.
+  source: Canonical rules
+  targets:
+  - rule.recovery
+  kind: definition
+  primary_target: rule.recovery
+  aliases: []
+- term: General Skill catalog
+  summary: The 21 General Skills describe broad competence; their linked catalog profiles list scopes and representative, non-exhaustive Specialties.
+  source: Foundations §9.2
+  targets:
+  - rule.foundation-9-2-general-skill-catalog
+  kind: rule-topic
+  primary_target: rule.foundation-9-2-general-skill-catalog
+- term: Granted Stunts from Traits
+  summary: Species abilities and individual Traits can grant Stunts while their requirements apply; use the ordinary SP spending and eligibility rules.
+  source: Foundations §12.7
+  targets:
+  - rule.foundation-12-7-granted-stunts-from-traits
+  kind: rule-topic
+  primary_target: rule.foundation-12-7-granted-stunts-from-traits
+- term: Granted weapon Stunts
+  summary: A weapon-granted Stunt requires a hit with the granting weapon in the listed mode. Apply its additional critical text only when eligible.
+  source: Foundations §6.9
+  targets:
+  - rule.granted-weapon-stunts
+  kind: rule-topic
+  primary_target: rule.granted-weapon-stunts
+- term: Grappling and Tractor Beams
+  summary: A grapple controls movement without inherent damage.
+  source: Foundations §3.1
+  targets:
+  - rule.grappling
+  kind: rule-topic
+  primary_target: rule.grappling
+- term: Hardy Constitution
+  summary: Add the Trait die to reactions against toxins, disease, infection and similar physiological hazards.
+  source: Assets and Complications / 30
+  targets:
+  - asset.hardy-constitution
+  kind: definition
+  primary_target: asset.hardy-constitution
+  summary_ref: asset.hardy-constitution
+- term: Hazards
+  summary: Resolve distinct dangers as Impact, Affliction or Deprivation.
+  source: Foundations §5.2
+  targets:
+  - rule.hazards
+  kind: rule-topic
+  primary_target: rule.hazards
+- term: Healing and recovery
+  summary: Trait-specific treatment and recovery adjustments, including how Persistent Bleeding advances and how appropriate medical intervention ends it.
+  source: Foundations §10.4
+  targets:
+  - rule.foundation-10-4-healing-and-recovery
+  kind: rule-topic
+  primary_target: rule.foundation-10-4-healing-and-recovery
+- term: Health
+  summary: The single durability track used by NPC profiles; injuries remove Health according to their tier.
+  source: Canonical rules
+  targets:
+  - rule.injuries
+  kind: definition
+  primary_target: rule.injuries
+  aliases: []
+- term: Historical succession
+  summary: Campaign history of the terrestrial Warehouses and the preservation and eventual transfer of their collection after World War III.
+  source: Foundations §15.5
+  targets:
+  - rule.foundation-15-5-historical-succession
+  kind: rule-topic
+  primary_target: rule.foundation-15-5-historical-succession
+- term: Hull
+  summary: A ship’s structural durability track; damage and recovery follow starship rules.
+  source: Canonical rules
+  targets:
+  - rule.foundation-7-5-shields-hull-and-power
+  kind: definition
+  primary_target: rule.foundation-7-5-shields-hull-and-power
+  aliases: []
+- term: Impaired
+  summary: Apply a number of step penalties equal to Severity to all action and reaction tests, not saves. NPCs convert ordinary steps to ±2 each.
+  source: Canonical rules
+  targets:
+  - rule.conditions
+  kind: definition
+  primary_target: rule.conditions
+  aliases: []
+- term: Inherent starframe traits
+  summary: Choose fixed starframe Traits during construction with the GM. They cost AP but no capacity and do not change through ordinary refits.
+  source: Foundations §19.5
+  targets:
+  - rule.foundation-19-5-inherent-starframe-traits
+  kind: rule-topic
+  primary_target: rule.foundation-19-5-inherent-starframe-traits
+- term: Initiative
+  summary: Initiative belongs to a side; sides alternate eligible activations.
+  source: Foundations §2.1–2.2
+  targets:
+  - rule.initiative
+  kind: rule-topic
+  primary_target: rule.initiative
+- term: Injuries and Health Tracks
+  summary: PCs track Stress and Wounds separately; NPCs track Health.
+  source: Foundations §3.2, §3.7
+  targets:
+  - rule.injuries
+  kind: rule-topic
+  primary_target: rule.injuries
+- term: Injury
+  summary: Compare damage to thresholds. Minor marks one, Major two and Severe three. Optional Massive marks four.
+  source: §§3.1–3.2
+  targets:
+  - rule.attacks
+  - rule.called-shots
+  - rule.defense-thresholds
+  - rule.grappling
+  - rule.restraint
+  - rule.stealth-detection
+  - rule.injuries
+  kind: definition
+  primary_target: rule.attacks
+- term: interrupt
+  summary: Retain or seize the next activation at a handoff under the initiative rules; normal eligibility and restrictions apply.
+  source: Canonical rules
+  targets:
+  - rule.initiative
+  kind: definition
+  primary_target: rule.initiative
+  aliases: []
+- term: Katric Transfer
+  summary: With Mind Meld d8+, training, and GM approval, attempt to transfer or preserve a katra, or participate in its restoration.
+  source: Foundations §12.7
+  targets:
+  - asset.katric-transfer
+  kind: definition
+  primary_target: asset.katric-transfer
+  summary_ref: asset.katric-transfer
+- term: Klutz and Traumatic Responses
+  summary: Specific coordination penalties, natural-face consequence exceptions, and agreed triggers and conditions for traumatic responses.
+  source: Foundations §10.10
+  targets:
+  - rule.foundation-10-10-klutz-and-traumatic-responses
+  kind: rule-topic
+  primary_target: rule.foundation-10-10-klutz-and-traumatic-responses
+- term: Limited
+  summary: Recovery that clears 1 existing mark.
+  source: Canonical rules
+  targets:
+  - rule.recovery
+  kind: definition
+  primary_target: rule.recovery
+  aliases: []
+- term: Luck and destiny
+  summary: Lucky permits full-pool rerolls and Rotten Luck permits adverse rerolls or narrative bad luck, at frequencies set by rating.
+  source: Foundations §10.7
+  targets:
+  - rule.foundation-10-7-luck-and-destiny
+  kind: rule-topic
+  primary_target: rule.foundation-10-7-luck-and-destiny
+- term: Major
+  summary: 'Injury tier for 2 marks of Stress or Wound (Mixed: 1 each), or 2 NPC Health.'
+  source: Canonical rules
+  targets:
+  - rule.injuries
+  kind: definition
+  primary_target: rule.injuries
+  aliases: []
+- term: Massive
+  summary: 'Optional injury tier for 4 marks of Stress or Wound (Mixed: 2 each), or 4 NPC Health.'
+  source: Canonical rules
+  targets:
+  - rule.injuries
+  kind: definition
+  primary_target: rule.injuries
+  aliases: []
+- term: Mind Meld
+  summary: Advance Touch Telepathy into trained, touch-based mental contact; higher ratings permit memories, difficult links, and exceptional mental restoration.
+  source: Foundations §§12.3, 12.5, 12.6; Vulcan pilot decision
+  targets:
+  - asset.mind-meld
+  kind: definition
+  primary_target: asset.mind-meld
+  summary_ref: asset.mind-meld
+- term: minimum
+  summary: A floor assigned to a selected die result, capped at that die’s maximum. Use at most the two highest available minimums, one per die.
+  source: Canonical rules
+  targets:
+  - rule.minimum-results
+  kind: definition
+  primary_target: rule.minimum-results
+  aliases:
+  - minimum result
+- term: Minimum Results
+  summary: Use the two highest available minimums to adjust selected dice, except natural ones.
+  source: Foundations §1.3
+  targets:
+  - rule.minimum-results
+  kind: rule-topic
+  primary_target: rule.minimum-results
+- term: Minion squads and squadrons
+  summary: Share Health and one activation. A personal squad may choose up to one distinct target per surviving Minion; ordinary misses against a group from one Action inflict one Minor injury total.
+  source: Foundations §14.3
+  targets:
+  - rule.foundation-14-3-minion-squads-and-squadrons
+  kind: rule-topic
+  primary_target: rule.foundation-14-3-minion-squads-and-squadrons
+- term: Minor
+  summary: 'Injury tier for 1 mark of Stress or Wound (Mixed: 1 Stress), or 1 NPC Health.'
+  source: Canonical rules
+  targets:
+  - rule.injuries
+  kind: definition
+  primary_target: rule.injuries
+  aliases: []
+- term: Minor Artifact
+  summary: An object or substance with unexplained scientific properties and a predictable consumable effect. Uses the ordinary consumable allowance, not artifact authorization, and is excluded from interference.
+  source: Canonical rules
+  targets:
+  - rule.consumables-and-division-12
+  kind: definition
+  primary_target: rule.consumables-and-division-12
+  aliases: []
+- term: Mitigation
+  summary: Spend 1 PP or 1 Threat to lower one injury by one tier, once per injury. Minor can drop to zero.
+  source: §§3.1, 4.3
+  targets:
+  - rule.attacks
+  - rule.called-shots
+  - rule.defense-thresholds
+  - rule.grappling
+  - rule.restraint
+  - rule.stealth-detection
+  - rule.threat
+  kind: definition
+  primary_target: rule.attacks
+- term: Mixed ancestry · Optional advanced rule
+  summary: Choose each complete attribute range from either parent and build an inherited Trait package within the optional ancestry limits.
+  source: Foundations §12.3
+  targets:
+  - rule.foundation-12-3-mixed-ancestry-optional-advanced-rule
+  kind: rule-topic
+  primary_target: rule.foundation-12-3-mixed-ancestry-optional-advanced-rule
+- term: move
+  summary: The movement portion of a turn, normally allowing movement within the applicable zone rules.
+  source: Canonical rules
+  targets:
+  - rule.activations
+  kind: definition
+  primary_target: rule.activations
+  aliases: []
+- term: Natural faces
+  summary: Read selected dice before minimums and post-roll increases. These faces determine Stunts and consequences.
+  source: §1.4
+  targets:
+  - rule.consequences
+  - rule.stunt-generation
+  kind: definition
+  primary_target: rule.consequences
+  aliases:
+  - natural die face
+- term: natural total
+  summary: The sum of the selected dice’s actual rolled faces before adjustments.
+  source: Canonical rules
+  targets:
+  - rule.stunt-generation
+  kind: definition
+  primary_target: rule.stunt-generation
+  aliases: []
+- term: Negotiation
+  summary: Track willingness with Interest and arguments remaining with Patience. Spend one Patience per distinct argument and adjust Interest by the result and relevant motivations or pitfalls.
+  source: Foundations §17.3
+  targets:
+  - rule.foundation-17-3-negotiation
+  kind: rule-topic
+  primary_target: rule.foundation-17-3-negotiation
+- term: Nerve Pinch
+  summary: With suitable physiology and training, gain the Nerve Pinch Stunt against susceptible targets.
+  source: Foundations §12.7
+  targets:
+  - asset.nerve-pinch
+  - stunt.nerve-pinch
+  kind: definition
+  primary_target: asset.nerve-pinch
+  summary_ref: asset.nerve-pinch
+- term: New evidence and revised hypotheses
+  summary: Before the Clue clock fills, retry only with new evidence or a meaningful change in circumstances and a genuinely different hypothesis.
+  source: Foundations §18.4
+  targets:
+  - rule.foundation-18-4-new-evidence-and-revised-hypotheses
+  kind: rule-topic
+  primary_target: rule.foundation-18-4-new-evidence-and-revised-hypotheses
+- term: NPC
+  summary: 'A nonplayer character: a character controlled by the GM. NPC is a mechanical distinction, not an allegiance or story role.'
+  source: 'Editorial convention: People before roles'
+  targets:
+  - reference.getting-started
+  kind: definition
+  primary_target: reference.getting-started
+  aliases:
+  - nonplayer character
+  - non-player character
+  - GM-controlled character
+  - adversary
+- term: NPC vessels
+  summary: Choose the vessel category by encounter role. Keep the equipped starframe’s statistics and installations, apply category Defense once, and use d20 + Competence.
+  source: Foundations §14.8
+  targets:
+  - rule.foundation-14-8-adversary-vessels
+  kind: rule-topic
+  primary_target: rule.foundation-14-8-adversary-vessels
+  aliases:
+  - Adversary vessels
+- term: Offers
+  summary: Determine the negotiated response from final Interest when talks end; apply relevant Stunt changes before checking the ending conditions.
+  source: Foundations §17.4
+  targets:
+  - rule.foundation-17-4-offers
+  kind: rule-topic
+  primary_target: rule.foundation-17-4-offers
+- term: Optional training and archetypes
+  summary: Use foundational, professional, or specialized training packages as optional starting points. Keep the highest overlapping rating and pay for each step once.
+  source: Foundations §12.9
+  targets:
+  - rule.foundation-12-9-optional-training-and-archetypes
+  kind: rule-topic
+  primary_target: rule.foundation-12-9-optional-training-and-archetypes
+- term: Package design · Advanced guidance for creating species
+  summary: Build physiological attribute ranges and inherent Traits using the species ledger rules; distinguish subspecies, acquired templates, and cultural choices.
+  source: Foundations §12.2
+  targets:
+  - rule.foundation-12-2-package-design-advanced-guidance-for-creating-species
+  kind: rule-topic
+  primary_target: rule.foundation-12-2-package-design-advanced-guidance-for-creating-species
+- term: PC
+  summary: 'A player character: a character controlled by a player.'
+  source: 'Editorial convention: People before roles'
+  targets:
+  - reference.getting-started
+  kind: definition
+  primary_target: reference.getting-started
+  aliases:
+  - player character
+  - player-controlled character
+  - hero
+- term: Persistent
+  summary: A condition that does not end through an ordinary saving throw; use its specified removal method.
+  source: Canonical rules
+  targets:
+  - rule.conditions
+  kind: definition
+  primary_target: rule.conditions
+  aliases: []
+- term: Personal movement
+  summary: Trait-specific movement effects and limits; use the ordinary movement and zone rules unless a Trait expressly changes them.
+  source: Foundations §10.3
+  targets:
+  - rule.foundation-10-3-personal-movement
+  kind: rule-topic
+  primary_target: rule.foundation-10-3-personal-movement
+- term: Personal purchasing power
+  summary: Private purchases depend on resources and availability, not a ledger.
+  source: Foundations §6.5
+  targets:
+  - rule.purchasing-power
+  kind: rule-topic
+  primary_target: rule.purchasing-power
+- term: Personal resources
+  summary: Trait rules for private resources, personal possessions, and contacts. Ordinary Starfleet equipment and mission requisitions follow their own rules.
+  source: Foundations §10.9
+  targets:
+  - rule.foundation-10-9-personal-resources
+  kind: rule-topic
+  primary_target: rule.foundation-10-9-personal-resources
+- term: Physiological Complications
+  summary: Agree on the needs, triggers, and consequences of physiological Traits, including Persistent Withdrawal and other specific restrictions.
+  source: Foundations §10.8
+  targets:
+  - rule.foundation-10-8-physiological-complications
+  kind: rule-topic
+  primary_target: rule.foundation-10-8-physiological-complications
+- term: Player-created clues
+  summary: Agree on evidence and its PP cost with the GM before spending. Preserve established facts and the initial minimum needed to test hypotheses.
+  source: Foundations §18.6
+  targets:
+  - rule.foundation-18-6-player-created-clues
+  kind: rule-topic
+  primary_target: rule.foundation-18-6-player-created-clues
+- term: Playtest checks
+  summary: Worked examples of SP spending, critical Stunts, damage, and other mechanical interactions for checking the current procedures.
+  source: Foundations §11.4
+  targets:
+  - rule.foundation-11-4-playtest-checks
+  kind: rule-topic
+  primary_target: rule.foundation-11-4-playtest-checks
+- term: Plot Points
+  summary: Spend PP to buy dice, steps, numerical increases and other specified effects.
+  source: Foundations §1.5
+  targets:
+  - rule.plot-points
+  kind: rule-topic
+  primary_target: rule.plot-points
+- term: Plot Points and exertion
+  summary: Trait-specific PP purchases and exertion effects. Apply a qualifying two-step pre-roll enhancement only once to one purchased die.
+  source: Foundations §10.6
+  targets:
+  - rule.foundation-10-6-plot-points-and-exertion
+  kind: rule-topic
+  primary_target: rule.foundation-10-6-plot-points-and-exertion
+- term: Pon Farr
+  summary: Gain the standard d4 Complication refund when taken; when pon farr is invoked, resolving its requirements becomes a mandatory side quest.
+  source: Foundations §12.6; Vulcan pilot decision
+  targets:
+  - complication.pon-farr
+  kind: definition
+  primary_target: complication.pon-farr
+  summary_ref: complication.pon-farr
+- term: PP
+  summary: Plot Points let PCs change a roll or the situation. After rolling, 2 PP buys +1 to the total.
+  source: §§1.5, 4.1–4.2
+  targets:
+  - rule.plot-points
+  - rule.advantages
+  kind: definition
+  primary_target: rule.plot-points
+- term: Price every step
+  summary: Pay for each intervening die step at the listed AP price; steps above d12 cost double. Complications grant 7 AP per step.
+  source: Foundations §8.2
+  targets:
+  - rule.foundation-8-2-price-every-step
+  kind: rule-topic
+  primary_target: rule.foundation-8-2-price-every-step
+- term: Professional Qualifications
+  summary: Buy a fixed d8 Qualification for 6 AP after meeting its listed prerequisites, including relevant purchased expertise, and completing training.
+  source: Foundations §9.3
+  targets:
+  - rule.foundation-9-3-professional-qualifications
+  kind: rule-topic
+  primary_target: rule.foundation-9-3-professional-qualifications
+- term: Profiles and options
+  summary: Species-specific and template options, including Aenar and Joined Trill; follow the individual packages and Trait requirements.
+  source: Foundations §12.6
+  targets:
+  - rule.foundation-12-6-profiles-and-options
+  kind: rule-topic
+  primary_target: rule.foundation-12-6-profiles-and-options
+- term: Qualification
+  summary: A broad professional d8 purchased for 6 AP after meeting its prerequisites and completing training.
+  source: §9.3
+  targets:
+  - rule.foundation-9-3-professional-qualifications
+  kind: definition
+  primary_target: rule.foundation-9-3-professional-qualifications
+- term: Rank, authority and permanent command
+  summary: Ranks and appointments follow the story, not AP or tier. Authority has a defined scope and never overrides player agency.
+  source: Foundations §12.11
+  targets:
+  - rule.foundation-12-11-rank-authority-and-permanent-command
+  kind: rule-topic
+  primary_target: rule.foundation-12-11-rank-authority-and-permanent-command
+- term: Reaction
+  summary: Roll two Attributes suited to the danger. Only eligible Reaction Stunts apply.
+  source: §§5.1, 11.1
+  targets:
+  - rule.reactions
+  - rule.foundation-11-1-access-and-spending
+  kind: definition
+  primary_target: rule.reactions
+- term: Reaction Rolls
+  summary: Respond immediately with two relevant Attributes and eligible Reaction Stunts.
+  source: Foundations §5.1
+  targets:
+  - rule.reactions
+  kind: rule-topic
+  primary_target: rule.reactions
+- term: Reading the catalog
+  summary: Use each Stunt’s specific cost, requirements, and critical effect; the examples clarify timing, Advantage enhancements, and other catalog interactions.
+  source: Foundations §11.3
+  targets:
+  - rule.foundation-11-3-reading-the-catalog
+  kind: rule-topic
+  primary_target: rule.foundation-11-3-reading-the-catalog
+- term: Recovery
+  summary: Limited clears one mark, Basic two, Standard half capacity and Full all. Shields have their own values.
+  source: §§3.5, 7.7
+  targets:
+  - rule.recovery
+  - rule.foundation-7-7-recovery
+  kind: definition
+  primary_target: rule.recovery
+- term: Replication
+  summary: Replicators require sufficient patterns, materials, power, capacity, and access. Reproducing an artifact’s measurable features need not reproduce its unexplained property.
+  source: Foundations §16.1
+  targets:
+  - rule.foundation-16-1-replication
+  kind: rule-topic
+  primary_target: rule.foundation-16-1-replication
+- term: requisition
+  summary: Obtaining authorized mission equipment through the established equipment allocation procedures.
+  source: Canonical rules
+  targets:
+  - rule.requisition
+  kind: definition
+  primary_target: rule.requisition
+  aliases: []
+- term: Requisition and consumables
+  summary: Each PC requisitions one or two consumables per adventure according to tier.
+  source: Foundations §6.1, 6.12
+  targets:
+  - rule.requisition
+  kind: rule-topic
+  primary_target: rule.requisition
+- term: Resource Tiers
+  summary: Choose one shared tier to set PP, consumables, artifacts and Threat.
+  source: Foundations §4
+  targets:
+  - rule.heroic-tiers
+  kind: rule-topic
+  primary_target: rule.heroic-tiers
+  aliases:
+  - Heroic Tiers
+- term: Restraint and Capture
+  summary: Restrain a controlled subject and determine what they can still do.
+  source: Foundations §3.1
+  targets:
+  - rule.restraint
+  kind: rule-topic
+  primary_target: rule.restraint
+- term: round
+  summary: A cycle in which the sides alternate eligible activations until all are spent.
+  source: Canonical rules
+  targets:
+  - rule.activations
+  kind: definition
+  primary_target: rule.activations
+  aliases:
+  - cycle
+- term: Rounding
+  summary: Round fractional benefits up and costs or harm down in the PCs’ favor.
+  source: Foundations opening rules conventions
+  targets:
+  - rule.rounding
+  kind: rule-topic
+  primary_target: rule.rounding
+- term: Running artifacts
+  summary: Define observable effects, triggers, limits, provenance, and containment. Distinguish established properties from hypotheses and undiscovered facts.
+  source: Foundations §15.3
+  targets:
+  - rule.foundation-15-3-running-artifacts
+  kind: rule-topic
+  primary_target: rule.foundation-15-3-running-artifacts
+- term: Salvo
+  summary: Roll once. Compare each weapon separately and resolve each hit in order. All misses against one target normally inflict one Minor injury total.
+  source: §7.4
+  targets:
+  - rule.foundation-7-4-fire-a-salvo
+  kind: definition
+  primary_target: rule.foundation-7-4-fire-a-salvo
+- term: Save Ends
+  summary: Meet or exceed Tenacity to clear the Condition unless its description changes how removal works.
+  source: §3.6
+  targets:
+  - rule.conditions
+  - rule.saving-throws
+  kind: definition
+  primary_target: rule.conditions
+- term: saving throw
+  summary: A roll against a condition’s Tenacity using the specified attribute or procedure to reduce or end it.
+  source: Canonical rules
+  targets:
+  - rule.saving-throws
+  kind: definition
+  primary_target: rule.saving-throws
+  aliases:
+  - save
+- term: Saving Throws
+  summary: Save at end of activation against applicable Tenacity using one retained result.
+  source: Foundations §3.6
+  targets:
+  - rule.saving-throws
+  kind: rule-topic
+  primary_target: rule.saving-throws
+- term: Scientific improvisation
+  summary: Describe a plausible technological approach; routine changes work automatically, uncertain attempts use appropriate tests or clocks.
+  source: Foundations §16.6
+  targets:
+  - rule.foundation-16-6-scientific-improvisation
+  kind: rule-topic
+  primary_target: rule.foundation-16-6-scientific-improvisation
+- term: Selected holdings
+  summary: Nineteen examples of artifacts already held by Special Collections, with established properties and custody context for campaign use.
+  source: Foundations §15.7
+  targets:
+  - rule.foundation-15-7-selected-holdings
+  kind: rule-topic
+  primary_target: rule.foundation-15-7-selected-holdings
+- term: Sensors, scanners and interference
+  summary: Provide observable instrument readings directly. Use expertise and tests for uncertainty; interference, concealment, and design constrain what can be detected.
+  source: Foundations §16.3
+  targets:
+  - rule.foundation-16-3-sensors-scanners-and-interference
+  kind: rule-topic
+  primary_target: rule.foundation-16-3-sensors-scanners-and-interference
+- term: Sensory Sensitivity
+  summary: Apply Disadvantage to reactions against an agreed sensory trigger; excessive stimuli can cause Impaired or suppress the affected sense.
+  source: Foundations §12.5
+  targets:
+  - complication.sensory-sensitivity
+  kind: definition
+  primary_target: complication.sensory-sensitivity
+  summary_ref: complication.sensory-sensitivity
+- term: Session recognition
+  summary: At session end, roll one recognition question, choose a player together, and award that PC 1 additional AP.
+  source: Foundations §13.2
+  targets:
+  - rule.foundation-13-2-session-recognition
+  kind: rule-topic
+  primary_target: rule.foundation-13-2-session-recognition
+- term: Severe
+  summary: 'Injury tier for 3 marks of Stress or Wound (Mixed: 2 Stress and 1 Wound), or 3 NPC Health.'
+  source: Canonical rules
+  targets:
+  - rule.injuries
+  kind: definition
+  primary_target: rule.injuries
+  aliases: []
+- term: Severity
+  summary: The strength of a condition’s effect.
+  source: Canonical rules
+  targets:
+  - rule.conditions
+  kind: definition
+  primary_target: rule.conditions
+  aliases: []
+- term: Shared expressions and cultural choices
+  summary: Shared species Trait expressions, prerequisites, alternative ratings, and cultural options; personal culture is not fixed by physiology.
+  source: Foundations §12.5
+  targets:
+  - rule.foundation-12-5-shared-expressions-and-cultural-choices
+  kind: rule-topic
+  primary_target: rule.foundation-12-5-shared-expressions-and-cultural-choices
+- term: Shields
+  summary: A ship’s protective track, normally absorbing damage before Hull.
+  source: Canonical rules
+  targets:
+  - rule.foundation-7-5-shields-hull-and-power
+  kind: definition
+  primary_target: rule.foundation-7-5-shields-hull-and-power
+  aliases: []
+- term: Shields, Hull and power
+  summary: Apply injury and mitigation, then deduct marks from Shields, Armor, and Hull in that order, skipping only protections the effect explicitly bypasses.
+  source: Foundations §7.5
+  targets:
+  - rule.foundation-7-5-shields-hull-and-power
+  kind: rule-topic
+  primary_target: rule.foundation-7-5-shields-hull-and-power
+- term: Ship awards
+  summary: At adventure end, award the ship half the crew’s encounter AP total rounded up, excluding session recognition and Complication awards.
+  source: Foundations §13.3
+  targets:
+  - rule.foundation-13-3-ship-awards
+  kind: rule-topic
+  primary_target: rule.foundation-13-3-ship-awards
+- term: Size and durability
+  summary: Vessel size sets base durability and weapon limits. Structural Integrity contributes to Hull, and installed protections modify the profile.
+  source: Foundations §19.1
+  targets:
+  - rule.foundation-19-1-size-and-durability
+  kind: rule-topic
+  primary_target: rule.foundation-19-1-size-and-durability
+- term: skill
+  summary: A general area of training or expertise used in the dice pool.
+  source: Canonical rules
+  targets:
+  - rule.foundation-9-1-training-and-scope
+  kind: definition
+  primary_target: rule.foundation-9-1-training-and-scope
+  aliases: []
+- term: Social combat
+  summary: Agree on the stakes, then use ordinary initiative, Actions, Stress, and relevant leverage for confrontations; social defeat does not control a PC’s beliefs.
+  source: Foundations §17.2
+  targets:
+  - rule.foundation-17-2-social-combat
+  kind: rule-topic
+  primary_target: rule.foundation-17-2-social-combat
+- term: Solos
+  summary: A Solo takes half as many complete turns as participating PCs, rounded up, at least two; distribute them through the normal alternating sequence.
+  source: Foundations §14.4
+  targets:
+  - rule.foundation-14-4-solos
+  kind: rule-topic
+  primary_target: rule.foundation-14-4-solos
+- term: SP
+  summary: Gain SP once when selected natural faces total a multiple of 3 or both selected dice show their maximums; minimums and PP do not change triggers. Halve the lower natural face, rounding up (1–6 SP; a single qualifying die gives 1 SP; grants cap at 10). Both maximums unlock Critical Stunts. Saves and incidental rolls generate no SP. Spend immediately on eligible Stunts or exchange the opportunity for a GM-approved narrative benefit.
+  source: §§1.4, 11.1
+  targets:
+  - rule.consequences
+  - rule.stunt-generation
+  - rule.foundation-11-1-access-and-spending
+  kind: definition
+  primary_target: rule.consequences
+- term: Special Collections
+  summary: The classified Division 12 branch responsible for artifact recovery, containment, preservation, research, and approved deployment.
+  source: Foundations §15.4
+  targets:
+  - rule.foundation-15-4-special-collections
+  kind: rule-topic
+  primary_target: rule.foundation-15-4-special-collections
+- term: specialty
+  summary: A focused area of expertise used instead of its general skill when applicable.
+  source: Canonical rules
+  targets:
+  - rule.foundation-9-1-training-and-scope
+  kind: definition
+  primary_target: rule.foundation-9-1-training-and-scope
+  aliases: []
+- term: Species ledger
+  summary: Find each species’ attribute ranges, package cost, and remaining AP from the standard starting budget.
+  source: Foundations §12.4
+  targets:
+  - rule.foundation-12-4-species-ledger
+  kind: rule-topic
+  primary_target: rule.foundation-12-4-species-ledger
+- term: Standard
+  summary: Recovery that clears half the modified maximum (round up for PCs), up to existing marks.
+  source: Canonical rules
+  targets:
+  - rule.recovery
+  kind: definition
+  primary_target: rule.recovery
+  aliases: []
+- term: Starfleet organization
+  summary: Distinguish service Division, Department, assignment, and rank; Skills describe professional expertise.
+  source: Foundations §12.10
+  targets:
+  - rule.foundation-12-10-starfleet-organization
+  kind: rule-topic
+  primary_target: rule.foundation-12-10-starfleet-organization
+- term: Starframe construction and reference vessels
+  summary: Start with a published vessel or design a custom frame; establish fixed attributes, Traits, installed systems, physical stations, and capacity.
+  source: Foundations §19
+  targets:
+  - rule.chapter-19-overview
+  kind: rule-topic
+  primary_target: rule.chapter-19-overview
+- term: Starframes and stations
+  summary: Installed systems establish vessel capabilities; stations determine which functions receive specialized benefits when operated by qualified PCs.
+  source: Foundations §7.2
+  targets:
+  - rule.foundation-7-2-starframes-and-stations
+  kind: rule-topic
+  primary_target: rule.foundation-7-2-starframes-and-stations
+- term: Starting AP
+  summary: The usual PC budget is 280 AP, independent of tier; the GM may adjust it. Species and starting rating restrictions still apply.
+  source: Foundations §12.1
+  targets:
+  - rule.foundation-12-1-starting-ap
+  kind: rule-topic
+  primary_target: rule.foundation-12-1-starting-ap
+- term: Stations and layout
+  summary: Stations are physical locations chosen for the vessel’s functions and installed systems; they have no independent AP or capacity cost.
+  source: Foundations §19.6
+  targets:
+  - rule.foundation-19-6-stations-and-layout
+  kind: rule-topic
+  primary_target: rule.foundation-19-6-stations-and-layout
+- term: Steady Calm
+  summary: Add the Trait die to tests resisting psychological pressure; higher ratings enhance pre-roll PP purchases and protect against ordinary surprise.
+  source: Assets and Complications / 34
+  targets:
+  - asset.steady-calm
+  kind: definition
+  primary_target: asset.steady-calm
+  summary_ref: asset.steady-calm
+- term: Stealth and Detection
+  summary: Detection depends on plausible concealment, observation and meaningful uncertainty.
+  source: Foundations §2.4, §3.1
+  targets:
+  - rule.stealth-detection
+  kind: rule-topic
+  primary_target: rule.stealth-detection
+- term: step down
+  summary: Reduce a die by one step on the die progression.
+  source: Canonical rules
+  targets:
+  - rule.step-modifiers
+  kind: definition
+  primary_target: rule.step-modifiers
+  aliases:
+  - downgrade
+  - decrease die size
+- term: Step Modifiers
+  summary: Apply penalties to the largest current die; assign positive steps freely.
+  source: Foundations §1.2
+  targets:
+  - rule.step-modifiers
+  kind: rule-topic
+  primary_target: rule.step-modifiers
+- term: step up
+  summary: Increase a die by one step on the die progression.
+  source: Canonical rules
+  targets:
+  - rule.step-modifiers
+  kind: definition
+  primary_target: rule.step-modifiers
+  aliases:
+  - upgrade
+  - increase die size
+- term: Stress
+  summary: At capacity choose Bow Out, Push Through or Risk It All. Excess marks become Wounds.
+  source: §§3.2–3.3
+  targets:
+  - rule.injuries
+  - rule.breaking-points
+  kind: definition
+  primary_target: rule.injuries
+- term: stunt
+  summary: An eligible effect purchased with Stunt Points generated on a roll.
+  source: Canonical rules
+  targets:
+  - rule.stunt-generation
+  kind: definition
+  primary_target: rule.stunt-generation
+  aliases: []
+- term: Stunt Generation
+  summary: Gain SP once when selected natural faces total a multiple of 3 or both selected dice show their maximums; minimums and PP do not change triggers. Halve the lower natural face, rounding up (1–6 SP; a single qualifying die gives 1 SP; grants cap at 10). Both maximums unlock Critical Stunts. Saves and incidental rolls generate no SP. Spend immediately on eligible Stunts or exchange the opportunity for a GM-approved narrative benefit.
+  source: Foundations §1.4
+  targets:
+  - rule.stunt-generation
+  kind: rule-topic
+  primary_target: rule.stunt-generation
+- term: Supplemental Traits
+  summary: Additional Traits purchased alongside species packages, including mixed Assets and upgrades for artificial persons; embedded drawbacks grant no separate refund.
+  source: Foundations §12.8b
+  targets:
+  - rule.foundation-12-8b-supplemental-traits
+  kind: rule-topic
+  primary_target: rule.foundation-12-8b-supplemental-traits
+- term: Synthetic life forms
+  summary: Synthetic PCs use the ordinary tracks and Attributes with their package’s intrinsic dependencies, capabilities, vulnerabilities, and recovery methods.
+  source: Foundations §16.9
+  targets:
+  - rule.foundation-16-9-synthetic-life-forms
+  kind: rule-topic
+  primary_target: rule.foundation-16-9-synthetic-life-forms
+- term: Systems and facilities
+  summary: Essential ship systems are inherent. Exceptional or additional installations cost AP and one capacity step per die step.
+  source: Foundations §19.3
+  targets:
+  - rule.foundation-19-3-systems-and-facilities
+  kind: rule-topic
+  primary_target: rule.foundation-19-3-systems-and-facilities
+- term: Target Numbers
+  summary: The GM sets Difficulty according to the task; meeting or exceeding TN succeeds.
+  source: Foundations §1.1
+  targets:
+  - rule.target-numbers
+  kind: rule-topic
+  primary_target: rule.target-numbers
+- term: Technological adaptation
+  summary: Track adaptation using the specified trigger and clock; resolve the triggering Action first and advance at most once per attack Action.
+  source: Foundations §16.7
+  targets:
+  - rule.foundation-16-7-technological-adaptation
+  kind: rule-topic
+  primary_target: rule.foundation-16-7-technological-adaptation
+- term: Technological interaction
+  summary: Let routine technology accomplish its established functions; use expertise, resources, and tests when an implementation is uncertain.
+  source: Foundations §16
+  targets:
+  - rule.chapter-16-overview
+  kind: rule-topic
+  primary_target: rule.chapter-16-overview
+- term: Technology primer
+  summary: Ordinary professional gear includes routine supplies and can make routine tasks automatic; unusual uncertainty or equipment uses the usual tests.
+  source: Foundations §6.6
+  targets:
+  - rule.technology-primer
+  kind: rule-topic
+  primary_target: rule.technology-primer
+- term: Telepathic Sensitivity
+  summary: Become Impaired 1 or 2 amid intense emotions; at d8 a reaction may be needed to avoid Stress equal to a roll of the Trait die.
+  source: Foundations §12.5; Vulcan pilot decision
+  targets:
+  - complication.telepathic-sensitivity
+  kind: definition
+  primary_target: complication.telepathic-sensitivity
+  summary_ref: complication.telepathic-sensitivity
+- term: Tenacity
+  summary: The target number for a condition’s saving throw; starts at 2, with no ceiling.
+  source: Canonical rules
+  targets:
+  - rule.conditions
+  kind: definition
+  primary_target: rule.conditions
+  aliases: []
+- term: test
+  summary: Roll to resolve meaningful uncertainty. Meet or exceed the TN to succeed.
+  source: Canonical rules
+  targets:
+  - rule.action-resolution
+  kind: definition
+  primary_target: rule.action-resolution
+  aliases:
+  - check
+  - skill check
+- term: Test a hypothesis
+  summary: Propose an explanation consistent with significant discoveries and established facts, then lead an appropriate test; success settles the explanation.
+  source: Foundations §18.3
+  targets:
+  - rule.foundation-18-3-test-a-hypothesis
+  kind: rule-topic
+  primary_target: rule.foundation-18-3-test-a-hypothesis
+- term: The mandate
+  summary: Division 12 investigates unexplained phenomena, most of which may have ordinary scientific explanations; referral does not establish an artifact’s involvement.
+  source: Foundations §15.1
+  targets:
+  - rule.foundation-15-1-the-mandate
+  kind: rule-topic
+  primary_target: rule.foundation-15-1-the-mandate
+- term: The principal facility and satellite sites
+  summary: The principal Special Collections facility uses the original Warehouse artifact to house holdings; satellite sites and modern infrastructure support operations.
+  source: Foundations §15.6
+  targets:
+  - rule.foundation-15-6-the-principal-facility-and-satellite-sites
+  kind: rule-topic
+  primary_target: rule.foundation-15-6-the-principal-facility-and-satellite-sites
+- term: Threat
+  summary: The GM’s public resource for influencing events and activating NPC abilities.
+  source: §4.3
+  targets:
+  - rule.threat
+  kind: definition
+  primary_target: rule.threat
+- term: TN
+  summary: The target number. A final total equal to or above it succeeds.
+  source: §1.1
+  targets:
+  - rule.action-resolution
+  - rule.target-numbers
+  kind: definition
+  primary_target: rule.action-resolution
+  aliases:
+  - difficulty class
+  - target value
+- term: tolerance
+  summary: How many uncontained artifacts the crew is prepared to manage; their count relative to tolerance determines interference cost.
+  source: Canonical rules
+  targets:
+  - rule.artifact-interference
+  kind: definition
+  primary_target: rule.artifact-interference
+  aliases: []
+- term: Touch Telepathy
+  summary: Sense emotions, distress, and mental impressions through physical contact.
+  source: Foundations §§12.3, 12.5, 12.6
+  targets:
+  - asset.touch-telepathy
+  kind: definition
+  primary_target: asset.touch-telepathy
+  summary_ref: asset.touch-telepathy
+  aliases:
+  - Latent Telepathy
+- term: Training and scope
+  summary: General Skills cap at d6. Matching Specialties replace the General Skill die, begin at d8, and can reach 2d12 during advancement.
+  source: Foundations §9.1
+  targets:
+  - rule.foundation-9-1-training-and-scope
+  kind: rule-topic
+  primary_target: rule.foundation-9-1-training-and-scope
+- term: trait
+  summary: A rated asset or complication with an established effect.
+  source: Canonical rules
+  targets:
+  - rule.foundation-10-1-acquisition-and-availability
+  kind: definition
+  primary_target: rule.foundation-10-1-acquisition-and-availability
+  aliases: []
+- term: Transporters and anomalous effects
+  summary: Routine transport succeeds with reliable coordinates. Failure normally leaves passengers and cargo at the origin; extraordinary accidents require specific circumstances.
+  source: Foundations §16.2
+  targets:
+  - rule.foundation-16-2-transporters-and-anomalous-effects
+  kind: rule-topic
+  primary_target: rule.foundation-16-2-transporters-and-anomalous-effects
+- term: turn
+  summary: A character’s activation, normally including one move and one meaningful action.
+  source: Canonical rules
+  targets:
+  - rule.activations
+  kind: definition
+  primary_target: rule.activations
+  aliases: []
+- term: Using reference configurations
+  summary: Use the complete equipped starframe, check its actual firing allocations and stations, and apply appropriate PC or NPC operation rules.
+  source: Foundations §19.7
+  targets:
+  - rule.foundation-19-7-using-reference-configurations
+  kind: rule-topic
+  primary_target: rule.foundation-19-7-using-reference-configurations
+- term: Vulcan Resilience
+  summary: 'Once per session, replace a breather’s ordinary recovery with a healing trance: Standard Wound recovery at d6 or Full at d12.'
+  source: Foundations §12.6; Vulcan pilot decision
+  targets:
+  - asset.vulcan-resilience
+  kind: definition
+  primary_target: asset.vulcan-resilience
+  summary_ref: asset.vulcan-resilience
+- term: Weapon use and keywords
+  summary: Weapon damage depends on profile, mode and applicable training.
+  source: Foundations §6.3, 6.8
+  targets:
+  - rule.weapon-use
+  kind: rule-topic
+  primary_target: rule.weapon-use
+- term: Weapons
+  summary: Each installed weapon step provides one separately tracked firing system able to fire once per round; coordinated physical emitters may share an allocation.
+  source: Foundations §19.4
+  targets:
+  - rule.foundation-19-4-weapons
+  kind: rule-topic
+  primary_target: rule.foundation-19-4-weapons
+- term: What makes an artifact?
+  summary: An artifact is an object, substance, assembly, or place with properties established science cannot adequately explain.
+  source: Foundations §15.2
+  targets:
+  - rule.foundation-15-2-what-makes-an-artifact
+  kind: rule-topic
+  primary_target: rule.foundation-15-2-what-makes-an-artifact
+- term: Wounds
+  summary: At capacity choose Blaze of Glory, Avoid Death or Risk It All. Resolve Wounds first if both tracks fill together.
+  source: §3.4
+  targets:
+  - rule.breaking-points
+  kind: definition
+  primary_target: rule.breaking-points
+  aliases:
+  - wound
+- term: Zero Hull
+  summary: At zero Hull, a player-controlled vessel is disabled and begins a visible catastrophic failure clock. Preserve progress of a clock already tracking the same unresolved threat.
+  source: Foundations §7.6
+  targets:
+  - rule.foundation-7-6-zero-hull
+  kind: rule-topic
+  primary_target: rule.foundation-7-6-zero-hull
+- term: Zone
+  summary: An area used to measure movement and range. Station proximity governs travel between consoles during ship combat.
+  source: §§2.4, 7.3
+  targets:
+  - rule.stealth-detection
+  - rule.zones
+  - rule.foundation-7-3-crew-and-movement
+  kind: definition
+  primary_target: rule.stealth-detection
+- term: Zones and Movement
+  summary: Move between adjacent accessible zones; engagement means immediate reach.
+  source: Foundations §2.4
+  targets:
+  - rule.zones
+  kind: rule-topic
+  primary_target: rule.zones

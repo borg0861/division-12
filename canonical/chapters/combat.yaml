@@ -1,0 +1,8 @@
+id: chapter.combat
+title: Combat
+contents:
+- rule.attacks
+- rule.defense-thresholds
+- rule.called-shots
+- rule.grappling
+- rule.restraint

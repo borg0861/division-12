@@ -1,0 +1,28 @@
+# Star Trek RPG presentation contract
+
+Read the authoritative rules archive's AGENTS.md and editorial/website-implementation-notes.md before working with this library. The source of mechanics is the indexed canonical export, never the demonstration gallery or historical prototype.
+
+Use this design system as a single source of visual truth. Do not re-create header layouts, dice icons, callouts, clocks, resource markers, table styles, glossary widgets, catalog badges, navigation or footers separately in individual pages. Use the registry and components; if a new type is needed, add it centrally, document its semantic purpose, and test it in the component gallery.
+
+- Preserve canonical record IDs, links, anchors, aliases, glossary entries and complete rendered body. Titles and summaries come from the exporter; profile highlights are derived, not a second ruleset.
+- Keep presentation-specific data out of canonical rules unless an authorized schema change is agreed. Map existing authoring semantics to renderer components.
+- Resolve all canonical ref links consistently and use the actual website's route function; do not retain review-gallery preview routes.
+- Use component_manifest.json and assets/dice/registry.json. Mount the shared dice sprite exactly once in the root layout. Use the registered shape and pigment treatment with dynamic face labels; do not rasterize or recolor individual occurrences. Unknown family or semantic type is a build error/owner decision, not an invitation to invent another style.
+- Use the same parallelogram tokens for clock segments, resource counter decorations, header accents and footers; do not stretch, mirror, or reinterpret the three decorative marks as capacity. Only PP, AP, SP and THREAT are resource marks, with their registered full names. Use shared shoulder geometry for major and section headings, including canonical Markdown headings.
+- Category and shoulder icons are disabled. Keep unnumbered shoulders empty and preserve supplied section numbers. Do not import the separately archived icon drafts. All callout kinds and densities share the angled frame; compact changes vertical padding only.
+- Use the shared mechanical operation symbol with explicit meaning (step-up, step-down, add-die, remove-die); use inline or display size, and preserve the accessible label. Use operation_inline for compact labels: add/remove with unsigned operands; never duplicate the plus/minus glyph with a plus/minus text prefix. Never infer or execute rules from the symbol. Use the shared footer with chapter accent tokens; page number and side are supplied by the print layout, never inferred; web omits the number. Mirror only the shoulder and placements, never the text or the three right-slanted marks.
+- Align the visible classification baseline and triplet bottom above the major rule; align the identity cap top and triplet top below the footer rule. Use the shared `--st-rule-gap` token and `st-rule-label` rather than local offsets.
+- Theme overrides belong in design tokens. No page-specific replacement styles, alternate SVG dice geometry, or inline hand-authored callout borders.
+- Preserve exact notation and accessibility: render counted dice as one adjacent icon per die without numeric quantity prefixes; dice glyphs have the exact source text alternative; do not convert contextual prose into guessed mechanics; clock and resource values are passed in. Resource tracks use rectangular segments, one per supplied capacity point, never a continuous bar or angled clock.
+- Keep keyboard focus and table overflow. Ensure sticky header, menu, wide-screen-only in-page navigation, contextual Glossary, and back-to-top are keyboard and mobile usable. Keep meaning readable without color.
+- For any visual change, update the relevant reusable component, regenerate the gallery, run integration validation, and inspect desktop/mobile/print before publishing. Visual changes must not affect governing mechanics.
+
+The initial kit is a review baseline: the source-derived HTML gallery and tests are not a finished website. Reuse the established approved visual direction; confirm consequential visual changes with the owner instead of unilaterally inventing the next design language.
+
+- Never show “Governing rules” as a heading. Extract reference-only links into a compact related-rules section after the footer, while preserving substantive mechanics and anchors. Actual pages must collect related references via the shared renderer.
+- The Vulcan sample expanded text, art and trait details are a provisional editorial presentation, not canonical rules. Do not propagate those draft contents to other species or update the rules archive without owner review.
+
+- Use the compact shared header (hamburger, provisional wordmark, independent rule search icon). Hero mode overlays full-width artwork fading into paper and pins on scroll; ordinary pages use the same compact sticky header. Search canonical records and route to the actual record independently of glossary lookup.
+- Below the decorative footer use shared functional footer columns for publication notices/credits, Home, Glossary and related rules. Final publication wording and real Home route must be provided; do not invent rights claims or treat preview anchors as published routes.
+
+- Render catalog trait lists with trait_list and trait_entry. Each native summary is one keyboard-accessible target; detail spans all summary columns. Supply canonical reader-facing name, ratings, short description and body only; never pass authoring metadata, review notes or control fields as content. Do not trim mechanical constraints or rewrite canonical prose.

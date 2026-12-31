@@ -1,0 +1,29 @@
+---
+id: rule.foundation-15-5-historical-succession
+type: rule
+title: Historical succession
+summary: "Campaign history of the terrestrial Warehouses and the preservation and eventual transfer of their collection after World War III."
+source: Foundations §15.5
+audience: both
+glossary: true
+---
+
+# Historical succession
+
+**Warehouse 13 · Earth.** The American repository continued the older succession of terrestrial Warehouses. World War III destroyed the facility and killed most of the Regents. Their governing organization dissolved permanently. The Caretaker's mantle passed successfully to a human survivor with little training or institutional support. He preserved what he could through the war and the lawlessness that followed. Much of the collection and its documentation was lost.
+
+**Warehouse 14 · United Earth.** Reconstruction eventually restored a central repository under United Earth administration. The wartime Caretaker remained because he believed he had no choice. Traumatized by his experiences, he imposed loyalty tests, obstructed research and withheld information from colleagues. His overt xenophobia poisoned the working culture despite the efforts of the appointed administrators. He regarded the collection as exclusively humanity's responsibility.
+
+**The catastrophe.** The Federation's founding in 2161 superseded the United Earth arrangement. Integration of the founding worlds' programs called for moving the facility into space. The Caretaker resisted relocation and alien participation. After attempts to obtain his cooperation failed, early Federation authorities authorized the experimental severance of his connection without his consent.
+
+The procedure worked. Every artifact inside Warehouse 14 was ejected simultaneously into ordinary space. Collapsing containment and interacting phenomena devastated the surrounding region. Personnel, residents and irreplaceable records were lost. The official account attributed the disaster to the detonation of a previously undiscovered nuclear device left from World War III.
+
+The procedure itself was lost. The equipment, researchers and surviving records could not provide a reproducible method. The Federation knows only that forced severance can be done. The necessity of removing the Caretaker and the consequences of the means chosen remain inseparable in the classified history.
+
+**The interregnum.** Earth, Vulcan, Andoria and Tellar pooled recovery teams, facilities and expertise. The emergency accelerated the formation of Division 12. For several years the facility chose no successor. Some holdings remain missing into the late 24th century.
+
+An Aenar woman came to Earth with an Andorian relief delegation as a civilian specialist in psychological trauma. Among her patients was the former Caretaker. He loathed her for being Aenar and for the humiliation of needing her help. She understood his suffering, recognized his cruelty and continued to care for him with compassion. He never needed to accept her for that care to matter.
+
+During relief work she sensed a distressed presence in the ruins. Believing someone might be trapped, she kept trying to reach it. She listened long before she knew what she had encountered. When a doorway finally opened, the facility had chosen her. Whether she had sensed the suffering of the artifact itself remains unknown.
+
+**Warehouse 15 · Federation era.** The new Caretaker enabled relocation into space and helped integrate the founding members' collections. By the era of the Next Generation films she has served for over two centuries. She broadly supports the Federation and Starfleet, remembers their early promises and understands that a determined government could rediscover how to remove her. No one can guarantee whom the facility would choose next or what another severance would do.
