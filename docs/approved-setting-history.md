@@ -21,6 +21,8 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The loss of records during World War III is consistent with this gap. Do not establish whether Claudia was the wartime successor's immediate predecessor.
 - Preserve the already authoritative history in [Historical succession](../canonical/rules/foundation-15-5-historical-succession.md). Do not establish an exact date for Warehouse 13's destruction or Warehouse 14's establishment without further approval.
 
+- In the aftermath of World War III, the surviving Warehouse was unknown even to world leaders. An as-yet unspecified event brought its existence back to the attention of the nascent United Earth government. The nature and timing of that event remain open.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
