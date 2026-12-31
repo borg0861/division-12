@@ -103,6 +103,8 @@
       if(rulePanel?.contains(link))setRuleSearch(false,false);
     });
     search?.addEventListener('input',()=>showGlossary(search.value));
+    // Search inputs can consume Escape before the dialog's native cancel event.
+    dialog?.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog.open){e.preventDefault();e.stopPropagation();dialog.close();}});
     dialog?.querySelector('[data-st-close]')?.addEventListener('click',()=>dialog.close());
     dialog?.addEventListener('close',()=>{if(lastTrigger?.isConnected)lastTrigger.focus();lastTrigger=null;});
     const update=()=>{

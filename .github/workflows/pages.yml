@@ -24,7 +24,12 @@ jobs:
       - run: python canonical/validation/validate-ruleset.py --public-source
       - run: python canonical/scripts/export_ruleset.py --output build/export
       - run: python design-system/tests/validate_integration.py --export build/export
-      - run: python site/build.py --export build/export --output build/site
+      - run: python site/build.py --export build/export --output build/jekyll-source
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - run: bundle exec jekyll build --source build/jekyll-source --destination build/site --config build/jekyll-source/_config.yml
       - run: python site/check.py --export build/export --site build/site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
