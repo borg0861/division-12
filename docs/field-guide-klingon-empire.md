@@ -14,4 +14,4 @@ Agents of Special Collections have at times found excellent colleagues among the
 
 **Further reading:** [Through the Valley of Shadows — Boreth and the time crystals](https://www.startrek.com/news/star-trek-discovery-valley-of-shadows-recap).
 
-*Editorial draft: the Imperial Office of Relics and its remit are proposed original lore; the sacred-versus-nonsacred distinction is approved.*
+*Approved original Division 12 lore and editorial entry; website integration remains pending.*
