@@ -5,7 +5,7 @@ entries:
     franchise_sources:
       - url: https://www.startrek.com/news/star-trek-discovery-valley-of-shadows-recap
         scope: Boreth and protected time crystals
-    original_proposals:
+    approved_division_12_lore:
       - Imperial Office of Relics and mediation of custody claims
     approved_direction: sacred artifacts intensely protected; nonsacred artifacts may be weaponized
   field-guide-romulan-star-empire.md:
@@ -14,7 +14,7 @@ entries:
         scope: historical relationship, political diversity and post-Romulus diaspora
       - url: https://www.startrek.com/news/the-most-influential-tal-shiar-moments-ranked
         scope: Tal Shiar institutional context
-    original_proposals:
+    approved_division_12_lore:
       - Directorate of Sealed Studies and compartmentalized research
   field-guide-cardassian-union.md:
     franchise_sources:
@@ -22,12 +22,12 @@ entries:
         scope: family and cultural identity
       - url: https://www.startrek.com/news/star-trek-has-a-lot-to-say-about-fascism
         scope: Cardassian political institutions
-    original_proposals:
+    approved_division_12_lore:
       - Office for the Preservation of Cardassian Heritage and collection practices
     approved_direction: extreme communal responsibility and duty
   field-guide-ferengi-alliance.md:
     franchise_sources:
       - url: https://www.startrek.com/news/unionizing-star-trek-deep-space-nine
         scope: commercial institutions and differences of social values
-    original_proposals:
+    approved_division_12_lore:
       - Guild of Exceptional Appraisers and authentication practices
