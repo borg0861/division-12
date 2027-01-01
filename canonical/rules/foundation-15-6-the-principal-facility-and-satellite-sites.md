@@ -10,7 +10,7 @@ glossary: true
 
 # The principal facility and satellite sites
 
-Most of the Federation’s holdings reside in a single facility sustained by the original terrestrial Warehouse artifact. Its interior expands to accommodate the collection, so the facility’s exterior dimensions do not limit the size of an acquisition. Starfleet supplies modern transport, research infrastructure and security. Even whole ships fit inside, including the isolated USS *Griffin*.
+Most of the Federation’s holdings reside in the Special Collections Warehouse, a facility sustained by the original terrestrial Warehouse artifact. Its interior expands to accommodate the collection, so the facility’s exterior dimensions do not limit the size of an acquisition. Starfleet supplies modern transport, research infrastructure and security. Even whole ships fit inside, including the isolated USS *Griffin*.
 
 Most civilizations eventually establish their own custodial traditions. Scientific institutes, military retrieval teams, religious custodians and private collections may all contribute. Upon Federation membership or an appropriate affiliate agreement, predecessor programs, personnel, records, holdings and obligations pass into Division 12. Local agreements remain important. Independent powers may maintain competing programs.
 
