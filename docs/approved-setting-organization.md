@@ -71,4 +71,10 @@
 - Associates may report anomalies, share expertise, recommend recruits, facilitate introductions and cooperation, and be recalled for relevant special service. They do not automatically retain access to facilities, current records, intelligence or artifacts; specific authorization remains necessary.
 - Personal friendships and connections with former colleagues and the Caretaker can endure long after active service. The resulting interstellar network is an organic community of shared experience rather than a deliberate institutional infiltration program.
 
-Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
+## Secrecy and scientific confidence
+
+- Classification serves public safety, responsible stewardship and preventing exploitation of artifacts. It also protects public confidence in the Federation's scientific missions: widespread awareness of how many phenomena still defy scientific explanation could discourage people from pursuing scientific inquiry. This is an institutional rationale for secrecy, not proof that scientific inquiry is futile, nor a justification for suppressing an ordinary scientific discovery.
+- Secrecy can itself impede collaboration, accountability and scrutiny of mistakes. Preserve the distinction between Special Collections' accountable mandate and the use of secrecy as a license to disregard Federation ideals.
+- Some artifacts may become more powerful and dangerous as more people become aware of them, interact with them or think about them. Knowledge, publicity or attention can therefore itself present a containment challenge. The scope, terminology, particular effects and mechanics of this potential class remain open; do not apply this property to all artifacts.
+
+The [reader-facing contemporary-organization chapter draft](setting-organization-chapter.md) draws on these approved continuity notes and existing canonical setting material. These notes do not introduce or change game mechanics; specific new details remain open.
