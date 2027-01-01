@@ -1,6 +1,6 @@
 # Betazed Civilization
 
-Telepathy occupies an important place in life on Betazed. For many Betazoids, communicating without spoken words and perceiving the thoughts or feelings of others are familiar parts of human relationships, diplomacy and professional life. These capabilities vary between individuals, and not everyone who lives on Betazed possesses the same gifts.
+Telepathy occupies an important place in life on Betazed. For many Betazoids, communicating without spoken words and perceiving the thoughts or feelings of others are familiar parts of interpersonal relationships, diplomacy and professional life. These capabilities vary between individuals, and not everyone who lives on Betazed possesses the same gifts.
 
 Betazed has its own rich social traditions, family histories and cultural expectations. Its people have contributed greatly to the wider Federation as diplomats, counselors, scholars and specialists in many other fields.
 
