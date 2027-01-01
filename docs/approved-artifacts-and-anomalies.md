@@ -32,4 +32,11 @@
 - Researchers are rarely surprised that observing or measuring a phenomenon may affect it, given established quantum measurement and observer effects. Distinguish physical measurement interactions from the fictional possibility of mere conscious attention or awareness influencing macroscopic artifacts; do not present quantum mechanics as real-world proof of the latter.
 - Knowledge itself can be part of an artifact's containment problem. No universal explanation, formal classification, or mechanical subsystem is established. Potential connections to telepathy or other phenomena remain hypotheses, not settled causes.
 
+## Neutralization, containment and recovery
+
+- Retain the inherited purple neutralizing compound: reliable manufacture is possible, effectiveness is sensitive to the manufacturing process, replicated compound fails to function as intended, and its underlying mechanism is not adequately understood.
+- Neutralization suppresses anomalous properties; containment prevents unwanted exposure or interactions; recovery brings a holding safely into appropriate custody. These activities differ, and suppression does not necessarily imply permanent removal of properties or adequate confinement.
+- Standard neutralization and containment work extremely well for the vast majority of collected artifacts. Agents can ordinarily rely on centuries of accumulated expertise. Exceptional phenomena require tailored arrangements, rather than implying all recovered objects need elaborate bespoke containment.
+- Preserve existing equipment, suppression, interference and containment procedures. No new mechanics or specific neutralizer formula are established.
+
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.
