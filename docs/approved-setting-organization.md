@@ -19,6 +19,11 @@
 - Special Collections routinely recruits outside Division 12, including from civilian life and other Starfleet assignments. Prospective agents can be identified through recommendations, exceptional work or their handling of unusual investigations; prior Division 12 service is not required.
 - Special Collections collaborates with exchange officers and members of other civilizations' artifact programs. Its collaborators have included Romulan, Klingon and Cardassian officers, and even one Ferengi officer. Many have left their own people's programs to join Special Collections permanently. Exchange officers must hold a rank or equivalent as active agents; their exact arrangements, affiliations and individual histories remain open.
 
+## Induction and institutional culture
+
+- Recruitment, voluntary lifelong induction, and field certification are distinct. The existing induction and field certification procedures remain unchanged.
+- Visiting the Warehouse and meeting the Caretaker are customary parts of induction when circumstances permit, not administrative requirements. The Caretaker makes an effort to personally welcome new inductees across roles because she cares about the people and their work, not because she is obligated to do so.
+
 ## International cooperation
 
 - Special Collections actively cultivates relationships with artifact recovery and custodial organizations outside the Federation, even when their respective governments have strained relationships. Shared professional interests and friendships can outlast political tensions without eliminating conflicts of interest, competing philosophies or custody issues.
