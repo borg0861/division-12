@@ -26,4 +26,10 @@
 - Interactions need not be harmful; they can yield beneficial effects and new discoveries. Special Collections conducts carefully controlled interaction research, mindful of the Warehouse 14 catastrophe.
 - Even individually harmless artifacts can pose great danger when brought together. Preserve existing interference and containment rules.
 
+## Awareness, observation and interaction
+
+- Some artifacts or anomalies may respond to the number of people aware of them, intensity or duration of attention, beliefs and expectations, direct observation, or repeated use and contact. These are possible, object-specific properties rather than universal rules or a single class with identical mechanisms. Some such responses strengthen the effects or increase the danger.
+- Researchers are rarely surprised that observing or measuring a phenomenon may affect it, given established quantum measurement and observer effects. Distinguish physical measurement interactions from the fictional possibility of mere conscious attention or awareness influencing macroscopic artifacts; do not present quantum mechanics as real-world proof of the latter.
+- Knowledge itself can be part of an artifact's containment problem. No universal explanation, formal classification, or mechanical subsystem is established. Potential connections to telepathy or other phenomena remain hypotheses, not settled causes.
+
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.
