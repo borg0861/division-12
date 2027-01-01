@@ -1,6 +1,6 @@
 # Original artifact catalog — approved first slate
 
-Twenty-four original Division 12 artifacts, as approved during collaborative setting development. These are reader-facing concepts and continuity, not new RPG mechanics. Unless explicitly stated, recovery history, locations, era availability, restraint requirements, classification, and detailed triggers/limits remain open. Suggested future applications are not established events. Cultural provenance does not imply that all artifacts from a civilization have these themes. The titles are working catalog names; preserve them on integration unless deliberately revised.
+Twenty-four original Division 12 artifacts, as approved during collaborative setting development. These are reader-facing concepts and default continuity, not new RPG mechanics or a mandatory campaign inventory. GMs may adapt, relocate, leave undiscovered or omit any individual example; see [campaign flexibility](approved-warehouse-inhabitants-and-adventure-seeds.md). Unless explicitly stated, recovery history, locations, era availability, restraint requirements, classification, and detailed triggers/limits remain open. Suggested future applications are not established events. Cultural provenance does not imply that all artifacts from a civilization have these themes. The titles are working catalog names; preserve them on integration unless deliberately revised.
 
 ## Vulcan
 
@@ -100,6 +100,6 @@ An intricate mosaic gradually rearranges its tiles to depict its surrounding lan
 
 ## Next work
 
-Develop organizationally significant artifacts and inherited equipment, including the Warehouse artifact, neutralizing compound, containment infrastructure, deployed artifacts, and contributions to Federation technology. Reuse established canon and continuity. Develop person-associated artifacts and objects of mysterious provenance in subsequent work. No new effects, locations, or mechanics are approved by this worklist.
+Organizationally significant artifacts and equipment have been recorded in [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md). Reuse established canon and continuity. Develop person-associated artifacts and objects of mysterious provenance in subsequent work. No new effects, locations, or mechanics are approved by this worklist.
 
 See [approved artifacts and anomalies](approved-artifacts-and-anomalies.md), [historical cases](approved-historical-cases.md), and [Warehouse 13 artifact continuity](approved-warehouse-13-artifacts.md).

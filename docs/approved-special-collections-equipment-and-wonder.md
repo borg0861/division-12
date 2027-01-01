@@ -54,6 +54,6 @@ These decisions establish original Division 12 setting continuity and editorial 
 
 ## Next development
 
-Develop a small cast of memorable voluntary Warehouse inhabitants and visitors (anomalous lifeforms, sentient artifacts, people with unusual circumstances), retaining the Guardian and Caretaker's established continuity. They need not perform essential duties. Specific characters and their stories await discussion; no new inhabitants are established here.
+The initial optional cast, campaign flexibility and adventure-design guidance are now recorded in [Warehouse inhabitants and adventure seeds](approved-warehouse-inhabitants-and-adventure-seeds.md). Retain the Caretaker and Guardian's established default continuity, and treat other inhabitants as optional story seeds rather than compulsory residents.
 
 See [approved artifacts and anomalies](approved-artifacts-and-anomalies.md), [approved historical cases](approved-historical-cases.md), [Warehouse 13 artifact continuity](approved-warehouse-13-artifacts.md), [approved original artifacts](approved-original-artifacts.md), and [organization decisions](approved-setting-organization.md).

@@ -1,6 +1,6 @@
 # Notable historical cases — approved setting continuity
 
-These seven cases are approved Division 12 additions to established Star Trek events. The default presentation is the TNG/DS9/VOY era; later events are explicitly identified. The episode events are established franchise lore; the investigations, outcomes, relationships and technological consequences below are original Division 12 continuity. Do not invent game mechanics or settle the remaining mysteries when preparing the reader-facing entries. Candidate identifiers below are reserved for future Field Guide integration, not yet published routes.
+These seven cases are approved Division 12 additions to established Star Trek events. The default presentation is the TNG/DS9/VOY era; later events are explicitly identified. These additions provide a default continuity; GMs may adapt or omit suggested incidents for their campaigns. See [campaign flexibility and adventure seeds](approved-warehouse-inhabitants-and-adventure-seeds.md). The episode events are established franchise lore; the investigations, outcomes, relationships and technological consequences below are original Division 12 continuity. Do not invent game mechanics or settle the remaining mysteries when preparing the reader-facing entries. Candidate identifiers below are reserved for future Field Guide integration, not yet published routes.
 
 ## The U.S.S. Griffin
 Identifier: `case.griffin-incident`
