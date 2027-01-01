@@ -39,5 +39,31 @@ with tempfile.TemporaryDirectory() as root:
             assert not errors,errors
             print(f'{width}px: six pages, no horizontal overflow, visible route choices and disclosure')
             page.close()
+        # A constrained-height, deeply opened mobile menu must remain a single
+        # scrollable column. Checking closed pages alone missed the wrap bug.
+        for width in (320,390,768):
+            page=browser.new_page(viewport={'width':width,'height':700},reduced_motion='reduce')
+            page.goto(base+ROUTES['rules'],wait_until='networkidle')
+            page.locator('[data-st-menu]').click()
+            menu=page.locator('#st-menu')
+            assert menu.is_visible()
+            for title in ('Rulebook','Playing the Game','Core Mechanics'):
+                summary=menu.locator('summary').filter(has_text=title).first
+                if summary.evaluate('e=>!e.parentElement.open'):
+                    summary.click()
+            menu.locator('summary').filter(has_text='Field Guide').first.click()
+            assert menu.evaluate('e=>e.scrollWidth<=e.clientWidth+1'),width
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width
+            assert menu.evaluate('e=>e.scrollHeight>e.clientHeight'),width
+            assert menu.evaluate("""e=>[...e.querySelectorAll('summary,a')].filter(n=>n.checkVisibility()&&n.getClientRects().length).every(n=>{const a=n.getBoundingClientRect(),b=e.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1})"""),width
+            menu.evaluate('e=>e.scrollTop=0')
+            page.screenshot(path=a.output/f'menu-open-{width}.png')
+            menu.evaluate('e=>e.scrollTop=e.scrollHeight')
+            assert menu.evaluate('e=>Math.abs(e.scrollHeight-e.clientHeight-e.scrollTop)<=2'),width
+            page.screenshot(path=a.output/f'menu-bottom-{width}.png')
+            page.locator('[data-st-menu]').click()
+            assert not menu.is_visible()
+            page.close()
+            print(f'{width}px: expanded menu fits viewport and scrolls vertically to the end')
         browser.close()
     server.shutdown()
