@@ -20,4 +20,4 @@ The devastation of Cardassia raises particularly urgent questions of recovering 
 
 **Further reading:** [Deep Space Nine and family identity](https://www.startrek.com/news/deep-space-nine-non-blood-family-gifts-challenges).
 
-*Editorial draft: the Office for the Preservation of Cardassian Heritage and its history are proposed; the emphasis on extreme communal responsibility and duty is approved.*
+*Approved original Division 12 lore and editorial entry; website integration remains pending.*
