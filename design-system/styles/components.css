@@ -428,3 +428,11 @@ body{font-size:17px;line-height:1.65}
 @media(max-width:600px){.st-explore-portal .st-destination:first-child{grid-template-columns:75px minmax(0,1fr) auto;padding:12px;gap:10px}.st-explore-portal .st-destination:first-child img{width:75px}.st-explore-portal .st-destination:first-child strong{font-size:1.05rem}.st-species-hero{object-position:35% 9%}}
 @media print{.st-header[data-mode="hero"]{display:none!important}}
 @media(max-width:600px){.st-filter-bar label:has(input){flex-basis:100%;width:100%}.st-filter-bar [data-catalog-count]{margin-left:auto;font-size:.85rem}}
+/* On phones keep the portrait clear of the compact header, while desktop
+   retains the approved floating hero treatment. */
+.st-content>.st-record-section:first-of-type{margin-top:1.3rem;padding-top:0}
+.st-content>.st-record-section:first-of-type>.st-subhead:first-child{margin-top:1rem}
+@media(max-width:600px){
+  .st-header[data-mode="hero"],.st-header[data-mode="hero"].is-scrolled{position:sticky;top:0;background:var(--st-surface)}
+  .st-species-hero{object-position:35% 9%}
+}
