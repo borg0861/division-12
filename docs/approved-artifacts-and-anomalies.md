@@ -45,4 +45,11 @@
 - Recognize cultural, familial, ecological and infrastructural stakes, possible conflicts with safety, and questions of personhood for apparently sentient artifacts. No blanket rule resolves these competing obligations.
 - Destruction is an exceptional but legitimate option. Destroying the physical object may not remove its anomalous properties; it may transfer them, release something contained or have unforeseen effects. Prefer understanding, neutralization and preservation wherever reasonably possible.
 
+## Custody, authorized use and integration
+
+- Retain the four canonical custody/use classifications: Minor Artifact, Artifact, Restricted Artifact and Integrated Artifact. They describe management and authorized use rather than inherent power, danger or a security classification hierarchy. Mechanical treatment remains governed by the Rulebook.
+- Preservation does not imply indefinite isolation. Where properties are sufficiently understood and use is safe, ethical and authorized, Special Collections welcomes opportunities for research and public benefit. The universal translator is the sole confirmed Integrated Artifact established in the current canonical material; additional examples would require development and approval.
+
+The [reader-facing chapter draft](setting-artifacts-and-anomalies-chapter.md) draws on these approved continuity decisions.
+
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.
