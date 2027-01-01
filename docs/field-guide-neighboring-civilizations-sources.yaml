@@ -1,0 +1,33 @@
+# Editorial source map; paths are not canonical record identifiers.
+# Official source content checked via search; live advertising/pop-ups not verified.
+entries:
+  field-guide-klingon-empire.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/star-trek-discovery-valley-of-shadows-recap
+        scope: Boreth and protected time crystals
+    original_proposals:
+      - Imperial Office of Relics and mediation of custody claims
+    approved_direction: sacred artifacts intensely protected; nonsacred artifacts may be weaponized
+  field-guide-romulan-star-empire.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/vulcans-and-romulans-a-primer-on-unification
+        scope: historical relationship, political diversity and post-Romulus diaspora
+      - url: https://www.startrek.com/news/the-most-influential-tal-shiar-moments-ranked
+        scope: Tal Shiar institutional context
+    original_proposals:
+      - Directorate of Sealed Studies and compartmentalized research
+  field-guide-cardassian-union.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/deep-space-nine-non-blood-family-gifts-challenges
+        scope: family and cultural identity
+      - url: https://www.startrek.com/news/star-trek-has-a-lot-to-say-about-fascism
+        scope: Cardassian political institutions
+    original_proposals:
+      - Office for the Preservation of Cardassian Heritage and collection practices
+    approved_direction: extreme communal responsibility and duty
+  field-guide-ferengi-alliance.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/unionizing-star-trek-deep-space-nine
+        scope: commercial institutions and differences of social values
+    original_proposals:
+      - Guild of Exceptional Appraisers and authentication practices
