@@ -18,7 +18,7 @@ Context determines whether a given artifact is a curiosity, threat or valuable t
 
 ## Initial approved legacy catalog selections
 
-The following selections are approved for inclusion. Except for the Phoenix, no individual present-day location, custody class, survival outcome, or new historical event has been established. Suggestions for later development are not fixed history.
+The following selections are approved for inclusion. Except where stated for the Phoenix, Farnsworths and Tesla, no individual present-day location, custody class, survival outcome, or new historical event has been established. Suggestions for later development are not fixed history.
 
 | Object | Established Warehouse 13 property or role | Division 12 continuity direction |
 | --- | --- | --- |
@@ -28,10 +28,10 @@ The following selections are approved for inclusion. Except for the Phoenix, no 
 | The Phoenix | Saves its bearer from death at the cost of another person's life. | Recovered and held under restricted custody; see below. |
 | Harriet Tubman's Thimble | Alters the wearer's apparent identity. | Potential applications for protective disguises and covert work, beyond conventional holographic disguise; status open. |
 | H.G. Wells' Corsican Vest | Returns injuries inflicted on the wearer to the attacker. | Possible protective applications and ethical complications; status open. |
-| The Farnsworth | Historical independent secure audiovisual communicator. | Explore potential utility when conventional subspace communications fail; artifact status and technological legacy open. |
-| The Tesla | Historical Warehouse stunning and memory-altering device. | Possible historical antecedent to specialized Special Collections equipment; artifact status and technological legacy open. |
+| The Farnsworth | Historical independent secure audiovisual communicator. | Two originals survived Warehouse 14; irreplaceable research subjects, resistant to conventional interference; not routinely requisitioned. See detailed continuity below. |
+| The Tesla | Historical Warehouse stunning and memory-altering device. | Obsolete; useful functions reproduced in modified Special Collections phasers. See detailed continuity below. |
 
-The Farnsworth and Tesla are recognizable historical equipment; their eventual classification as artifact or technology is not established. Do not automatically include them in the canonical Integrated Artifact classification or alter standard issue equipment.
+The detailed approved disposition and capabilities of the Farnsworths and Tesla are recorded in [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md). Do not automatically assign a canonical custody/use classification or introduce mechanical statistics.
 
 ## The Phoenix and the Caretaker
 
@@ -45,6 +45,6 @@ This illustrates why the context around an artifact can change its significance 
 
 ## Next development areas
 
-These are work directions, not newly approved setting facts: original artifacts of extraterrestrial civilizations; benign or delightful everyday wonders; sentient and anomalous inhabitants of the Warehouse; further inherited artifacts selected from the source guide. Individual proposed artifact concepts, custody statuses, names and mechanical effects require further development. Website presentation redesign remains a separate workstream.
+These are work directions, not newly approved setting facts: sentient and anomalous inhabitants of the Warehouse; further inherited artifacts selected from the source guide. The first 24 original artifacts are recorded in [approved original artifacts](approved-original-artifacts.md). Individual proposed artifact concepts, custody statuses, names and mechanical effects require further development. Website presentation redesign remains a separate workstream.
 
 See [source references](warehouse-13-artifact-sources.yaml) and [approved historical cases](approved-historical-cases.md). No mechanics are changed.

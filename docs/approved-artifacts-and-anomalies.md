@@ -34,7 +34,7 @@
 
 ## Neutralization, containment and recovery
 
-- Retain the inherited purple neutralizing compound: reliable manufacture is possible, effectiveness is sensitive to the manufacturing process, replicated compound fails to function as intended, and its underlying mechanism is not adequately understood.
+- Retain the inherited purple neutralizing compound: reliable manufacture is possible, ingredients are ordinary and individually replicable, preparation requires mixing in a copper vessel, replicated finished compound fails to function as intended, and its underlying mechanism is not adequately understood. Properly prepared compound can be made in bulk and incorporated into other materials. See [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md).
 - Neutralization suppresses anomalous properties; containment prevents unwanted exposure or interactions; recovery brings a holding safely into appropriate custody. These activities differ, and suppression does not necessarily imply permanent removal of properties or adequate confinement.
 - Standard neutralization and containment work extremely well for the vast majority of collected artifacts. Agents can ordinarily rely on centuries of accumulated expertise. Exceptional phenomena require tailored arrangements, rather than implying all recovered objects need elaborate bespoke containment.
 - Preserve existing equipment, suppression, interference and containment procedures. No new mechanics or specific neutralizer formula are established.
@@ -56,6 +56,10 @@
 - Do not impose permanent benevolent, malevolent or harmless narrative categories. Describe properties, known consequences, provenance, historical uses and current custody; assess individual risks and determine appropriate custody in context. Preserve existing custody/use classifications and game mechanics.
 - For GMs, changes in circumstances around an established artifact can create new adventures without changes to its powers. Era-specific circumstances and custody can change even where effects remain the same.
 - Record the historical Warehouse legacy and approved carryovers in [Warehouse 13 artifact continuity](approved-warehouse-13-artifacts.md). The [seven historical cases](approved-historical-cases.md) illustrate these principles, including cases resolved without discovering an actual artifact.
+
+## Leave room for wonder
+
+- Preserve established properties, effects, limitations and continuity; do not require exhaustive explanations of narratively incidental details. Define additional details when relevant to a story, not merely to explain how routine conveniences work. See [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md).
 
 The [reader-facing chapter draft](setting-artifacts-and-anomalies-chapter.md) draws on these approved continuity decisions.
 

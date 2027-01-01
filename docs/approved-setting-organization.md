@@ -24,6 +24,8 @@
 - Recruitment, voluntary lifelong induction, and field certification are distinct. The existing induction and field certification procedures remain unchanged.
 - Visiting the Warehouse and meeting the Caretaker are customary parts of induction when circumstances permit, not administrative requirements. The Caretaker makes an effort to personally welcome new inductees across roles because she cares about the people and their work, not because she is obligated to do so.
 
+- Special Collections is a comparatively small, high-trust branch; its recruitment, training and personal culture work far more often than they fail. Several notable failures remain classified; details are open. Ethical concerns (including those about modified phasers) are addressed through selection, training and ordinary Starfleet accountability, not a separate system of approvals. See [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md).
+
 ## International cooperation
 
 - Special Collections actively cultivates relationships with artifact recovery and custodial organizations outside the Federation, even when their respective governments have strained relationships. Shared professional interests and friendships can outlast political tensions without eliminating conflicts of interest, competing philosophies or custody issues.
@@ -35,6 +37,8 @@
 - Special Collections generally maintains relatively stable field teams whose members develop strong working relationships, with additional specialists assigned as needed. Teams can operate from the Warehouse, a starbase, a dedicated vessel or an existing Starfleet assignment.
 - There is no prescribed standard team composition or requirement to fill conventional departmental roles. Complementary expertise and perspectives matter more than a fixed distribution of professions.
 - Preserve the investigative character of Special Collections: scientific expeditions, detective work, recovery and rescue rather than a conventional intelligence agency. These are setting directions, not changes to existing field-assignment or command rules.
+
+- Field equipment primarily uses conventional Starfleet technology with the approved Special Collections adaptations and distinctive clothing. See [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md).
 
 ## Field authority and independence
 
@@ -52,12 +56,14 @@
 - The station is the publicly acknowledged Division 12 headquarters, with legitimate unclassified scientific and investigative operations. Many visitors and personnel are not inducted into Special Collections. Its classified facilities, including the Warehouse, are hidden behind mundane appearances and ordinary activity in addition to other security measures. Concealment through mundanity is a broader Special Collections facility design principle, not a substitute for security.
 - Exact station location, detailed security arrangements, internal geography and specific themed regions remain open. This enriches the existing canonical description without changing the Warehouse artifact's established capabilities.
 
+- Only the Caretaker and chosen successor know which recovered object is the Warehouse artifact. Leave its appearance, identity and incidental Warehouse operations undefined unless a story requires them. See [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md).
+
 ## Collection organization and records
 
 - The Warehouse uses general collections for safely contained artifacts, specialized collections for unusual environments, large objects, living specimens and ongoing care, and restricted collections for exceptional dangers and containment challenges. These are descriptive groupings, not new mechanical tiers or clearance rules.
 - Inherited collections retain cultural character and elements of their custodial traditions rather than being uniformly redesigned. The Warehouse preserves interstellar history alongside its artifact holdings.
 - Modern cataloging is sophisticated and generally excellent, but the integration of older records is ongoing, especially for the much older Vulcan collections. Incomplete knowledge of particular holdings is not evidence of general institutional incompetence.
-- Some artifacts are incompatible with technology; their labeling and inventory must be performed manually. Preserve practical low-tech alternatives alongside advanced Federation infrastructure. Specific object effects and catalog procedures remain open.
+- Some artifacts are incompatible with technology; their labeling and inventory must be performed manually. Preserve practical low-tech alternatives alongside advanced Federation infrastructure. The Archivist's Seal marks formally collected artifacts, including technology-incompatible holdings; see [equipment and wonder continuity](approved-special-collections-equipment-and-wonder.md). Other specific catalog procedures remain open.
 
 ## Satellite facilities
 
