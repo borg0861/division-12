@@ -52,4 +52,11 @@
 - The station is the publicly acknowledged Division 12 headquarters, with legitimate unclassified scientific and investigative operations. Many visitors and personnel are not inducted into Special Collections. Its classified facilities, including the Warehouse, are hidden behind mundane appearances and ordinary activity in addition to other security measures. Concealment through mundanity is a broader Special Collections facility design principle, not a substitute for security.
 - Exact station location, detailed security arrangements, internal geography and specific themed regions remain open. This enriches the existing canonical description without changing the Warehouse artifact's established capabilities.
 
+## Collection organization and records
+
+- The Warehouse uses general collections for safely contained artifacts, specialized collections for unusual environments, large objects, living specimens and ongoing care, and restricted collections for exceptional dangers and containment challenges. These are descriptive groupings, not new mechanical tiers or clearance rules.
+- Inherited collections retain cultural character and elements of their custodial traditions rather than being uniformly redesigned. The Warehouse preserves interstellar history alongside its artifact holdings.
+- Modern cataloging is sophisticated and generally excellent, but the integration of older records is ongoing, especially for the much older Vulcan collections. Incomplete knowledge of particular holdings is not evidence of general institutional incompetence.
+- Some artifacts are incompatible with technology; their labeling and inventory must be performed manually. Preserve practical low-tech alternatives alongside advanced Federation infrastructure. Specific object effects and catalog procedures remain open.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
