@@ -46,6 +46,27 @@ assert len(guide.xpath('//div[@class="st-portal"]/a[@data-reader-view="play"]'))
 assert 'data-full-content' in parsed['records/rule.action-resolution/index.html'].xpath('//main')[0].attrib
 assert not parsed['records/species.vulcan/index.html'].xpath('//main[@data-full-content]')
 
+# Publication regression: the reading site exposes names, never raw section
+# numbers, record permalink boilerplate or hidden structural labels.
+for path,doc in parsed.items():
+    content=doc.xpath('//main')
+    if not content:continue
+    text=content[0].text_content()
+    assert '§' not in text,(path,'legacy citation')
+    if path.startswith('rulebook/'):
+        assert not content[0].xpath('.//*[contains(@class,"st-subhead-number")]'),path
+        assert 'Permanent rule reference' not in text,path
+core=parsed['rulebook/playing/core/tests-and-dice/index.html']
+assert core.xpath('//p[@class="st-chapter-lead"]')
+assert core.xpath('//details[@class="st-inline-contents"]/nav/a[@href="#rule.action-resolution"]')
+finishing=parsed['rulebook/character/creation/finishing/index.html']
+assert finishing.xpath('//div[@class="st-final-checks"]') and finishing.xpath('//details[@class="st-creation-review"]//ol/li[8]')
+assert core.xpath('//*[@id="rule.action-resolution--procedure"]')
+assert core.xpath('//a[@href="'+a.base+'records/rule.action-resolution/"]')
+assert 'A natural 1 cannot be raised.' in core.xpath('//main')[0].text_content()
+assert parsed['rulebook/index.html'].xpath('//section[@class="st-rulebook-part"]')
+assert all('§' not in record.get('summary','') for record in search['records'].values())
+
 # Setting catalog supplements the canonical record count, without replacing it.
 root=Path(__file__).resolve().parents[1]
 setting=yaml.safe_load((root/'site/setting_content.yaml').read_text())

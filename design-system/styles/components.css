@@ -449,3 +449,48 @@ body{font-size:17px;line-height:1.65}
   .st-menu-branch > a,.st-menu-branch > details,.st-menu-branch > div{margin-inline-start:.55rem}
   .st-menu a,.st-menu summary{white-space:normal;overflow-wrap:anywhere}
 }
+
+/* Rulebook reading surfaces: one chapter identity, quiet typographic levels,
+   and compact source-supported links instead of a grid of database records. */
+.st-page-rulebook .st-content{max-width:min(100%,var(--st-measure))}
+.st-page-rulebook .st-chapter-lead{font-size:1.13rem;line-height:1.65;color:var(--st-ink);margin:0 0 1.8rem}
+.st-page-rulebook .st-reading-topic-section{border:0;padding:0;margin:2.5rem 0}
+.st-page-rulebook .st-reading-topic{display:flex;align-items:baseline;gap:.5rem;font-size:clamp(1.4rem,3vw,1.85rem);letter-spacing:-.025em;line-height:1.2;color:var(--st-ink);margin:0 0 .8rem}
+.st-topic-link{flex:0 0 auto;align-self:center;font-size:.8rem;color:var(--st-muted);text-decoration:none;opacity:.65;padding:.3rem}
+.st-topic-link:hover,.st-topic-link:focus-visible{opacity:1;color:var(--st-accent-dark)}
+.st-page-rulebook .st-reading-subhead{font-size:1.1rem;line-height:1.4;margin:1.45rem 0 .45rem;letter-spacing:0}
+.st-page-rulebook .st-reading-subhead .st-subhead-text{padding:0;display:inline}
+.st-page-rulebook .st-reading-minor{font-size:1rem}
+.st-chapter-related-heading{font-size:.82rem;font-weight:650;color:var(--st-muted);margin:1.1rem 0 .25rem}
+.st-chapter-related{display:flex;flex-wrap:wrap;gap:.3rem .9rem;padding:0;margin:0 0 .7rem;list-style:none;font-size:.82rem}
+.st-chapter-related li{padding:0;margin:0}
+.st-rulebook-index{display:grid;gap:2rem}
+.st-rulebook-part{border-top:1px solid var(--st-line);padding-top:1.2rem}
+.st-rulebook-part h2{font-size:1.5rem;line-height:1.2;letter-spacing:-.025em;margin:0 0 .65rem}
+.st-rulebook-part h2 a{color:var(--st-ink);text-decoration:none}
+.st-rulebook-part h2 a:hover{text-decoration:underline}
+.st-rulebook-contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:1rem 0 1.5rem}
+.st-rulebook-contents .st-destination{border:1px solid var(--st-line);border-left:3px solid var(--st-accent);padding:14px;background:var(--st-surface);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;text-decoration:none;color:var(--st-ink)}
+.st-rulebook-contents .st-destination strong{font-size:1.05rem;line-height:1.3;color:var(--st-accent-dark)}
+.st-rulebook-contents .st-destination-summary{font-size:.84rem;line-height:1.5;color:var(--st-muted)}
+.st-rulebook-contents .st-destination:hover,.st-rulebook-contents .st-destination:focus-visible{background:var(--st-accent-tint);border-color:var(--st-accent)}
+.st-legacy-index{font-size:.85rem;color:var(--st-muted)}
+@media(max-width:600px){.st-page-rulebook .st-chapter-lead{font-size:1.06rem}.st-rulebook-contents{grid-template-columns:1fr}.st-page-rulebook .st-reading-topic-section{margin:2rem 0}.st-chapter-related{display:block}.st-chapter-related li{margin:.25rem 0}}
+@media print{.st-topic-link,.st-legacy-index{display:none}.st-page-rulebook .st-reading-topic-section{break-inside:auto}.st-reading-topic{break-after:avoid}}
+.st-chapter-more{margin:1.6rem 0}
+.st-chapter-more h4{font-size:.95rem;color:var(--st-muted);margin-bottom:.3rem}
+.st-chapter-more .st-rulebook-contents{margin-top:.5rem}
+.st-page-rulebook .st-record-body p{margin-block:.75rem}
+.st-page-rulebook .st-record-body>ol{padding-inline-start:1.6rem}
+.st-page-rulebook .st-record-body>ol>li{padding-inline-start:.2rem;margin-block:.7rem}
+.st-inline-contents{display:none}
+.st-creation-review{margin:1.2rem 0;padding:12px 15px;border:1px solid var(--st-line);background:var(--st-surface)}
+.st-creation-review>summary{cursor:pointer;color:var(--st-accent-dark);font-weight:650;min-height:32px}
+.st-final-checks>ul{padding-inline-start:1.25rem}
+@media(max-width:1199px){
+  .st-inline-contents{display:block;border-top:1px solid var(--st-line);border-bottom:1px solid var(--st-line);margin-top:1rem;padding:.25rem 0}
+  .st-inline-contents summary{min-height:40px;padding:8px 4px;cursor:pointer;color:var(--st-accent-dark);font-size:.9rem;font-weight:650}
+  .st-inline-contents nav{display:grid;padding:0 8px 8px}
+  .st-inline-contents nav a{padding:8px 0;line-height:1.35;font-size:.9rem}
+}
+@media print{.st-inline-contents{display:none!important}}

@@ -12,6 +12,7 @@ from adapter import Export, render_body, search_records
 from components import mini_entry, profile_facts, reading_links
 from architecture import load, render_architecture, section_path
 from context_links import linker
+from editorial import publication_references, finish_publication
 from setting_content import load_setting, render_setting_catalogs, related_content, catalog_portal, article, source_text
 from reading_mode import extract, classification, view, setting_pages, MECHANICAL_CATALOGS, SETTING, SHARED, sentences, descriptive_links
 
@@ -85,7 +86,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             'render_with_liquid':False,
             'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base,navigation_html=navigation_html,brand_src=base+"assets/division-12.webp"),
             'artwork':artwork, 'side_nav_html':side_nav(onpage), 'has_side_nav':bool(onpage),
-            'page_kind':'home' if home else 'catalog' if str(path).startswith('field-guide') else 'explore' if str(path)=='universe' else 'article',
+            'page_kind':'home' if home else 'rulebook' if str(path).startswith('rulebook') else 'catalog' if str(path).startswith('field-guide') else 'explore' if str(path)=='universe' else 'article',
             'footer_html':footer(context),
             'site_footer_html':site_footer(related,base,rights_notice=config['fan_project_notice']),
         }
@@ -119,7 +120,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
     for rid,entry in e.records.items():
         meta,source=e.read(rid);related=[]
         rendered=render_body(source,meta,route,related=related)
-        body=add_context(html.fragment_fromstring(rendered),rid)
+        body=add_context(publication_references(html.fragment_fromstring(rendered),e,route,base),rid)
         bodies[rid]=html.tostring(body,encoding='unicode')
         summary,descriptive=extract(rid,meta,bodies[rid])
         descriptive=descriptive_links(descriptive,reading_config,route)
@@ -137,7 +138,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
                 for a in assoc:
                     tr=a['trait_ref'];tm,ts=e.read(tr)
                     detail=render_body(ts,tm,route,anchor_policy=lambda anchor:tr+'--'+anchor,heading_offset=2,related=related)
-                    detail+=f'<p><a href="{esc(route(tr))}">Full trait record</a></p>'
+                    detail=html.tostring(publication_references(html.fragment_fromstring(detail),e,route,base),encoding='unicode')
+                    detail+=f'<p><a href="{esc(route(tr))}">Read the full trait</a></p>'
                     entries.append(trait_entry(a['title'],notation(a['rating_display']),a['summary'],detail))
                 replacement=html.fragment_fromstring(trait_list(entries));replacement.tail=wrapper.tail;wrapper.getparent().replace(wrapper,replacement)
         onpage=[(h.text_content().strip(),'#'+h.get('id')) for h in body.xpath('./h2[@id]|./h3[@id]')]
@@ -214,6 +216,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
     for alias in e.aliases:
         target=route(alias);p=output/'records'/alias/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{esc(target)}"><script>location.replace({json.dumps(target)}+location.hash)</script></head><body><a href="{esc(target)}">Continue to the canonical record</a></body></html>')
+    finish_publication(output,e,route,base)
     (output/'.nojekyll').touch()
     print(f'Prepared {len(e.records)} canonical Jekyll pages and {len(e.aliases)} alias redirects.')
 if __name__=='__main__':

@@ -9,7 +9,7 @@ def linker(export,route):
     for entry in export.navigation['glossary']:
         if entry.get('kind')!='definition':continue
         for term in [entry['term'],*entry.get('aliases',[])]:
-            if len(term)>=4 or term.isupper():
+            if (' ' in term and len(term)>=7) or (term.isupper() and len(term)>=2):
                 key=term.casefold()
                 terms[key].add(entry['primary_target']);glossary[key]=entry['term']
     for r,e in export.records.items():
