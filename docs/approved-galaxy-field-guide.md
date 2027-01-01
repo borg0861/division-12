@@ -47,4 +47,10 @@ The [Vulcan civilization entry](field-guide-vulcan-civilization.md) is the appro
 - These institutional philosophies, not species-wide characteristics, enriched Special Collections while creating genuine differences to reconcile during its early decades. See [source and proposal provenance](field-guide-founding-civilizations-sources.yaml).
 - The owner authorizes the creation of original details in Field Guide development, with editorial review and corrections. Distinguish proposed original lore from established franchise material, preserve approved continuity and do not invent game mechanics.
 
+## Neighboring custodial programs
+
+- Klingon tradition distinguishes sacred artifacts, which can be intensely protected (such as the time crystals guarded at Boreth), from nonsacred holdings, which Klingons have no general objection to weaponizing. Reverence for sacred heritage and a willingness to exploit other artifacts coexist.
+- Cardassian custodial philosophy takes the human tradition of community responsibility and duty to an extreme. Treat sincere communal obligation as its central value, while allowing conflict over what that obligation means and how state institutions seek to direct it.
+- Romulan secrecy and controlled knowledge, and Ferengi authentication, appraisal and ownership are broadly welcomed starting directions. Specific organizations and histories are original proposals for editorial review.
+
 This is an approved content and navigation direction, not an implemented schema or migration. New setting catalog records and website integration remain to be developed; do not alter mechanics or invent lore to fill gaps.
