@@ -78,28 +78,40 @@ def explore_mini(meta,href,summary,detail):
     from components import mini_entry
     return mini_entry(meta,href,explore_summary=summary,explore_detail=detail)
 
-def setting_pages(e,page,base,route,info,search_data):
+def setting_pages(e,page,base,route,info,search_data,portal):
+    from setting_content import source_text, article, body_text, summary_for, catalog_portal
     config=yaml.safe_load(Path(__file__).with_name('reading_mode.yaml').read_text())
     root=Path('universe'); path=lambda x:base+x.as_posix()+'/'
-    links=[]
-    for c in config['chapters']:
-        p=root/c['id'];u=path(p);links.append((c['title'],u))
+    links=[(c['title'],path(root/c['id'])) for c in config['chapters']]
+    cat_titles={s['id']:s['title'] for s in e.navigation['field_guide']['sections']}
+    cat_titles.update({key:title for key,title,_ in portal})
     for i,c in enumerate(config['chapters']):
-        p=root/c['id']; title=c['title']
-        prev=links[i-1] if i else None; nxt=links[i+1] if i+1<len(links) else None
+        p=root/c['id'];title=c['title']
+        prev=links[i-1] if i else None;nxt=links[i+1] if i+1<len(links) else None
         before,after=reading_links([('Home',base),('Division 12',path(root)),(title,None)],prev,nxt)
-        content=before+major_heading(title,'A Universe of Endless Wonder')
+        content=before+major_heading(title,'A Universe of Endless Wonder');text='';summary='';onpage=[]
+        if c.get('source'):
+            rendered=article(source_text(c),title,route)
+            # Avoid a second copy of a title that is already supplied by the page heading.
+            node=html.fragment_fromstring(rendered)
+            if len(node) and node[0].tag=='h2' and node[0].text_content().strip()==title:
+                node.remove(node[0])
+            rendered=html.tostring(node,encoding='unicode');content+=rendered;text=body_text(rendered);summary=summary_for(rendered)
+            onpage=[(h.text_content().strip(),'#'+h.get('id')) for h in node.xpath('./h2[@id]|./h3[@id]')]
         for rid in c.get('records',[]):
             assert rid in SETTING and info[rid]['explore_text'],rid
-            content+=subheading(e.records[rid]['metadata']['title'])+info[rid]['explore_html']
-        for cat in c.get('catalogs',[]):
-            s=next(s for s in e.navigation['field_guide']['sections'] if s['id']==cat)
-            content+=f'<p><a href="{esc(base+"field-guide/"+cat+"/")}">{esc(s["title"])}</a></p>'
-        if not c.get('records'):content+=p_html('More descriptive material will be added as it is approved.')
-        page(p,title,content+after,context='Division 12')
-        summary=' '.join(info[r]['explore_summary'] for r in c.get('records',[]))
-        search_data['page:'+p.as_posix()]={'title':title,'summary':summary,'search_text':summary,'url':path(p),'category':'Division 12','audience':'setting','explore_summary':summary,'explore_text':summary}
-    content=major_heading('A Universe of Endless Wonder','Division 12')+'<p>'+esc('Discover the unexplained, the extraordinary, and the people entrusted with their discovery and preservation.')+'</p><div class="st-portal">'+''.join(f'<a href="{esc(u)}">{esc(t)}</a>' for t,u in links)+'</div>'
+            content+=subheading(e.records[rid]['metadata']['title'])+info[rid]['explore_html'];text+=' '+info[rid]['explore_text']
+        if c.get('chapters'):
+            for child in c['chapters']:
+                t=next(x['title'] for x in config['chapters'] if x['id']==child)
+                content+=f'<p><a href="{esc(path(root/child))}">Read {esc(t)}</a></p>'
+        if c.get('references'):
+            content+=subheading('Further reading')+'<ul>'+''.join(f'<li><a href="{esc(r["url"])}">{esc(r["title"])}</a></li>' for r in c['references'])+'</ul>'
+        if c.get('catalogs'):
+            content+=catalog_portal([(cat,cat_titles[cat],False) for cat in c['catalogs']],base)
+        page(p,title,content+after,context='Division 12',onpage=onpage)
+        search_data['page:'+p.as_posix()]={'title':title,'summary':summary,'search_text':text,'url':path(p),'category':'Division 12','audience':'setting','explore_summary':summary,'explore_text':text}
+    content=major_heading('A Universe of Endless Wonder','Division 12')+'<div class="st-portal">'+''.join(f'<a href="{esc(u)}">{esc(t)}</a>' for t,u in links)+'</div>'
     page(root,'A Universe of Endless Wonder',content,context='Division 12')
     return links
 

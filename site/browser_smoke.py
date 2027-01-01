@@ -60,7 +60,17 @@ with tempfile.TemporaryDirectory() as root:
             assert not page.locator('#st-menu .st-menu-branch[data-reader-view="play"]').is_visible()
             assert not page.locator('[data-reader-toggle]').is_checked()
             page.goto(home+'field-guide/',wait_until='networkidle')
-            assert page.locator('.st-portal a:visible').count()==6
+            assert page.locator('.st-portal a:visible').count()==9
+            page.goto(home+'field-guide/civilizations/',wait_until='networkidle')
+            page.locator('[data-catalog-query]').fill('Ni\'Var')
+            assert page.locator('[data-record-id="civilization.nivar"]').is_visible()
+            page.locator('[data-record-id="civilization.nivar"] summary').click()
+            assert page.locator('[data-record-id="civilization.nivar"]').get_by_text('Full entry',exact=True).is_visible()
+            page.goto(home+'records/civilization.vulcan/',wait_until='networkidle')
+            assert page.get_by_role('link',name='Vulcan artifact program',exact=True).is_visible()
+            page.locator('[data-st-search-toggle]').click()
+            page.locator('#st-rule-search').fill('Commission for Exceptional Claims')
+            assert page.locator('#st-rule-search-results [data-record-id="organization.commission-for-exceptional-claims"]').count()>0
             page.goto(url,wait_until='networkidle')
             assert not page.locator('.st-trait-entry').first.is_visible()
             assert page.locator('main .st-content > [data-reader-view="explore"]').get_by_text('A body adapted to Vulcan',exact=True).is_visible()

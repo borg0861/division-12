@@ -12,7 +12,7 @@ glossary: true
 
 An artifact is an object, substance, assembly or place whose properties established science cannot adequately explain. Division 12 works on the assumption that a scientific explanation exists. An artifact might be as small as a single thread or as vast as a ship or region of space. Knowing how to operate, reproduce or contain an effect may precede understanding its cause by centuries.
 
-Possible origins include naturally occurring anomalies, exposure to unusual environments, experiments, alien technologies, biological processes and contact with other realities. Many holdings have no identifiable maker or history.
+Possible origins include naturally occurring anomalies, exposure to unusual environments, experiments, alien technologies, biological processes and contact with other realities. Many holdings have no identifiable maker or history. Some objects respond to awareness, attention, belief, observation or repeated interaction; these properties are specific to the object, not universal. Special Collections aims to declassify as many artifacts as possible when their functions are sufficiently understood and disclosure poses no undue threat.
 
 For a subset of artifacts, the association between their properties and a person's experiences or inclinations is proven. The direction of causation remains unknown. The artifact may have influenced the individual, the individual may have affected the artifact, or another phenomenon may account for both. A dedicated research team has spent decades investigating this question without making any progress toward an explanation.
 

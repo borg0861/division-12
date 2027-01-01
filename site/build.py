@@ -12,10 +12,13 @@ from adapter import Export, render_body, search_records
 from components import mini_entry, profile_facts, reading_links
 from architecture import load, render_architecture, section_path
 from context_links import linker
+from setting_content import load_setting, render_setting_catalogs, related_content, catalog_portal, article, source_text
 from reading_mode import extract, classification, view, setting_pages, MECHANICAL_CATALOGS, SETTING, SHARED, sentences, descriptive_links
 
 def build(export_dir, output, base):
     e=Export(export_dir)
+    setting_cats, setting_records=load_setting(e)
+    portal=[("species","Species",False),("civilizations","Civilizations",False),("worlds-locations","Worlds & Locations",False),("organizations","Organizations",False),("equipment","Technology & Equipment",False),("starships","Starships",False),("lifeforms-individuals","Lifeforms",False),("artifacts-anomalies","Artifacts & Anomalies",False),("notable-people","Notable People",False)]+[(sec["id"],sec["title"],True) for sec in e.navigation["field_guide"]["sections"] if sec["id"] in MECHANICAL_CATALOGS]
     output=Path(output)
     if output.exists(): raise ValueError('Output must be new; remove the previous generated site first.')
     output.parent.mkdir(parents=True,exist_ok=True)
@@ -23,7 +26,8 @@ def build(export_dir, output, base):
     config=yaml.safe_load((output/"_config.yml").read_text())
     base=base.rstrip('/')+'/' if base.strip('/') else '/'
     def route(target):
-        rid,sep,anchor=e.resolve(target).partition('#')
+        raw,_,_=target.partition('#')
+        rid,sep,anchor=(target if raw in setting_records else e.resolve(target)).partition('#')
         return base+'records/'+quote(rid,safe='.')+'/'+('#'+quote(anchor,safe='-_.') if sep else '')
     nav=[('Home',base),('Division 12',base+'universe/'),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Adventures',base+'adventures/'),('Glossary',base+'glossary/')]
     assets=output/'assets';assets.mkdir()
@@ -56,7 +60,7 @@ def build(export_dir, output, base):
             chs+=branch(c['title'],path,ss)
         rule_parts+=branch(part['title'],f'rulebook/{part["id"]}/',chs)
     rule_nav=view('explore',navlink('Rulebook','rulebook/'))+branch('Rulebook','rulebook/',rule_parts,True)
-    field_nav=branch('Field Guide','field-guide/',''.join(view('play',navlink(sec['title'],'field-guide/'+sec['id']+'/')) if sec['id'] in MECHANICAL_CATALOGS else navlink(sec['title'],'field-guide/'+sec['id']+'/') for sec in e.navigation['field_guide']['sections']))
+    field_nav=branch('Field Guide','field-guide/',''.join(view('play',navlink(title,'field-guide/'+key+'/')) if play else navlink(title,'field-guide/'+key+'/') for key,title,play in portal))
     navigation_html=navlink('Home','')+setting_nav+rule_nav+field_nav+navlink('Adventures','adventures/')+navlink('Glossary','glossary/')+'<label class="st-mode-control"><input type="checkbox" data-reader-toggle checked> Show game mechanics</label>'
 
     data={'glossary':e.navigation['glossary'],'records':search_records(e),'aliases':e.aliases}
@@ -83,6 +87,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             'footer_html':footer(context),
             'site_footer_html':site_footer(related,base,rights_notice=config['fan_project_notice']),
         }
+        if home:metadata['home_intro_html']=article(source_text({'source':'approved-setting-introduction.md','sections':['Welcome to Division 12'],'omit_section_headings':True}),'Welcome to Division 12',route)
         p.write_text('---\n'+yaml.safe_dump(metadata,allow_unicode=True,sort_keys=False,width=100000)+'---\n'+content,encoding='utf-8')
     def links(ids):
         return '<ul>'+''.join(f'<li data-reader-view="play"><a href="{esc(route(r))}">{esc(e.records[e.resolve(r).split("#")[0]]["metadata"]["title"])}</a></li>' for r in ids)+'</ul>'
@@ -119,6 +124,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         audience=classification(rid,meta,summary)
         reading_info[rid]={'audience':audience,'explore_summary':summary,'explore_html':descriptive,'explore_text':html.fragment_fromstring(descriptive,create_parent='div').text_content() if descriptive else ''}
         data['records'][rid].update(reading_info[rid])
+        if audience=='setting':data['records'][rid]['category']='Division 12'
         if rid=='species.vulcan':
             # Replace only each known derived trait table, checking its actual rows against export associations.
             for anchor,key in groups.items():
@@ -142,6 +148,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             full_body=view('explore',descriptive or '<p>Descriptive material is not yet available.</p>')+view('play',full_body)
         aside=view('play',package_ap(meta['stats']['package_ap'])) if rid=='species.vulcan' else None
         content=crumbs(rid,meta)+major_heading(meta['title'],label,id=rid,aside_html=aside)+full_body
+        setting_related=[key for key,r in setting_records.items() if rid in r.get('related',[])]
+        if setting_related:content+=related_content(setting_related,setting_records,e,route)
         page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage,full=audience=='mechanical')
     def mini(rid):
         rid=e.resolve(rid).split('#')[0]
@@ -161,7 +169,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         return mini_entry(meta,route(rid),detail)
     for r,d in data['records'].items():d['mini']=mini(r)
     render_architecture(e,architecture,review,page,route,base,mini,bodies,data['records'])
-    setting_pages(e,page,base,route,reading_info,data['records'])
+    setting_pages(e,page,base,route,reading_info,data['records'],portal)
+    render_setting_catalogs(setting_cats,setting_records,e,page,route,base,data['records'])
     # Contextual definitions reuse actual selected prose, even where the RPG term points to a Trait.
     for g in data['glossary']:
         target=e.resolve(g['primary_target']).split('#')[0]
@@ -178,7 +187,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         if not g['explore_summary']:g['explore_target']=None
     page(Path('.'),'Home',listing('Division 12','Discover a Universe of Endless Wonder',''),home=True)
     sections=e.navigation['field_guide']['sections']
-    page(Path('field-guide'),'Field Guide',listing('Field Guide','Division 12','<div class="st-filter-bar"><button type="button" data-catalog-search>Search Field Guide</button></div><div class="st-portal">'+''.join(f'<a '+('data-reader-view="play" ' if s['id'] in MECHANICAL_CATALOGS else '')+f'href="{base}field-guide/{s["id"]}/">{esc(s["title"])}</a>' for s in sections)+'</div>'))
+    page(Path('field-guide'),'Field Guide',listing('Field Guide','Division 12','<div class="st-filter-bar"><a href="'+base+'universe/peoples/">The Galaxy</a><button type="button" data-catalog-search>Search Field Guide</button></div>'+catalog_portal(portal,base)))
+    page(Path('field-guide')/'artifacts-anomalies','Artifacts & Anomalies',listing('Artifacts & Anomalies','Field Guide',catalog_portal([('artifacts','Artifacts',False),('anomalies-phenomena','Anomalies & Phenomena',False)],base)),context='Field Guide')
     for s in sections:
         rows=[]; filters=set()
         for r in s['record_ids']:

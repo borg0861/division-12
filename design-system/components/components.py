@@ -199,9 +199,9 @@ def profile_facts(metadata):
 def catalog_card(metadata,href):
     kind=MANIFEST['record_families'][metadata['type']]['label']
     return f'<article class="st-card" data-record-id="{esc(metadata["id"])}"><span class="st-card-kind">{esc(kind)}</span><h3><a href="{esc(href)}" data-record-ref="{esc(metadata["id"])}">{esc(metadata["title"])}</a></h3><p>{esc(metadata.get("summary",""))}</p></article>'
-def mini_entry(metadata,href,detail_html='',explore_summary=None,explore_detail=''):
+def mini_entry(metadata,href,detail_html='',explore_summary=None,explore_detail='',kind=None):
     """Compact native disclosure with canonical summary, facts and permanent destination."""
-    kind=MANIFEST['record_families'][metadata['type']]['label']
+    if kind is None:kind=MANIFEST['record_families'][metadata['type']]['label']
     summary=esc(metadata.get("summary",""))
     details=profile_facts(metadata)+detail_html
     if explore_summary is not None:

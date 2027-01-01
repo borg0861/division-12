@@ -51,7 +51,7 @@
     const explore=()=>mode==='explore';
     const modeData=()=>{
       if(!explore())return data;
-      const records=Object.fromEntries(Object.entries(data.records||{}).filter(([,r])=>r.audience==='setting'||r.audience==='shared').map(([id,r])=>[id,{...r,summary:r.explore_summary||'',search_text:r.explore_text||'',category:r.audience==='setting'?'Division 12':r.category}]));
+      const records=Object.fromEntries(Object.entries(data.records||{}).filter(([,r])=>r.audience==='setting'||r.audience==='shared').map(([id,r])=>[id,{...r,summary:r.explore_summary||'',search_text:r.explore_text||'',category:r.category}]));
       const glossary=(data.glossary||[]).filter(g=>g.explore_target&&g.explore_summary).map(g=>({...g,primary_target:g.explore_target,targets:[g.explore_target],summary:g.explore_summary}));
       return {...data,records,glossary};
     };

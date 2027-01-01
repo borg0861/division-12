@@ -1,28 +1,51 @@
-# Curated setting reading sequence; no new facts or duplicated rules.
+# Explicit source mapping. Editorial docs are not copied wholesale into the output.
 chapters:
 - id: welcome
   title: Welcome to Division 12
-  records: [rule.foundation-15-1-the-mandate]
+  source: approved-setting-introduction.md
+  sections: [Welcome to Division 12]
 - id: starfleet
   title: Starfleet and the Federation
-  # Current source covers custodial traditions and Federation administration.
-  records: [rule.foundation-15-6-the-principal-facility-and-satellite-sites]
+  source: approved-setting-introduction.md
+  sections: [The United Federation of Planets, Starfleet]
 - id: special-collections
-  title: Special Collections
-  records: [rule.foundation-15-4-special-collections, rule.foundation-15-5-historical-succession]
+  title: Division 12 and Special Collections
+  source: approved-setting-introduction.md
+  sections: [Division 12, Special Collections]
+- id: history
+  title: History and Heritage
+  source: setting-history-chapter.md
+  references:
+  - {title: "Warehouse 13: Buried — SYFY", url: "https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried"}
+  - {title: "Warehouse 13: Endless — SYFY", url: "https://www.syfy.com/warehouse-13/season-5/blogs/episode-recap-endless"}
+  - {title: "First Contact Day — StarTrek.com", url: "https://www.startrek.com/news/45-years-from-today-first-contact-day"}
+  - {title: "The Federation — StarTrek.com", url: "https://www.startrek.com/en-un/get-to-know"}
+- id: organization
+  title: Division 12 Today
+  source: setting-organization-chapter.md
 - id: artifacts
   title: Artifacts and Anomalies
-  records: [rule.foundation-15-2-what-makes-an-artifact]
-  catalogs: [artifacts, anomalies-phenomena]
-- id: peoples
-  title: The Peoples of the Galaxy
-  catalogs: [species, lifeforms-individuals]
-- id: technology
-  title: Technology and Exploration
-  catalogs: [equipment, starships]
+  source: approved-setting-introduction.md
+  sections: [Artifacts and Anomalies]
+  chapters: [artifact-research]
+  catalogs: [artifacts-anomalies]
+- id: artifact-research
+  title: Understanding Artifacts and Anomalies
+  source: setting-artifacts-and-anomalies-chapter.md
 - id: life
   title: Life in Division 12
-# Explicit fictional definitions available in already-approved Vulcan descriptive prose.
+  source: approved-setting-introduction.md
+  sections: [Life in Division 12]
+- id: technology
+  title: Technology and Exploration
+  records: []
+  catalogs: [equipment, starships]
+- id: peoples
+  title: The Galaxy
+  source: approved-galaxy-field-guide.md
+  sections: [Reader-facing introduction]
+  omit_section_headings: true
+  catalogs: [species, civilizations, worlds-locations, organizations, equipment, starships, lifeforms-individuals, artifacts-anomalies, notable-people]
 glossary:
   Mind Meld:
     record: species.vulcan
