@@ -18,4 +18,4 @@ The destruction of Romulus and subsequent dispersal of its people create especia
 
 **Further reading:** [Vulcans and Romulans: A Primer on Unification](https://www.startrek.com/news/vulcans-and-romulans-a-primer-on-unification); [The Tal Shiar](https://www.startrek.com/news/the-most-influential-tal-shiar-moments-ranked).
 
-*Editorial draft: the Directorate of Sealed Studies and its practices are proposed original lore.*
+*Approved original Division 12 lore and editorial entry; website integration remains pending.*
