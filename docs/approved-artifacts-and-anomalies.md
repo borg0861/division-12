@@ -50,6 +50,13 @@
 - Retain the four canonical custody/use classifications: Minor Artifact, Artifact, Restricted Artifact and Integrated Artifact. They describe management and authorized use rather than inherent power, danger or a security classification hierarchy. Mechanical treatment remains governed by the Rulebook.
 - Preservation does not imply indefinite isolation. Where properties are sufficiently understood and use is safe, ethical and authorized, Special Collections welcomes opportunities for research and public benefit. The universal translator is the sole confirmed Integrated Artifact established in the current canonical material; additional examples would require development and approval.
 
+## Context determines significance
+
+- An artifact's known properties do not prescribe its narrative or ethical significance. The circumstances of use, environment, user intentions, affected people and available technologies determine whether those properties make it a curiosity, a threat, a useful tool, or several of these simultaneously.
+- Do not impose permanent benevolent, malevolent or harmless narrative categories. Describe properties, known consequences, provenance, historical uses and current custody; assess individual risks and determine appropriate custody in context. Preserve existing custody/use classifications and game mechanics.
+- For GMs, changes in circumstances around an established artifact can create new adventures without changes to its powers. Era-specific circumstances and custody can change even where effects remain the same.
+- Record the historical Warehouse legacy and approved carryovers in [Warehouse 13 artifact continuity](approved-warehouse-13-artifacts.md). The [seven historical cases](approved-historical-cases.md) illustrate these principles, including cases resolved without discovering an actual artifact.
+
 The [reader-facing chapter draft](setting-artifacts-and-anomalies-chapter.md) draws on these approved continuity decisions.
 
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.

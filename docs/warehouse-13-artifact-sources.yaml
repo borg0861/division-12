@@ -1,0 +1,28 @@
+# Source references for the initial legacy catalog.
+# Original Division 12 continuity is recorded separately in approved-warehouse-13-artifacts.md.
+sources:
+  syfy-artifact-guide:
+    title: "Warehouse 13: Artifact Guide"
+    url: "https://www.syfy.com/warehouse-13/photos/warehouse-13-artifact-guide"
+    publisher: "SYFY"
+  syfy-recognizable-artifacts:
+    title: "Warehouse 13: The 7 coolest artifacts & gadgets"
+    url: "https://www.syfy.com/syfy-wire/warehouse-13-ranking-the-syfy-series-7-coolest-artifacts"
+    publisher: "SYFY"
+  syfy-time-will-tell:
+    title: "Episode Recap: Time Will Tell"
+    url: "https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-time-will-tell"
+    publisher: "SYFY"
+  wired-gadgets:
+    title: "First Look: Steampunk Gadgets Go Wild in Warehouse 13"
+    url: "https://www.wired.com/2009/06/first-look-steampunk-gadgets-go-wild-in-warehouse-13/"
+    publisher: "WIRED"
+entries:
+  magellan-astrolabe: [syfy-artifact-guide, syfy-recognizable-artifacts]
+  lewis-carroll-looking-glass: [syfy-recognizable-artifacts]
+  maelzel-metronome: [syfy-artifact-guide]
+  phoenix: [syfy-time-will-tell]
+  harriet-tubman-thimble: [syfy-recognizable-artifacts]
+  hg-wells-corsican-vest: [syfy-recognizable-artifacts]
+  farnsworth: [syfy-artifact-guide, syfy-recognizable-artifacts, wired-gadgets]
+  tesla: [syfy-recognizable-artifacts, wired-gadgets]
