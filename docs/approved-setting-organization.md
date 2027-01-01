@@ -59,4 +59,10 @@
 - Modern cataloging is sophisticated and generally excellent, but the integration of older records is ongoing, especially for the much older Vulcan collections. Incomplete knowledge of particular holdings is not evidence of general institutional incompetence.
 - Some artifacts are incompatible with technology; their labeling and inventory must be performed manually. Preserve practical low-tech alternatives alongside advanced Federation infrastructure. Specific object effects and catalog procedures remain open.
 
+## Satellite facilities
+
+- Distributed facilities include regional offices, research facilities, local repositories, containment sites and observation posts. Their scale ranges from one researcher to substantial staffed installations.
+- Retain existing canonical reasons for local custody and satellite containment; not every artifact can or should be relocated to the Warehouse.
+- Satellite facilities have considerable local autonomy while operating under common Special Collections standards. Staffing, procedures and appearance reflect the facilities' circumstances and host cultures. Their mundane concealment and security follow established principles without requiring identical infrastructure.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
