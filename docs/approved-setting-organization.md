@@ -65,4 +65,10 @@
 - Retain existing canonical reasons for local custody and satellite containment; not every artifact can or should be relocated to the Warehouse.
 - Satellite facilities have considerable local autonomy while operating under common Special Collections standards. Staffing, procedures and appearance reflect the facilities' circumstances and host cultures. Their mundane concealment and security follow established principles without requiring identical infrastructure.
 
+## Associate agent community
+
+- Former active agents retain lifelong induction obligations and automatically become associates under the existing canonical rules. They may pursue other careers or retire, and their active service need not be lifelong.
+- Associates may report anomalies, share expertise, recommend recruits, facilitate introductions and cooperation, and be recalled for relevant special service. They do not automatically retain access to facilities, current records, intelligence or artifacts; specific authorization remains necessary.
+- Personal friendships and connections with former colleagues and the Caretaker can endure long after active service. The resulting interstellar network is an organic community of shared experience rather than a deliberate institutional infiltration program.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
