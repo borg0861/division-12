@@ -8,4 +8,11 @@
 - Except when bad actors have come into power, the resulting appointments tend to be people with whom the Caretaker can work effectively. Their relationship can include candid disagreement; cooperation does not require identical views or automatic deference.
 - Preserve both the director's legitimate administrative authority and the Caretaker's unique custodial role. The Caretaker does not exercise formal Starfleet command.
 
+## Personnel and civilian recruitment
+
+- Special Collections routinely recruits both existing Starfleet personnel and people from civilian backgrounds for field work. Civilian recruits are not limited to consulting or laboratory roles.
+- Most recruits entering from civilian life receive the requisite basic training and are appointed to a Starfleet warrant officer rank. This is a specialist entry path, not an honorary title; once appointed, they are Starfleet personnel. Civilian field agents who do not take a warrant remain possible.
+- The warrant officer approach recognizes specialist expertise without requiring the conventional Starfleet officer-training route. The specific warrant grades, equivalencies, training curriculum and career progression are left open.
+- This is an organizational and narrative decision, not a new AP cost, mechanical qualification, clearance grant or alteration to permanent-command requirements. Preserve established field certification and the distinction between rank, assignment and clearance.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
