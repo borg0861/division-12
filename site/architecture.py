@@ -44,10 +44,16 @@ def section_path(part,chapter,section):
 def render_architecture(e,config,review,page,route,base,mini,body_for,search_data):
     from components import major_heading,subheading,esc,reading_links
     from lxml import html
+    from editorial import reading_body
+    from components import destination_card
+    editorial=yaml.safe_load(Path(__file__).with_name('reading_intros.yaml').read_text())
     def url(path):
         return base+path.as_posix().rstrip('/')+'/'
     def para(text):
         return '<p>'+esc(text)+'</p>' if text else ''
+    def synopsis(key,fallback=''):
+        text=editorial.get(key,fallback) or ''
+        return re.split(r'(?<=[.!?])\s+',text,maxsplit=1)[0]
     def label_link(title,href): return f'<a href="{esc(href)}">{esc(title)}</a>'
     def list_links(items):
         return '<ul>'+''.join('<li>'+label_link(t,u)+'</li>' for t,u in items)+'</ul>'
@@ -70,14 +76,15 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
     def section_links(p,c):
         return [(s['title'],url(section_path(p,c,s))+('' if c.get('split') else '#'+s['id'])) for s in c['sections']]
     def contents(p,c):
-        return list_links(section_links(p,c))
+        return '<div class="st-rulebook-contents">'+''.join(destination_card(s['title'],u,synopsis(s['id'],s.get('intro',''))) for s,(_,u) in zip(c['sections'],section_links(p,c)))+'</div>'
     def catalog_links(keys):
         if not keys:return ''
         return '<div class="st-filter-bar">'+''.join(label_link('Browse '+sections[k]['title'],base+'field-guide/'+k+'/') for k in keys)+'</div>'
     def render_section(s,number,standalone=False):
-        out='' if standalone else subheading(s['title'],number,id=s['id'])
-        out+=para(s.get('intro'))
-        if s.get('note'):out+='<p class="st-subtle">'+esc(s['note'])+'</p>'
+        out='' if standalone else subheading(s['title'],id=s['id'])
+        intro=editorial.get(s['id'],s.get('intro'))
+        out+=('<p class="st-chapter-lead">'+esc(intro)+'</p>') if intro else ''
+        if s.get('note') and 'not yet available' not in s['note']:out+='<p class="st-subtle">'+esc(s['note'])+'</p>'
         if s.get('excerpt'):
             root=html.fragment_fromstring(body_for['reference.getting-started'])
             if s['excerpt']=='intro':
@@ -98,11 +105,14 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
                 n.set('id',r+'--'+n.get('id'))
             for a in root.xpath('.//a[starts-with(@href,"#")]'):
                 a.set('href','#'+r+'--'+a.get('href')[1:])
-            for n in root.xpath('.//h2|.//h3|.//h4|.//h5'):
-                n.tag='h'+str(min(6,int(n.tag[1])+1))
-            out+='<section class="st-record-section">'+subheading(metadata['title'],id=r)+f'<p class="st-subtle">{label_link("Permanent rule reference",route(r))}</p>'+html.tostring(root,encoding='unicode')+'</section>'
+            reading_body(root)
+            # Keep direct references available, but no boilerplate link between
+            # the heading and its first paragraph. Each record still has its
+            # stable chapter anchor and standalone URL.
+            heading=f'<h{2 if standalone else 3} class="st-reading-topic" id="{esc(r)}">{esc(metadata["title"])}<a class="st-topic-link" href="{esc(route(r))}" aria-label="Open {esc(metadata["title"])} separately" title="Open this topic separately">↗</a></h{2 if standalone else 3}>'
+            out+='<section class="st-record-section st-reading-topic-section">'+heading+html.tostring(root,encoding='unicode')+'</section>'
         if s['links']:
-            out+='<div class="st-trait-list">'+''.join(mini(r) for r in s['links'])+'</div>'
+            out+='<nav class="st-chapter-more" aria-label="Further reading"><h4>Further reading</h4><div class="st-rulebook-contents">'+''.join(destination_card(e.records[r]['metadata']['title'],route(r),e.records[r]['metadata'].get('summary','')) for r in s['links'])+'</div></nav>'
         if s.get('recommendations'):
             out+=subheading('Division recommendations')+para('These are examples of useful training drawn from existing Qualification profiles, not requirements for belonging to a division or holding an assignment. The listed ratings are prerequisites only if you choose to purchase the corresponding Qualification; station and permanent command rules still apply.')
             for title,qualifications in (
@@ -116,31 +126,32 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
     toc=''
     for pi,p in enumerate(parts,1):
         pp=root/p['id']; pu=url(pp)
-        toc+=f'<details open><summary>Part {pi}. {esc(p["title"])}</summary><p>{label_link("Part overview",pu)}</p><div class="st-chapter-list">'
+        toc+=f'<section class="st-rulebook-part"><h2>{label_link(p["title"],pu)}</h2>{para(p.get("intro"))}<div class="st-rulebook-contents">'
         part_list=''
         for ci,c in enumerate(p['chapters'],1):
             cp=chapter_path(p,c); cu=url(cp); num=f'{pi}.{ci}'
             title=c['title']; crumb=[('Home',base),('Rulebook',root_url),(p['title'],pu),(title,None)]
-            before,after=header(title,f'Chapter {num}',crumb,*adjacent(cu))
-            toc+=f'<details><summary>{num} {esc(title)}</summary><p>{label_link("Read chapter",cu)}</p>{contents(p,c)}</details>'
-            part_list+=subheading(title,num)+para(c.get('intro'))+f'<p>{label_link("Read chapter",cu)}</p>'+contents(p,c)
-            main=before+para(c.get('intro'))
+            before,after=header(title,p['title'],crumb,*adjacent(cu))
+            toc+=destination_card(title,cu,synopsis(c['id'],c.get('intro','')))
+            part_list+=destination_card(title,cu,synopsis(c['id'],c.get('intro','')))
+            intro=editorial.get(c['id'],c.get('intro'))
+            main=before+('<p class="st-chapter-lead">'+esc(intro)+'</p>' if intro else '')
             if c.get('split'):
                 if c.get('checklist'):
-                    main+='<p>Follow these steps in order. Your progress stays in this browser.</p><ol class="st-checklist">'+''.join(f'<li><input type="checkbox" data-creation-step="{esc(s["id"])}" aria-label="Completed {esc(s["title"])}">{label_link(s["title"],u)}</li>' for s,(_,u) in zip(c['sections'],section_links(p,c)))+'</ol>'
+                    main+=f'<p>Work through the steps in order. You can check them off as you go; your progress stays in this browser.</p><div class="st-creation-progress" role="status"><span data-creation-progress>0 of {len(c["sections"])} steps complete</span><progress data-creation-meter value="0" max="{len(c["sections"])}" aria-label="Character creation progress"></progress></div><ol class="st-checklist">'+''.join(f'<li><span class="st-step-number" aria-hidden="true">{i:02}</span><div>{label_link(s["title"],u)}{para(synopsis(s["id"],s.get("intro")))}</div><input type="checkbox" data-creation-step="{esc(s["id"])}" aria-label="Completed {esc(s["title"])}"></li>' for i,(s,(_,u)) in enumerate(zip(c['sections'],section_links(p,c)),1))+'</ol>'
                 else:main+=contents(p,c)
                 for si,s in enumerate(c['sections'],1):
                     sp=section_path(p,c,s); su=url(sp)
-                    sb,sa=header(s['title'],f'Chapter {num}',crumb[:-1]+[(title,cu),(s['title'],None)],*adjacent(su))
+                    sb,sa=header(s['title'],title,crumb[:-1]+[(title,cu),(s['title'],None)],*adjacent(su))
                     page(sp,s['title'],sb+render_section(s,f'{num}.{si}',True)+sa,context=title,onpage=[(e.records[r]['metadata']['title'],'#'+r) for r in s['records']])
-                    search_page('page:'+sp.as_posix(),s['title'],s.get('intro',''),sp,'Rulebook')
+                    search_page('page:'+sp.as_posix(),s['title'],editorial.get(s['id'],s.get('intro','')),sp,'Rulebook')
             else:
                 for si,s in enumerate(c['sections'],1):main+=render_section(s,f'{num}.{si}')
             page(cp,title,main+after,context=p['title'],onpage=[] if c.get('split') else [(s['title'],'#'+s['id']) for s in c['sections']])
-            search_page('page:'+cp.as_posix(),title,c.get('intro',''),cp,'Rulebook')
-        toc+='</div></details>'
-        pb,pa=header(p['title'],f'Part {pi}',[('Home',base),('Rulebook',root_url),(p['title'],None)],following=(p['chapters'][0]['title'],url(chapter_path(p,p['chapters'][0]))))
-        page(pp,p['title'],pb+para(p.get('intro'))+part_list+pa,context='Rulebook')
+            search_page('page:'+cp.as_posix(),title,editorial.get(c['id'],c.get('intro','')),cp,'Rulebook')
+        toc+='</div></section>'
+        pb,pa=header(p['title'],'Rulebook',[('Home',base),('Rulebook',root_url),(p['title'],None)],following=(p['chapters'][0]['title'],url(chapter_path(p,p['chapters'][0]))))
+        page(pp,p['title'],pb+para(p.get('intro'))+'<div class="st-rulebook-contents">'+part_list+'</div>'+pa,context='Rulebook')
         search_page('page:'+pp.as_posix(),p['title'],p.get('intro',''),pp,'Rulebook')
     legacy={
         'action-economy':'playing/time-space-actions','action-resolution':'playing/core','combat':'playing/encounters/combat',
@@ -151,8 +162,8 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
         'foundation-7':'technology/vessels','foundation-8':'character/creation/attributes','foundation-9':'character/creation/skills',
         'health-survival':'playing/health','heroic-resources':'playing/core','reactions-hazards':'playing/health/conditions-and-hazards'}
     assert set(legacy)==set(e.navigation['chapters'])
-    legacy_html='<details><summary>Previous chapter links</summary><ul>'+''.join(f'<li id="{esc(k)}">{label_link(e.navigation["chapters"][k]["title"],base+"rulebook/"+v+"/")}</li>' for k,v in legacy.items())+'</ul></details>'
-    page(root,'Rulebook',major_heading('Rulebook','Division 12')+'<div class="st-chapter-list">'+toc+legacy_html+'</div>')
+    legacy_html='<details class="st-legacy-index"><summary>Find an older chapter link</summary><ul>'+''.join(f'<li id="{esc(k)}">{label_link(e.navigation["chapters"][k]["title"],base+"rulebook/"+v+"/")}</li>' for k,v in legacy.items())+'</ul></details>'
+    page(root,'Rulebook',major_heading('Rulebook','Division 12')+'<p class="st-chapter-lead">Whether you are making your first character or looking up a rule mid-adventure, start with the chapter that fits what you are doing. The Field Guide and Glossary are always close at hand.</p><div class="st-rulebook-index">'+toc+legacy_html+'</div>')
     # No fictitious adventure is published. Canonical practice scenes are clearly distinct.
     ap=Path('adventures')
     practice=[r for r in e.records if r.startswith(('reference.playtest-','reference.quick-playtest-','reference.mixed-scale-playtest-'))]

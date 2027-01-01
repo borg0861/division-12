@@ -12,6 +12,7 @@ from adapter import Export, render_body, search_records
 from components import mini_entry, profile_facts, reading_links
 from architecture import load, render_architecture, section_path
 from context_links import linker
+from editorial import publication_references, finish_publication
 from setting_content import load_setting, render_setting_catalogs, related_content, catalog_portal, article, source_text
 from reading_mode import extract, classification, view, setting_pages, MECHANICAL_CATALOGS, SETTING, SHARED, sentences, descriptive_links
 
@@ -32,6 +33,7 @@ def build(export_dir, output, base):
     nav=[('Home',base),('Division 12',base+'universe/'),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Adventures',base+'adventures/'),('Glossary',base+'glossary/')]
     assets=output/'assets';assets.mkdir()
     shutil.copytree(DESIGN/'styles',assets/'styles')
+    shutil.copyfile(DESIGN/'assets/brand/division-12.webp',assets/'division-12.webp')
     shutil.copyfile(DESIGN/'components/interactions.js',assets/'interactions.js')
     # Preserve the exact embedded sprite once per document without duplicating megabytes of pigment:
     # the existing sprite artwork and three texture bytes are unchanged, with local texture URLs.
@@ -82,8 +84,9 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             'entry_url':route(e.navigation['entry_record']),
             'permalink':'/' if path==Path('.') else '/'+path.as_posix()+'/',
             'render_with_liquid':False,
-            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base,navigation_html=navigation_html),
-            'artwork':artwork, 'side_nav_html':side_nav(onpage),
+            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base,navigation_html=navigation_html,brand_src=base+"assets/division-12.webp"),
+            'artwork':artwork, 'side_nav_html':side_nav(onpage), 'has_side_nav':bool(onpage),
+            'page_kind':'home' if home else 'rulebook' if str(path).startswith('rulebook') else 'catalog' if str(path).startswith('field-guide') else 'explore' if str(path)=='universe' else 'article',
             'footer_html':footer(context),
             'site_footer_html':site_footer(related,base,rights_notice=config['fan_project_notice']),
         }
@@ -117,7 +120,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
     for rid,entry in e.records.items():
         meta,source=e.read(rid);related=[]
         rendered=render_body(source,meta,route,related=related)
-        body=add_context(html.fragment_fromstring(rendered),rid)
+        body=add_context(publication_references(html.fragment_fromstring(rendered),e,route,base),rid)
         bodies[rid]=html.tostring(body,encoding='unicode')
         summary,descriptive=extract(rid,meta,bodies[rid])
         descriptive=descriptive_links(descriptive,reading_config,route)
@@ -135,7 +138,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
                 for a in assoc:
                     tr=a['trait_ref'];tm,ts=e.read(tr)
                     detail=render_body(ts,tm,route,anchor_policy=lambda anchor:tr+'--'+anchor,heading_offset=2,related=related)
-                    detail+=f'<p><a href="{esc(route(tr))}">Full trait record</a></p>'
+                    detail=html.tostring(publication_references(html.fragment_fromstring(detail),e,route,base),encoding='unicode')
+                    detail+=f'<p><a href="{esc(route(tr))}">Read the full trait</a></p>'
                     entries.append(trait_entry(a['title'],notation(a['rating_display']),a['summary'],detail))
                 replacement=html.fragment_fromstring(trait_list(entries));replacement.tail=wrapper.tail;wrapper.getparent().replace(wrapper,replacement)
         onpage=[(h.text_content().strip(),'#'+h.get('id')) for h in body.xpath('./h2[@id]|./h3[@id]')]
@@ -151,7 +155,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         setting_related=[key for key,r in setting_records.items() if rid in r.get('related',[])]
         if setting_related:content+=related_content(setting_related,setting_records,e,route)
         page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage,full=audience=='mechanical')
-    def mini(rid):
+    def mini(rid,show_kind=True):
         rid=e.resolve(rid).split('#')[0]
         meta=e.records[rid]['metadata']
         # Small skills/stunts can be used without leaving the current view. Avoid
@@ -165,8 +169,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
                 detail=html.tostring(node,encoding='unicode')
         info=reading_info[rid]
         if info['audience']!='mechanical':
-            return mini_entry(meta,route(rid),detail,info['explore_summary'],info['explore_html'] or '<p>Descriptive material is not yet available.</p>')
-        return mini_entry(meta,route(rid),detail)
+            return mini_entry(meta,route(rid),detail,info['explore_summary'],info['explore_html'] or '<p>Descriptive material is not yet available.</p>',show_kind=show_kind)
+        return mini_entry(meta,route(rid),detail,show_kind=show_kind)
     for r,d in data['records'].items():d['mini']=mini(r)
     render_architecture(e,architecture,review,page,route,base,mini,bodies,data['records'])
     setting_pages(e,page,base,route,reading_info,data['records'],portal)
@@ -201,7 +205,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             if isinstance(stats.get('keywords'),list):tags.extend(str(x) for x in stats['keywords'])
             filters.update(tags)
             art_html=f'<img class="st-catalog-art" src="{base}assets/vulcan.webp" alt="Vulcans overlook a red desert landscape" loading="lazy">' if r=='species.vulcan' and art.exists() else ''
-            rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r)}</div>')
+            rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r,show_kind=s["id"]!="species")}</div>')
         mode='st-catalog-gallery' if s['id'] in ('species','starships','lifeforms-individuals','artifacts') else 'st-trait-list'
         controls='<div class="st-filter-bar"><label>Find an entry <input type="search" data-catalog-query></label><label>Filter <select data-catalog-filter><option value="">All entries</option>'+''.join(f'<option>{esc(t)}</option>' for t in sorted(filters))+'</select></label><span role="status" data-catalog-count></span></div>'
         page(Path('field-guide')/s['id'],s['title'],reading_links([('Home',base),('Field Guide',base+'field-guide/'),(s['title'],None)])[0]+listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'),full=s['id'] in MECHANICAL_CATALOGS)
@@ -212,6 +216,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
     for alias in e.aliases:
         target=route(alias);p=output/'records'/alias/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{esc(target)}"><script>location.replace({json.dumps(target)}+location.hash)</script></head><body><a href="{esc(target)}">Continue to the canonical record</a></body></html>')
+    finish_publication(output,e,route,base)
     (output/'.nojekyll').touch()
     print(f'Prepared {len(e.records)} canonical Jekyll pages and {len(e.aliases)} alias redirects.')
 if __name__=='__main__':

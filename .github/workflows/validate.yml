@@ -28,3 +28,14 @@ jobs:
       - run: pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python site/browser_smoke.py --site build/site
+      - run: python site/design_review.py --site build/site --output build/design-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: division-12-design-review
+          path: build/design-review/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: division-12-preview
+          path: build/site/
