@@ -198,7 +198,7 @@
   kind: rule-topic
   primary_target: rule.breaking-points
 - term: Build a character
-  summary: Start with the GM’s AP budget (normally 280), select a species package, buy ratings and Traits, and make character and career choices.
+  summary: Establish campaign expectations and a character concept, then use the standard 280 AP budget for species, attributes, Traits, Skills and other choices.
   source: Foundations §8.1
   targets:
   - rule.foundation-8-1-build-a-hero

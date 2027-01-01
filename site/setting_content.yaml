@@ -1,0 +1,243 @@
+categories:
+- id: civilizations
+  title: Civilizations
+- id: worlds-locations
+  title: Worlds & Locations
+- id: organizations
+  title: Organizations
+- id: notable-people
+  title: Notable People
+references:
+- field-guide-founding-civilizations-sources.yaml
+- field-guide-neighboring-civilizations-sources.yaml
+- field-guide-heritage-civilizations-sources.yaml
+records:
+- id: civilization.united-earth
+  title: United Earth
+  category: civilizations
+  source: field-guide-united-earth.md
+  related:
+  - organization.terrestrial-warehouses
+  - species.human
+- id: organization.terrestrial-warehouses
+  title: The terrestrial Warehouses
+  category: organizations
+  source: field-guide-united-earth.md
+  section: Earth and Division 12
+  related:
+  - civilization.united-earth
+- id: civilization.vulcan
+  title: Vulcan Civilization
+  category: civilizations
+  source: field-guide-vulcan-civilization.md
+  related:
+  - organization.vulcan-artifact-program
+  - species.vulcan
+- id: organization.vulcan-artifact-program
+  title: Vulcan artifact program
+  category: organizations
+  source: field-guide-vulcan-civilization.md
+  section: Vulcan and Division 12
+  related:
+  - civilization.vulcan
+- id: civilization.andorian
+  title: Andorian Civilization
+  category: civilizations
+  source: field-guide-andorian-civilization.md
+  related:
+  - organization.office-of-extraordinary-recoveries
+  - species.andorian
+- id: organization.office-of-extraordinary-recoveries
+  title: Office of Extraordinary Recoveries
+  category: organizations
+  source: field-guide-andorian-civilization.md
+  section: Andoria and Division 12
+  related:
+  - civilization.andorian
+- id: civilization.tellarite
+  title: Tellarite Civilization
+  category: civilizations
+  source: field-guide-tellarite-civilization.md
+  related:
+  - organization.commission-for-exceptional-claims
+  - species.tellarite
+- id: organization.commission-for-exceptional-claims
+  title: Commission for Exceptional Claims
+  category: organizations
+  source: field-guide-tellarite-civilization.md
+  section: Tellar and Division 12
+  related:
+  - civilization.tellarite
+- id: civilization.klingon-empire
+  title: Klingon Empire
+  category: civilizations
+  source: field-guide-klingon-empire.md
+  related:
+  - organization.imperial-office-of-relics
+  - species.klingon
+- id: organization.imperial-office-of-relics
+  title: Imperial Office of Relics
+  category: organizations
+  source: field-guide-klingon-empire.md
+  section: Klingon custodial traditions
+  related:
+  - civilization.klingon-empire
+- id: civilization.romulan-star-empire
+  title: Romulan Star Empire
+  category: civilizations
+  source: field-guide-romulan-star-empire.md
+  related:
+  - organization.directorate-of-sealed-studies
+  - species.romulan
+- id: organization.directorate-of-sealed-studies
+  title: Directorate of Sealed Studies
+  category: organizations
+  source: field-guide-romulan-star-empire.md
+  section: Romulan custodial traditions
+  related:
+  - civilization.romulan-star-empire
+- id: civilization.cardassian-union
+  title: Cardassian Union
+  category: civilizations
+  source: field-guide-cardassian-union.md
+  related:
+  - organization.office-for-preservation-of-cardassian-heritage
+  - species.cardassian
+- id: organization.office-for-preservation-of-cardassian-heritage
+  title: Office for the Preservation of Cardassian Heritage
+  category: organizations
+  source: field-guide-cardassian-union.md
+  section: Cardassian custodial traditions
+  related:
+  - civilization.cardassian-union
+- id: civilization.ferengi-alliance
+  title: Ferengi Alliance
+  category: civilizations
+  source: field-guide-ferengi-alliance.md
+  related:
+  - organization.guild-of-exceptional-appraisers
+- id: organization.guild-of-exceptional-appraisers
+  title: Guild of Exceptional Appraisers
+  category: organizations
+  source: field-guide-ferengi-alliance.md
+  section: Ferengi custodial traditions
+  related:
+  - civilization.ferengi-alliance
+- id: civilization.bajoran
+  title: Bajoran Civilization
+  category: civilizations
+  source: field-guide-bajoran-civilization.md
+  related:
+  - organization.council-of-sacred-custodians
+  - species.bajoran
+- id: organization.council-of-sacred-custodians
+  title: Council of Sacred Custodians
+  category: organizations
+  source: field-guide-bajoran-civilization.md
+  section: Bajor and Special Collections
+  related:
+  - civilization.bajoran
+- id: civilization.trill
+  title: Trill Civilization
+  category: civilizations
+  source: field-guide-trill-civilization.md
+  related:
+  - organization.archive-of-living-histories
+  - species.trill
+- id: organization.archive-of-living-histories
+  title: Archive of Living Histories
+  category: organizations
+  source: field-guide-trill-civilization.md
+  section: Trill and Special Collections
+  related:
+  - civilization.trill
+- id: civilization.betazed
+  title: Betazed Civilization
+  category: civilizations
+  source: field-guide-betazed-civilization.md
+  related:
+  - organization.institute-for-anomalous-perception
+  - species.betazoid
+- id: organization.institute-for-anomalous-perception
+  title: Institute for Anomalous Perception
+  category: organizations
+  source: field-guide-betazed-civilization.md
+  section: Betazed and Special Collections
+  related:
+  - civilization.betazed
+- id: civilization.nivar
+  title: Ni'Var
+  category: civilizations
+  source: field-guide-nivar-civilization.md
+  era: Later Discovery · 32nd century
+  related:
+  - organization.joint-forum-for-custodial-studies
+  - civilization.vulcan
+  - civilization.romulan-star-empire
+- id: organization.joint-forum-for-custodial-studies
+  title: Joint Forum for Custodial Studies
+  category: organizations
+  source: field-guide-nivar-civilization.md
+  era: Later Discovery · 32nd century
+  section: Ni'Var and the custodial traditions
+  related:
+  - civilization.nivar
+- id: organization.division-12
+  title: Division 12
+  category: organizations
+  source: approved-setting-introduction.md
+  section: Division 12
+  related:
+  - organization.special-collections
+- id: organization.special-collections
+  title: Special Collections
+  category: organizations
+  source: approved-setting-introduction.md
+  section: Special Collections
+  related:
+  - organization.division-12
+  - location.special-collections-warehouse
+  - person.thiralen
+- id: location.special-collections-warehouse
+  title: Special Collections Warehouse
+  category: worlds-locations
+  source: setting-organization-chapter.md
+  section: Behind an Ordinary Door
+  related:
+  - organization.special-collections
+  - person.thiralen
+- id: location.boreth
+  title: Boreth
+  category: worlds-locations
+  source: field-guide-klingon-empire.md
+  section: Klingon custodial traditions
+  paragraphs:
+  - 0
+  related:
+  - civilization.klingon-empire
+  - organization.imperial-office-of-relics
+- id: location.bajoran-wormhole
+  title: Bajoran wormhole
+  category: worlds-locations
+  source: field-guide-bajoran-civilization.md
+  section: Bajoran Civilization
+  paragraphs:
+  - 0
+  related:
+  - civilization.bajoran
+- id: person.thiralen
+  title: Thiralen, the Caretaker
+  category: notable-people
+  source: setting-organization-chapter.md
+  section: Leadership and the Caretaker
+  paragraphs:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  related:
+  - civilization.andorian
+  - species.aenar
+  - organization.special-collections
+  - location.special-collections-warehouse

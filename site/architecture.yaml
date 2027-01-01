@@ -1,0 +1,225 @@
+# Short rule IDs below resolve with a rule. prefix. Reference IDs are explicit.
+parts:
+- id: introduction
+  title: Infinite Diversity in Infinite Combinations
+  intro: Discover a Universe of Endless Wonder.
+  chapters:
+  - id: welcome
+    title: Welcome to Division 12
+    intro: Division 12 investigates unexplained phenomena. Adventures make room for discovery, understanding, cooperation, preservation and conflict.
+    sections:
+    - title: What this game is about
+      excerpt: intro
+      links: [reference.getting-started, foundation-15-1-the-mandate]
+  - id: special-collections-intro
+    title: Welcome to Special Collections
+    intro: Special Collections recovers, contains, preserves, studies and oversees approved deployment of artifacts. Induction is voluntary and lifelong.
+    sections:
+    - title: Your first assignment
+      links: [foundation-15-4-special-collections, foundation-15-2-what-makes-an-artifact]
+      note: The full setting chapter includes information your GM may prefer to reveal during play.
+  - id: fundamentals
+    title: Fundamentals of Play
+    sections:
+    - title: Learning at the table
+      excerpt: at-the-table
+      links: [reference.getting-started, action-resolution, dice-pools, stunt-generation, plot-points, reference.quick-playtest-the-failed-transfer]
+- id: character
+  title: Creating and Developing Your Character
+  intro: Establish your group's expectations before building a character. Use a single AP balance from creation through play.
+  chapters:
+  - id: creation
+    title: Guided Character Creation
+    split: true
+    checklist: true
+    sections:
+    - title: Establish Expectations
+      id: expectations
+      intro: Talk with your GM and group about the campaign and character expectations. Assume the standard 280 AP budget.
+      links: [foundation-12-1-starting-ap]
+    - title: Imagine Your Character
+      id: concept
+      intro: Collaborate with your group about who your character is, what they want, and what they do aboard ship or in the field.
+      links: [foundation-8-1-build-a-hero]
+    - title: Species
+      id: species
+      records: [foundation-12-4-species-ledger, foundation-12-5-shared-expressions-and-cultural-choices, foundation-12-6-profiles-and-options]
+      catalogs: [species]
+      links: [foundation-12-2-package-design-advanced-guidance-for-creating-species, foundation-12-3-mixed-ancestry-optional-advanced-rule, foundation-12-8a-artificial-persons-advanced-options]
+    - title: Attributes
+      id: attributes
+      records: [foundation-8-2-price-every-step]
+      links: [foundation-8-1-build-a-hero]
+    - title: Assets and Complications
+      id: traits
+      records: [chapter-10-overview, foundation-10-1-acquisition-and-availability, foundation-10-2-actions-and-initiative, foundation-10-3-personal-movement, foundation-10-4-healing-and-recovery, foundation-10-5-durability-and-damage, foundation-10-6-plot-points-and-exertion, foundation-10-7-luck-and-destiny, foundation-10-8-physiological-complications, foundation-10-9-personal-resources, foundation-10-10-klutz-and-traumatic-responses, foundation-12-8b-supplemental-traits]
+      catalogs: [assets-complications]
+    - title: Skills and Specialties
+      id: skills
+      recommendations: true
+      records: [foundation-9-1-training-and-scope, foundation-9-2-general-skill-catalog, foundation-9-3-professional-qualifications, foundation-12-9-optional-training-and-archetypes]
+      links: [foundation-12-10-starfleet-organization]
+      catalogs: [skills-specialties, archetypes]
+    - title: Starfleet Career
+      id: career
+      records: [foundation-12-10-starfleet-organization, foundation-12-11-rank-authority-and-permanent-command]
+    - title: Finishing Your Character
+      id: finishing
+      records: [foundation-8-1-build-a-hero, foundation-12-7-granted-stunts-from-traits]
+      links: [foundation-11-1-access-and-spending, heroic-tiers, defense-thresholds, injuries, equipment-access]
+      catalogs: [stunts]
+    - title: Continuing Your Journey
+      id: development
+      records: [chapter-13-overview]
+      links: [foundation-8-2-price-every-step, foundation-13-1-encounter-awards, foundation-13-2-session-recognition]
+- id: playing
+  title: Playing the Game
+  intro: Learn to resolve uncertain actions, work together, investigate, negotiate and handle danger.
+  chapters:
+  - id: core
+    title: Core Mechanics
+    split: true
+    sections:
+    - title: Tests and Dice
+      records: [action-resolution, target-numbers, dice-pools, dice-ratings, minimum-results, rounding]
+    - title: Modifiers and Teamwork
+      records: [advantages, step-modifiers, assistance]
+    - title: Plot Points and Stunts
+      records: [plot-points, stunt-generation, consequences, foundation-11-1-access-and-spending, foundation-11-2-conditions-and-durations, foundation-11-3-reading-the-catalog]
+      catalogs: [stunts]
+    - title: Clocks and Interference
+      records: [clocks, artifact-interference]
+  - id: time-space-actions
+    title: Time, Space and Actions
+    sections:
+    - title: Initiative, Activations and Movement
+      records: [initiative, activations, zones, stealth-detection, reactions]
+  - id: encounters
+    title: Encounters
+    split: true
+    sections:
+    - title: Investigation and Exploration
+      records: [foundation-18-1-choose-a-model-for-each-mystery, foundation-18-2-clue-clock, foundation-18-3-test-a-hypothesis, foundation-18-4-new-evidence-and-revised-hypotheses, foundation-18-5-final-attempts-and-catastrophic-discovery, foundation-18-6-player-created-clues, foundation-18-7-experiments-and-exploration]
+    - title: Social Encounters
+      records: [foundation-17-1-choose-the-approach, foundation-17-2-social-combat, foundation-17-3-negotiation, foundation-17-4-offers]
+    - title: Combat
+      records: [attacks, defense-thresholds, called-shots, grappling, restraint]
+  - id: health
+    title: Health and Survival
+    split: true
+    sections:
+    - title: Injury and Recovery
+      records: [injuries, breaking-points, recovery]
+    - title: Conditions and Hazards
+      records: [conditions, saving-throws, hazards, collisions]
+- id: technology
+  title: Technology and Starships
+  chapters:
+  - id: equipment
+    title: Equipment and Requisition
+    split: true
+    sections:
+    - title: Access and Requisition
+      records: [equipment-access, requisition, purchasing-power, consumables-and-division-12]
+      catalogs: [equipment]
+    - title: Equipment in Use
+      records: [equipment-damage, weapon-use, protection, granted-weapon-stunts, explosives]
+  - id: interactions
+    title: Interacting with Technology
+    split: true
+    sections:
+    - title: Common Technology
+      records: [technology-primer, chapter-16-overview, foundation-16-1-replication, foundation-16-2-transporters-and-anomalous-effects, foundation-16-3-sensors-scanners-and-interference, foundation-16-4-force-fields, foundation-16-5-computer-systems]
+    - title: Improvisation and Adaptation
+      records: [foundation-16-6-scientific-improvisation, foundation-16-7-technological-adaptation, foundation-16-8-borg-assimilation, foundation-16-9-synthetic-life-forms]
+  - id: vessels
+    title: Starships and Other Vessels
+    split: true
+    sections:
+    - title: Scale, Stations and Crew
+      records: [foundation-7-1-determine-what-can-be-harmed, foundation-7-2-starframes-and-stations, foundation-7-3-crew-and-movement]
+      catalogs: [starships]
+    - title: Shipboard Conflict and Recovery
+      records: [foundation-7-4-fire-a-salvo, foundation-7-5-shields-hull-and-power, foundation-7-6-zero-hull, foundation-7-7-recovery]
+  - id: construction
+    title: Creating and Developing Starships
+    split: true
+    sections:
+    - title: Starframes and Attributes
+      records: [chapter-19-overview, foundation-19-1-size-and-durability, foundation-19-2-fixed-attributes]
+    - title: Systems and Traits
+      records: [foundation-19-3-systems-and-facilities, foundation-19-4-weapons, foundation-19-5-inherent-starframe-traits, foundation-19-6-stations-and-layout, foundation-19-7-using-reference-configurations, foundation-19-9-exceptional-system-assets]
+    - title: Ship Development
+      records: [foundation-7-8-advancement-and-replacement, foundation-13-3-ship-awards]
+- id: setting
+  title: The World of Division 12
+  chapters:
+  - id: starfleet
+    title: Starfleet and Division 12
+    sections:
+    - title: The Mandate
+      records: [chapter-15-overview, foundation-15-1-the-mandate]
+      links: [foundation-12-10-starfleet-organization]
+  - id: collections
+    title: Special Collections
+    sections:
+    - title: Induction and Facilities
+      records: [foundation-15-4-special-collections, foundation-15-5-historical-succession, foundation-15-6-the-principal-facility-and-satellite-sites]
+  - id: artifacts
+    title: Artifacts and Anomalies
+    sections:
+    - title: Nature and Holdings
+      records: [foundation-15-2-what-makes-an-artifact, foundation-15-7-selected-holdings]
+      catalogs: [artifacts, anomalies-phenomena]
+  - id: life
+    title: Life in Division 12
+    sections:
+    - title: Assignments and Service
+      links: [foundation-15-4-special-collections, foundation-12-11-rank-authority-and-permanent-command]
+      note: Further setting material is not yet available.
+- id: gm
+  title: Running the Game
+  chapters:
+  - id: gm-role
+    title: Being the Game Master
+    sections:
+    - title: Threat and Player Agency
+      records: [threat]
+      links: [reference.getting-started, foundation-12-11-rank-authority-and-permanent-command]
+  - id: campaign
+    title: Establishing Your Campaign
+    sections:
+    - title: Budget, Tier and Awards
+      records: [foundation-12-1-starting-ap, heroic-tiers, foundation-13-1-encounter-awards, foundation-13-2-session-recognition, foundation-12-2-package-design-advanced-guidance-for-creating-species, foundation-12-3-mixed-ancestry-optional-advanced-rule, foundation-12-8a-artificial-persons-advanced-options]
+  - id: adventures
+    title: Creating Adventures
+    sections:
+    - title: Designing a Mystery
+      links: [foundation-18-1-choose-a-model-for-each-mystery, foundation-18-2-clue-clock, foundation-18-7-experiments-and-exploration]
+      note: Broader adventure creation guidance is not yet available.
+  - id: running-artifacts
+    title: Creating and Running Artifacts
+    sections:
+    - title: Artifact Design and Use
+      records: [foundation-15-3-running-artifacts]
+      links: [foundation-15-2-what-makes-an-artifact, artifact-interference]
+  - id: gm-encounters
+    title: Running Encounters
+    sections:
+    - title: Selecting Challenges
+      records: [foundation-14-7-choosing-opposition, foundation-19-8-calibration-notes-for-the-gm]
+      links: [foundation-18-1-choose-a-model-for-each-mystery, foundation-17-1-choose-the-approach]
+  - id: people
+    title: People, Creatures and Adversaries
+    split: true
+    sections:
+    - title: People and Capabilities
+      records: [foundation-14-1-competence, foundation-14-2-categories-and-baselines, foundation-14-3-minion-squads-and-squadrons, foundation-14-4-solos, foundation-14-5-abilities, foundation-14-6-adjusting-an-opponent]
+      catalogs: [lifeforms-individuals, anomalies-phenomena]
+    - title: NPC Vessels
+      records: [foundation-14-8-adversary-vessels, foundation-14-9-example-vessel-abilities]
+      catalogs: [starships]
+review_only:
+- foundation-10-11-checkpoint-and-open-work
+- foundation-11-4-playtest-checks
+- foundation-12-8-balance-checks-and-next-work

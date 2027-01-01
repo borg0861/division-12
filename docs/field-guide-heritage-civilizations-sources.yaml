@@ -1,0 +1,44 @@
+# Editorial source map; paths are not canonical IDs.
+# Official source content checked via web search; live advertising/pop-ups not verified.
+entries:
+  field-guide-bajoran-civilization.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/deep-space-nine-modern-balance-science-religion
+        scope: Bajoran faith and relationship with scientific inquiry
+      - url: https://www.startrek.com/news/tiny-gods
+        scope: Prophets and Orbs
+    original_proposals:
+      - Council of Sacred Custodians and custodial network
+  field-guide-trill-civilization.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/trill-history-101
+        scope: joining and ethical questions
+      - url: https://www.startrek.com/news/how-ezri-dax-reinvented-the-replacement-character
+        scope: identity and continuity
+    division_12_sources:
+      - ../canonical/rules/foundation-15-7-selected-holdings.md
+    original_proposals:
+      - Archive of Living Histories and memory-centered investigation
+  field-guide-betazed-civilization.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/deanna-troi-paved-the-way-for-those-of-us-who-never-felt-like-we-belonged
+        scope: cultural diversity and empathic abilities
+      - url: https://www.startrek.com/news/recap-507-discovery-erigah
+        scope: empathic investigation
+    division_12_sources:
+      - ../canonical/rules/foundation-15-7-selected-holdings.md
+    original_proposals:
+      - Institute for Anomalous Perception and consent-centered research
+  field-guide-nivar-civilization.md:
+    era: later-discovery
+    franchise_sources:
+      - url: https://www.startrek.com/news/with-nivar-discovery-pays-homage-to-an-original-star-trek-fanzine
+        scope: reunification and planetary name
+      - url: https://www.startrek.com/news/recap-star-trek-discovery-all-is-possible
+        scope: return to Federation
+    division_12_sources:
+      - field-guide-vulcan-civilization.md
+      - field-guide-romulan-star-empire.md
+    original_proposals:
+      - Joint Forum for Custodial Studies
+      - Reconciliation of Vulcan and Romulan research traditions

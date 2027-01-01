@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script>try{document.documentElement.dataset.readingMode=localStorage.getItem("division12:reading-mode")==="explore"?"explore":"play"}catch{}</script>
   <title>{{ page.title | escape }} — {{ site.title | escape }}</title>
   <link rel="stylesheet" href="{{ '/assets/styles/tokens.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/styles/components.css' | relative_url }}">
@@ -10,7 +11,7 @@
 <body>
   {% include dice-sprite.html %}
   {{ page.header_html }}
-  <main id="main" tabindex="-1" class="st-hero-main">
+  <main {% if page.full_content %}data-full-content{% endif %} id="main" tabindex="-1" class="st-hero-main">
     {{ page.artwork }}
     <div class="st-shell{% if page.hero %} st-hero-shell{% endif %}">
       <div class="st-layout">
