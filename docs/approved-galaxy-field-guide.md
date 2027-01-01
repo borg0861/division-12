@@ -30,4 +30,10 @@ Species and civilizations remain distinct, linked entities. Do not assume an ind
 
 The Galaxy is the gateway to the Field Guide, not a separate introductory setting chapter. Existing mechanical catalogs (skills, stunts, assets, complications, qualifications, etc.) remain accessible in RPG mode. Retain stable record identifiers, existing presentation components, approved species editorial conventions and [external lore editorial standards](external-lore-editorial-standard.md).
 
+## Entry writing and eras
+
+- Orient readers unfamiliar with the franchises, highlight distinctive characteristics and complexities, and connect the subject to Division 12 where meaningful (mysteries, custodial traditions, research interests, opportunities for discovery).
+- Summarize established franchise lore with suitable contextual references and devote fuller original treatment to Division 12-specific contributions. Follow the approved external-lore editorial standard.
+- The late 24th century is the default. Describe enduring characteristics in the main entry; include era-specific material only where significant changes warrant it. Do not create four duplicate entries or add perfunctory era sections. Preserve stable identifiers and shared Explore/RPG presentation.
+
 This is an approved content and navigation direction, not an implemented schema or migration. New setting catalog records and website integration remain to be developed; do not alter mechanics or invent lore to fill gaps.
