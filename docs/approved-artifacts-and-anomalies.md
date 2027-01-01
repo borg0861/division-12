@@ -19,4 +19,11 @@
 - Benefits and drawbacks need not be proportionate, nor does every artifact need a drawback. A consequence may be undesirable in one situation and helpful in another.
 - The universal translator is a key example: its enormous everyday benefit far exceeds its occasional disclosure of truthful implications or meanings the speaker did not intend to reveal, which may itself be beneficial. Preserve the existing canonical effect and limitations; this does not make the translator a lie detector or prevent deliberate deception.
 
+## Artifact interactions
+
+- Interactions can amplify, suppress, alter or propagate effects, or result in genuinely new phenomena. These are illustrative observations, not formal interaction categories or additional game mechanics.
+- Interactions are initially unpredictable, but once their effects and relevant circumstances are observed they can in most cases be reproduced and used consistently. This is not a guarantee that every interaction will be reproducible or that the first observation establishes all relevant conditions.
+- Interactions need not be harmful; they can yield beneficial effects and new discoveries. Special Collections conducts carefully controlled interaction research, mindful of the Warehouse 14 catastrophe.
+- Even individually harmless artifacts can pose great danger when brought together. Preserve existing interference and containment rules.
+
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.
