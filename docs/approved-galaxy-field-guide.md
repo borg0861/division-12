@@ -54,4 +54,9 @@ The [Vulcan civilization entry](field-guide-vulcan-civilization.md) is the appro
 - Romulan secrecy and controlled knowledge, and Ferengi authentication, appraisal and ownership inform their distinctive traditions.
 - Approved original custodial organizations and entry details: [Imperial Office of Relics](field-guide-klingon-empire.md) for the Klingon Empire; [Directorate of Sealed Studies](field-guide-romulan-star-empire.md) for the Romulan Star Empire; [Office for the Preservation of Cardassian Heritage](field-guide-cardassian-union.md) for the Cardassian Union; and [Guild of Exceptional Appraisers](field-guide-ferengi-alliance.md) for the Ferengi Alliance. Preserve the distinctions and liaison relationships in the entries. Exact unresolved postwar and late-era circumstances remain open. See [source provenance](field-guide-neighboring-civilizations-sources.yaml).
 
+## Cross-civilization artifact scope
+
+- A civilization's distinctive custodial tradition indicates historical emphasis, expertise and philosophy, not a restriction on the origins or properties of its artifacts or the scope of its investigators' work. Trill holdings are not exclusively memory- or identity-related, Betazoid holdings are not exclusively telepathic, Bajoran holdings are not exclusively sacred, and the same principle applies to all civilizations and their programs. Avoid assigning a single universal theme or causal mechanism to a culture's artifact collection.
+- The Bajor, Trill, Betazed and Ni'Var entries are broadly welcomed, subject to the above distinction. Their proposed institutional details are retained for further editorial review; see [source records](field-guide-heritage-civilizations-sources.yaml).
+
 This is an approved content and navigation direction, not an implemented schema or migration. New setting catalog records and website integration remain to be developed; do not alter mechanics or invent lore to fill gaps.
