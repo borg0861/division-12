@@ -39,4 +39,10 @@
 - Standard neutralization and containment work extremely well for the vast majority of collected artifacts. Agents can ordinarily rely on centuries of accumulated expertise. Exceptional phenomena require tailored arrangements, rather than implying all recovered objects need elaborate bespoke containment.
 - Preserve existing equipment, suppression, interference and containment procedures. No new mechanics or specific neutralizer formula are established.
 
+## Stewardship and destruction
+
+- Discovery of an artifact does not automatically entitle Special Collections to ownership or custody. Favor preservation, returning objects when safe and appropriate, negotiated custody with legitimate owners and custodians, leaving artifacts in place where relocation causes undue harm, and responsibly sharing useful discoveries.
+- Recognize cultural, familial, ecological and infrastructural stakes, possible conflicts with safety, and questions of personhood for apparently sentient artifacts. No blanket rule resolves these competing obligations.
+- Destruction is an exceptional but legitimate option. Destroying the physical object may not remove its anomalous properties; it may transfer them, release something contained or have unforeseen effects. Prefer understanding, neutralization and preservation wherever reasonably possible.
+
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.
