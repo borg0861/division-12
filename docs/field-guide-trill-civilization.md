@@ -12,7 +12,7 @@ A remarkable difficulty emerged: sometimes the object's properties could not be 
 
 Its researchers give particular attention to the distinction between an individual's recollection and the conclusions that may be drawn from it. Joined and unjoined Trill alike contribute to this tradition. An extraordinary memory is a valuable source of information, not an infallible record or an unrestricted resource to be extracted from its bearer.
 
-Trill investigators have helped Special Collections approach artifacts associated with personal histories, inherited experiences and the preservation or alteration of identity. Some of their most difficult cases also involve ethical questions concerning the nature of personhood.
+The archive's interest in memory and identity reflects its expertise rather than the boundaries of its collection. Trill investigators have recovered artifacts with a wide range of properties, including phenomena with no known relationship to memory or symbiosis. Their particular experience has helped Special Collections approach artifacts associated with personal histories, inherited experiences and the preservation or alteration of identity. Some of their most difficult cases also involve ethical questions concerning the nature of personhood.
 
 The Unjoined Memory, a holding integrated from Trill, presents just such a problem. Contact with preserved symbiont neural tissue produces memories of hosts from numerous species, while joined individuals can experience competing identities. Its custody agreement with the Symbiosis Commission remains restricted.
 
