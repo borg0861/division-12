@@ -43,4 +43,12 @@
 - Outside the Federation, agents remain subject to applicable local laws, treaties and diplomatic agreements. Relationships with foreign counterparts are often especially valuable.
 - No mechanical changes or additional exceptions to existing standing orders are implied.
 
+## The Special Collections Warehouse
+
+- The principal facility is a hybrid: a dedicated Federation space station with conventional administrative, scientific and residential infrastructure, and the enormous extradimensional Warehouse sustained by the Warehouse artifact. Conventional station administration and security remain distinct from the Caretaker's special authority over the Warehouse.
+- The main entrance looks like an ordinary door in a starbase corridor, with no remarkable external appearance. After passing the security facilities, visitors encounter a vast interior stretching beyond the limits of sight.
+- The prevailing architectural language is that of a Federation starbase cargo bay, on an extraordinary scale, reminiscent in spatial presentation of the terrestrial Warehouse. Within it, sections vary dramatically: Vulcan or Andorian architecture, Escher-like impossible geometries, and other themes reflecting the collection's disparate origins and unusual spatial properties.
+- Historic custodial traditions, modern Federation infrastructure and impossible architecture coexist. The Warehouse is a living workplace for conservators, researchers, archivists, engineers and agents as well as a repository.
+- Exact station location, public-facing identity, security arrangements, internal geography and specific themed regions remain open. This enriches the existing canonical description without changing the Warehouse artifact's established capabilities.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
