@@ -1,0 +1,43 @@
+# Editorial source map; paths are draft documents, not canonical record identifiers.
+# Official source content checked via search; advertising and pop-ups not yet inspected in a live browser.
+entries:
+  field-guide-united-earth.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/45-years-from-today-first-contact-day
+        scope: 2063 first contact
+      - url: https://www.startrek.com/en-un/get-to-know
+        scope: Federation formation
+      - url: https://www.startrek.com/videos/watch-star-trek-discovery-meeting-the-president-of-united-earth
+        scope: Earth returns to the Federation
+    division_12_sources:
+      - approved-setting-history.md
+  field-guide-vulcan-civilization.md:
+    franchise_sources:
+      - url: https://www.startrek.com/en-un/get-to-know
+        scope: Vulcan philosophy and Federation history
+    division_12_sources:
+      - approved-setting-history.md
+      - approved-setting-organization.md
+  field-guide-andorian-civilization.md:
+    franchise_sources:
+      - url: https://www.startrek.com/news/dual-paths-orions-and-the-andorians
+        scope: Andorian and Vulcan relations and later political changes
+      - url: https://www.startrek.com/news/strange-new-worlds-101-the-aenar
+        scope: Aenar heritage
+    division_12_sources:
+      - approved-setting-history.md
+      - ../canonical/rules/foundation-15-7-selected-holdings.md
+    original_proposals:
+      - Office of Extraordinary Recoveries
+      - Cooperative civil, scientific and rescue origin and Imperial Guard liaison
+  field-guide-tellarite-civilization.md:
+    franchise_sources:
+      - url: https://www.startrek.com/en-un/news/enterprises-ambitious-arcs
+        scope: Founding-era diplomatic cooperation
+      - url: https://www.startrek.com/news/in-the-year-2255
+        scope: Founding members
+    division_12_sources:
+      - approved-setting-history.md
+    original_proposals:
+      - Commission for Exceptional Claims
+      - Independent scrutiny, investigation of unresolved claims and preservation of rejected theories
