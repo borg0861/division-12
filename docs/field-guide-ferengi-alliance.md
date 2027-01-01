@@ -14,4 +14,4 @@ Special Collections agents occasionally work with appraisers whose knowledge of 
 
 **Further reading:** [How Deep Space Nine Made a Case for Unions](https://www.startrek.com/news/unionizing-star-trek-deep-space-nine).
 
-*Editorial draft: the Guild of Exceptional Appraisers, its origins and its practices are proposed original lore.*
+*Approved original Division 12 lore and editorial entry; website integration remains pending.*
