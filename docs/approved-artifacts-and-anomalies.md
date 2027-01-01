@@ -12,4 +12,11 @@
 - Artifacts may be associated with people, significant experiences or events; naturally occurring anomalies; unfamiliar technologies; experiments or unusual environments; other realities; or entirely unknown provenance. These are observed associations and potential origins, not exhaustive or definitive causal categories.
 - Preserve the established uncertainty about person-associated artifacts: properties and personal experiences may be strongly linked without establishing whether the person shaped the artifact, the artifact influenced the person, or another phenomenon influenced both. No universal artifact-creation mechanism is established.
 
+## Properties and consistency
+
+- Document effects, triggers, limitations and associated consequences when applicable, without requiring every artifact to have each characteristic. Artifacts can be useful, dangerous, harmless, beautiful, curious or any combination.
+- Established properties are consistent under their stated circumstances, but difficult to predict when conditions or limits are poorly understood. Do not equate inexplicability with arbitrary behavior.
+- Benefits and drawbacks need not be proportionate, nor does every artifact need a drawback. A consequence may be undesirable in one situation and helpful in another.
+- The universal translator is a key example: its enormous everyday benefit far exceeds its occasional disclosure of truthful implications or meanings the speaker did not intend to reveal, which may itself be beneficial. Preserve the existing canonical effect and limitations; this does not make the translator a lie detector or prevent deliberate deception.
+
 These notes supplement the established [artifact definition](../canonical/rules/foundation-15-2-what-makes-an-artifact.md) and [artifact investigation and containment guidance](../canonical/rules/foundation-15-3-running-artifacts.md). No mechanics are changed.
