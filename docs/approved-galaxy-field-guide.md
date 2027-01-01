@@ -1,0 +1,33 @@
+# The Galaxy — approved Field Guide direction
+
+## Reader-facing introduction
+
+The Federation is just one of countless civilizations sharing an extraordinary galaxy.
+
+Beyond its borders lie ancient interstellar empires, young civilizations taking their first steps among the stars, isolated colonies and worlds whose inhabitants have never encountered anyone from beyond their own skies.
+
+Each has its own history, its own understanding of the universe and its own stories waiting to be told.
+
+For the people of Division 12, those histories are of particular interest. An ancient temple, a forgotten battlefield, an abandoned research station or an ordinary marketplace might hold a discovery that challenges everything we thought we knew.
+
+And for all that Starfleet has discovered, enormous portions of the galaxy remain unexplored.
+
+The following Field Guide introduces some of the remarkable people, places, technologies and phenomena that inhabitants of this universe might encounter. It is by no means an exhaustive account of the galaxy. Think of it as a starting point for your own discoveries.
+
+## Approved setting-facing sections
+
+- Species: physiology, culture, abilities and individual diversity.
+- Civilizations: interstellar powers, governments, societies and relationships.
+- Worlds & Locations: planets, colonies, stations and regions of space.
+- Organizations: scientific institutions, religious orders, intelligence agencies and custodial programs.
+- Technology & Equipment: everyday technology and extraordinary advances.
+- Starships: vessels, capabilities and their roles in the galaxy.
+- Lifeforms: indigenous wildlife and unusual forms of life.
+- Artifacts & Anomalies: extraordinary objects and unexplained phenomena.
+- Notable People: individuals of historical or contemporary significance.
+
+Species and civilizations remain distinct, linked entities. Do not assume an individual's citizenship, allegiance, beliefs or culture from species, or present a culturally diverse civilization as homogeneous.
+
+The Galaxy is the gateway to the Field Guide, not a separate introductory setting chapter. Existing mechanical catalogs (skills, stunts, assets, complications, qualifications, etc.) remain accessible in RPG mode. Retain stable record identifiers, existing presentation components, approved species editorial conventions and [external lore editorial standards](external-lore-editorial-standard.md).
+
+This is an approved content and navigation direction, not an implemented schema or migration. New setting catalog records and website integration remain to be developed; do not alter mechanics or invent lore to fill gaps.
