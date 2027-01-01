@@ -55,14 +55,14 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - The Aenar woman who became the next Caretaker worked as a nurse near the disaster site for a couple of years before the Warehouse artifact selected her. This complements the existing account of her work as a civilian trauma specialist with the Andorian relief delegation, her compassionate care for the former Caretaker, and her eventual encounter with the distressed presence in the ruins.
 - Precise dates of the disaster, formation of Division 12 and the new Caretaker's selection remain unspecified.
 
-### Formation of Division 12 and Special Collections storehouse: approved continuity decisions
+### Formation of Division 12 and Special Collections Warehouse: approved continuity decisions
 
 - Division 12 was established from the outset as a legitimate multidisciplinary research and investigative branch of Starfleet, with Special Collections as its classified component. Its founding philosophy acknowledged the Vulcan approach: pursue scientific explanations for anomalies, and contain and isolate those that cannot yet be adequately explained. The structure also protects the classified nature of artifacts.
-- United Earth had attempted to rename Warehouse 14, but the old Caretaker insisted on retaining its name. The new Aenar Caretaker had no personal connection to the historical Warehouses. After she took over, the Warehouse name was retired and the principal facility became the Special Collections storehouse. Warehouse 14 was therefore the final numbered Warehouse; Warehouse 15 is superseded terminology, not an official historical designation.
+- United Earth had attempted to rename Warehouse 14, but the old Caretaker insisted on retaining its name. The new Aenar Caretaker had no personal connection to the historical Warehouses. After she took over, the principal facility became the Special Collections Warehouse. The Warehouse name survives, but numbering does not: Warehouse 14 was the final numbered Warehouse; Warehouse 15 is superseded terminology, not an official historical designation.
 
 ### The first century: approved continuity decisions
 
-- Leave the period between the establishment of the Special Collections storehouse and the original series era broadly open, without inventing specific historical incidents.
+- Leave the period between the establishment of the Special Collections Warehouse and the original series era broadly open, without inventing specific historical incidents.
 - Common procedures took time to stabilize, particularly within Special Collections.
 - Each founding member world had withheld something during integration. The nature of the withheld material and the circumstances of its eventual discovery remain open.
 - Addressing these omissions required Special Collections to leverage and gain political and institutional power over time.
@@ -82,22 +82,22 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - Late 24th century (default era): Q and other extraordinary discoveries, Borg encounters, Gamma Quadrant access, Dominion War pressures, Voyager's return and continuing philosophical conflict with Section 31.
 - Picard era: Romulan catastrophe and displaced populations, changing exploration priorities, synthetic life questions, institutional continuity and renewed Federation optimism.
 - Intervening centuries: leave broadly open; scientific and technological advancement, Temporal Wars and subsequent temporal restrictions as potential context, without establishing specific effects on Special Collections.
-- Later Discovery era: Burn-related isolation and fragmentation, questions of custody as worlds depart, institutional survival, reconnection and reconstruction, impending Caretaker succession. The principal storehouse's precise circumstances during the Burn remain open.
+- Later Discovery era: Burn-related isolation and fragmentation, questions of custody as worlds depart, institutional survival, reconnection and reconstruction, impending Caretaker succession. The principal Warehouse's precise circumstances during the Burn remain open.
 - Treat these as broad historical directions, not claims that Division 12 secretly caused or resolved canonical events. Specific incidents remain open.
 
 ### The Aenar Caretaker's enduring influence: approved decisions
 
-- The Caretaker is a pacifist. Her control over who can enter the Special Collections storehouse prevents military use of artifacts already collected there.
+- The Caretaker is a pacifist. Her control over who can enter the Special Collections Warehouse prevents military use of artifacts already collected there.
 - She has an enduring and powerful influence on agent selection and training. Her political influence and unique custodial role help maintain the core organizational culture in alignment with her values across centuries.
 - Her influence is strong but neither universal nor complete; defections occur. Preserve the distinction between her unique custodial authority and the formal administrative authority of the directors.
 - Wartime demands for military use of holdings do not imply that such demands succeeded. The extent of her influence over satellite holdings, newly encountered artifacts and specific operational exceptions remains open.
 
 ### Revised Warehouse terminology and Caretaker status
 
-- Supersedes earlier decisions retiring the Warehouse name: Warehouse 14 remains the last numbered Warehouse, but the Federation principal facility is the Special Collections Warehouse, or the Warehouse in shortened usage. Retain the term Warehouse artifact.
+- The Warehouse name remains in use: Warehouse 14 remains the last numbered Warehouse, but the Federation principal facility is the Special Collections Warehouse, or the Warehouse in shortened usage. Retain the term Warehouse artifact.
 - The Warehouse is a facility of Special Collections, not a distinct organization. Agents are attached to Special Collections and store artifacts in the Special Collections Warehouse.
 - The Caretaker is responsible for the Warehouse and is a cultural touchstone within Special Collections. She is not a member of Starfleet and holds no Starfleet rank, including honorary rank.
-- The historical chapter draft was broadly welcomed, subject to these corrections and further review. Do not treat every new fictional detail as individually approved.
+- The [reader-facing chapter draft](setting-history-chapter.md) preserves the broadly welcomed narrative direction, including proposed names and incidents, subject to further review. Do not treat every new fictional detail as individually approved.
 
 ### Reference candidates
 
