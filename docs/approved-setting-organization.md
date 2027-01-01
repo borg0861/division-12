@@ -29,4 +29,11 @@
 - Special Collections actively cultivates relationships with artifact recovery and custodial organizations outside the Federation, even when their respective governments have strained relationships. Shared professional interests and friendships can outlast political tensions without eliminating conflicts of interest, competing philosophies or custody issues.
 - These relationships have sometimes opened diplomatic doors that would otherwise have remained closed. Specific examples remain to be developed; do not imply every external program is friendly or cooperative.
 
+## Field operations
+
+- Cases originate through Starfleet referrals, Division 12 investigations that uncover evidence of artifact activity, associate agent reports, international counterparts and ongoing research.
+- Special Collections generally maintains relatively stable field teams whose members develop strong working relationships, with additional specialists assigned as needed. Teams can operate from the Warehouse, a starbase, a dedicated vessel or an existing Starfleet assignment.
+- There is no prescribed standard team composition or requirement to fill conventional departmental roles. Complementary expertise and perspectives matter more than a fixed distribution of professions.
+- Preserve the investigative character of Special Collections: scientific expeditions, detective work, recovery and rescue rather than a conventional intelligence agency. These are setting directions, not changes to existing field-assignment or command rules.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
