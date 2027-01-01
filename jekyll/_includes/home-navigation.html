@@ -1,20 +1,26 @@
-<div class="st-home-controls">
-  <button type="button" data-home-toggle hidden aria-controls="st-home-expanded">Show compact home</button>
-  <button type="button" data-home-reset hidden>Reset home preference</button>
-</div>
-<section id="st-home-expanded">
-  {{ page.home_intro_html }}
+<section class="st-home-masthead">
+  <div class="st-home-pitch">
+    <p>Starfleet crews are remarkably good at unraveling mysteries, but when they encounter something they simply can't explain, they can refer the case to Division 12.</p>
+    <nav class="st-portal st-home-entry" aria-label="Choose a reading path">
+      <a data-reader-choice="explore" href="{{ '/universe/' | relative_url }}"><strong>Explore <span aria-hidden="true">↗</span></strong><span>Discover Division 12 and its universe of endless wonder.</span></a>
+      <a data-reader-choice="play" href="{{ '/rulebook/' | relative_url }}"><strong>Play <span aria-hidden="true">↗</span></strong><span>Experience your own adventures in Division 12.</span></a>
+    </nav>
+  </div>
+  <img class="st-home-emblem" src="{{ '/assets/division-12.webp' | relative_url }}" alt="Division 12 silver delta with purple Penrose triangle" width="700" height="700">
 </section>
-<nav class="st-portal st-home-entry" aria-label="Choose a reading path">
-  <a data-reader-choice="explore" href="{{ '/universe/' | relative_url }}"><strong>Explore</strong><span>Discover Division 12 and its universe of endless wonder.</span></a>
-  <a data-reader-choice="play" href="{{ '/rulebook/' | relative_url }}"><strong>Play</strong><span>Experience your own adventures in Division 12.</span></a>
+<nav class="st-portal st-home-destinations" aria-label="Choose a destination">
+  <a href="{{ '/field-guide/' | relative_url }}"><strong>Field Guide</strong><span>Species, technology, starships, artifacts and more.</span></a>
+  <a href="{{ '/rulebook/' | relative_url }}"><strong>Rulebook</strong><span>Learn the game and create a character.</span></a>
+  <a href="{{ '/adventures/' | relative_url }}"><strong>Adventures</strong><span>Practice scenes and future adventures.</span></a>
+  <a href="{{ '/glossary/' | relative_url }}"><strong>Glossary</strong><span>Find a term or rule.</span></a>
 </nav>
-<nav class="st-portal" aria-label="Choose a destination">
-  <a href="{{ '/rulebook/' | relative_url }}">Rulebook</a>
-  <a href="{{ '/field-guide/' | relative_url }}">Field Guide</a>
-  <a href="{{ '/adventures/' | relative_url }}">Adventures</a>
-  <a href="{{ '/glossary/' | relative_url }}">Glossary</a>
-</nav>
+<section class="st-home-introduction">
+  <div class="st-home-controls">
+    <button type="button" data-home-toggle hidden aria-controls="st-home-expanded">Show compact home</button>
+    <button type="button" data-home-reset hidden>Reset home preference</button>
+  </div>
+  <section id="st-home-expanded">{{ page.home_intro_html }}</section>
+</section>
 <nav class="st-filter-bar" aria-label="Starting points">
   <a href="{{ '/universe/welcome/' | relative_url }}">New to Division 12</a>
   <a data-reader-view="play" href="{{ '/rulebook/character/creation/' | relative_url }}">Create a character</a>

@@ -137,7 +137,9 @@
       homeToggle.addEventListener('click',()=>{const mode=expanded.hidden?'expanded':'compact';put('home-mode',mode);apply(mode);});
       homeReset.addEventListener('click',()=>{put('home-mode','');put('home-visited','1');apply('expanded');});
     }
-    document.querySelectorAll('[data-creation-step]').forEach(box=>{const key='creation:'+box.dataset.creationStep;box.checked=get(key)==='1';box.addEventListener('change',()=>put(key,box.checked?'1':'0'));});
+    const creationBoxes=[...document.querySelectorAll('[data-creation-step]')];
+    const creationProgress=()=>{const done=creationBoxes.filter(b=>b.checked).length;const label=document.querySelector('[data-creation-progress]'),meter=document.querySelector('[data-creation-meter]');if(label)label.textContent=done+' of '+creationBoxes.length+' steps complete';if(meter){meter.max=creationBoxes.length;meter.value=done;}};
+    creationBoxes.forEach(box=>{const key='creation:'+box.dataset.creationStep;box.checked=get(key)==='1';box.addEventListener('change',()=>{put(key,box.checked?'1':'0');creationProgress();});});creationProgress();
     // Contextual record previews reuse the same canonical mini entry. Hover/focus
     // shows a nonmodal panel; touch activation opens it, and the full link navigates.
     if(!options.preview){

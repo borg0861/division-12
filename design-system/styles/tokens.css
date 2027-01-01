@@ -32,3 +32,12 @@
 [data-st-chapter-theme="core-resolution"]{--st-accent:#286c9e;--st-accent-dark:#174c73;--st-accent-tint:#e3ebf0}
 [data-st-chapter-theme="hero-creation"]{--st-accent:#b37d24;--st-accent-dark:#795214;--st-accent-tint:#f8eedb}
 [data-st-chapter-theme="mission-design"]{--st-accent:#a54643;--st-accent-dark:#81332f;--st-accent-tint:#f7e9e5}
+
+/* Division 12 publication palette — neutral paper with the insignia's purple.
+   Mechanical semantic colors and existing chapter overrides remain unchanged. */
+:root {
+  --st-paper:#faf9f7; --st-surface:#fff; --st-ink:#1b1920; --st-muted:#53515c;
+  --st-line:#d8d4dd; --st-accent:#69409a; --st-accent-dark:#54267e;
+  --st-accent-tint:#f0e9f7; --st-focus:#975800;
+  --st-wide:1240px; --st-measure:78ch; --st-header-height:64px;
+}

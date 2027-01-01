@@ -11,10 +11,18 @@
 <body>
   {% include dice-sprite.html %}
   {{ page.header_html }}
-  <main {% if page.full_content %}data-full-content{% endif %} id="main" tabindex="-1" class="st-hero-main">
+  <noscript><nav class="st-no-script" aria-label="Main navigation">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/universe/' | relative_url }}">Explore</a>
+    <a href="{{ '/rulebook/' | relative_url }}">Rulebook</a>
+    <a href="{{ '/field-guide/' | relative_url }}">Field Guide</a>
+    <a href="{{ '/adventures/' | relative_url }}">Adventures</a>
+    <a href="{{ '/glossary/' | relative_url }}">Glossary</a>
+  </nav></noscript>
+  <main {% if page.full_content %}data-full-content{% endif %} id="main" tabindex="-1" class="st-hero-main st-page-{{ page.page_kind }}">
     {{ page.artwork }}
     <div class="st-shell{% if page.hero %} st-hero-shell{% endif %}">
-      <div class="st-layout">
+      <div class="st-layout{% if page.has_side_nav %} st-layout-with-nav{% endif %}">
         <div class="st-content">
           {{ content }}
           {% if page.home %}{% include home-navigation.html %}{% endif %}

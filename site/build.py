@@ -32,6 +32,7 @@ def build(export_dir, output, base):
     nav=[('Home',base),('Division 12',base+'universe/'),('Rulebook',base+'rulebook/'),('Field Guide',base+'field-guide/'),('Adventures',base+'adventures/'),('Glossary',base+'glossary/')]
     assets=output/'assets';assets.mkdir()
     shutil.copytree(DESIGN/'styles',assets/'styles')
+    shutil.copyfile(DESIGN/'assets/brand/division-12.webp',assets/'division-12.webp')
     shutil.copyfile(DESIGN/'components/interactions.js',assets/'interactions.js')
     # Preserve the exact embedded sprite once per document without duplicating megabytes of pigment:
     # the existing sprite artwork and three texture bytes are unchanged, with local texture URLs.
@@ -82,8 +83,9 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             'entry_url':route(e.navigation['entry_record']),
             'permalink':'/' if path==Path('.') else '/'+path.as_posix()+'/',
             'render_with_liquid':False,
-            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base,navigation_html=navigation_html),
-            'artwork':artwork, 'side_nav_html':side_nav(onpage),
+            'header_html':header('DIVISION 12',nav,hero=bool(artwork),context=context,home_href=base,navigation_html=navigation_html,brand_src=base+"assets/division-12.webp"),
+            'artwork':artwork, 'side_nav_html':side_nav(onpage), 'has_side_nav':bool(onpage),
+            'page_kind':'home' if home else 'catalog' if str(path).startswith('field-guide') else 'explore' if str(path)=='universe' else 'article',
             'footer_html':footer(context),
             'site_footer_html':site_footer(related,base,rights_notice=config['fan_project_notice']),
         }

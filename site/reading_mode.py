@@ -80,6 +80,7 @@ def explore_mini(meta,href,summary,detail):
 
 def setting_pages(e,page,base,route,info,search_data,portal):
     from setting_content import source_text, article, body_text, summary_for, catalog_portal
+    from components import destination_card
     config=yaml.safe_load(Path(__file__).with_name('reading_mode.yaml').read_text())
     root=Path('universe'); path=lambda x:base+x.as_posix()+'/'
     links=[(c['title'],path(root/c['id'])) for c in config['chapters']]
@@ -111,7 +112,7 @@ def setting_pages(e,page,base,route,info,search_data,portal):
             content+=catalog_portal([(cat,cat_titles[cat],False) for cat in c['catalogs']],base)
         page(p,title,content+after,context='Division 12',onpage=onpage)
         search_data['page:'+p.as_posix()]={'title':title,'summary':summary,'search_text':text,'url':path(p),'category':'Division 12','audience':'setting','explore_summary':summary,'explore_text':text}
-    content=major_heading('A Universe of Endless Wonder','Division 12')+'<div class="st-portal">'+''.join(f'<a href="{esc(u)}">{esc(t)}</a>' for t,u in links)+'</div>'
+    content=major_heading('A Universe of Endless Wonder','Division 12')+'<div class="st-portal st-explore-portal">'+''.join(destination_card(t,u,search_data['page:universe/'+c['id']]['summary']) for c,(t,u) in zip(config['chapters'],links))+'</div>'
     page(root,'A Universe of Endless Wonder',content,context='Division 12')
     return links
 

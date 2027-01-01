@@ -227,14 +227,15 @@ def glossary_entry(entry,href):
     return f'<article class="st-glossary-entry"><h3>{esc(entry["term"])}</h3><p>{esc(entry["summary"])}</p><a href="{esc(href)}" data-record-ref="{esc(entry["primary_target"])}">{"Full entry" if entry.get("explore_view") else "Full rule"}</a></article>'
 def term(term,label=None):
     return f'<button class="st-term" type="button" data-st-term="{esc(term)}">{esc(label or term)}</button>'
-def header(identity,links,hero=False,context=None,home_href='#main',navigation_html=None):
+def header(identity,links,hero=False,context=None,home_href='#main',navigation_html=None,brand_src=None):
     """Compact main navigation; hero mode starts over artwork and pins on scroll."""
     menu_icon='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     search_icon='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     ctx=f'<span class="st-nav-context">{esc(context)}</span>' if context else ''
+    brand_image=f'<img src="{esc(brand_src)}" alt="" width="36" height="36">' if brand_src else ''
     rows=''.join(f'<a href="{esc(href)}">{esc(title)}</a>' for title,href in links)
     if navigation_html is not None:rows=navigation_html
-    return f'<a class="st-skip" href="#main">Skip to content</a><header class="st-header" data-mode="{"hero" if hero else "standard"}"><div class="st-nav-row"><button class="st-nav-icon" type="button" data-st-menu aria-label="Menu" aria-expanded="false" aria-controls="st-menu">{menu_icon}</button><a class="st-brand" href="{esc(home_href)}">{esc(identity)}</a>{ctx}<button class="st-nav-icon" type="button" data-st-search-toggle aria-label="Search site" aria-expanded="false" aria-controls="st-rule-search-panel">{search_icon}</button></div><nav id="st-menu" class="st-menu" aria-label="Main navigation" hidden>{rows}<button class="st-nav-link" type="button" data-st-glossary>Quick glossary</button></nav><section id="st-rule-search-panel" class="st-rule-search-panel" aria-label="Site search" hidden><input id="st-rule-search" type="search" aria-label="Search site" placeholder="Search rules, terms, equipment…" autocomplete="off"><div id="st-rule-search-results" class="st-rule-search-results"></div></section></header>'
+    return f'<a class="st-skip" href="#main">Skip to content</a><header class="st-header" data-mode="{"hero" if hero else "standard"}"><div class="st-nav-row"><button class="st-nav-icon" type="button" data-st-menu aria-label="Menu" aria-expanded="false" aria-controls="st-menu">{menu_icon}<span class="st-nav-label">Menu</span></button><a class="st-brand" href="{esc(home_href)}">{brand_image}<span>{esc(identity)}</span></a>{ctx}<button class="st-nav-icon" type="button" data-st-search-toggle aria-label="Search site" aria-expanded="false" aria-controls="st-rule-search-panel">{search_icon}<span class="st-nav-label">Search</span></button></div><nav id="st-menu" class="st-menu" aria-label="Main navigation" hidden>{rows}<button class="st-nav-link" type="button" data-st-glossary>Quick glossary</button></nav><section id="st-rule-search-panel" class="st-rule-search-panel" aria-label="Site search" hidden><input id="st-rule-search" type="search" aria-label="Search site" placeholder="Search rules, terms, equipment…" autocomplete="off"><div id="st-rule-search-results" class="st-rule-search-results"></div></section></header>'
 
 def site_footer(links,home_href,rights_notice=None):
     """Functional footer, below the decorative component. Rights copy must be owner supplied."""
@@ -246,4 +247,12 @@ def hero_art(image_src,alt):
     return f'<div class="st-hero-art"><img class="st-species-hero" src="{esc(image_src)}" alt="{esc(alt)}"></div>'
 
 def side_nav(links):
+    if not links:return ''
     return '<aside class="st-side-nav"><details open><summary>On this page</summary><nav aria-label="On this page">'+''.join(f'<a href="{esc(href)}">{esc(title)}</a>' for title,href in links)+'</nav></details></aside>'
+
+def destination_card(title,href,summary='',art='',play_only=False):
+    """Navigation card: optional supplied image and source-backed summary."""
+    image=f'<img src="{esc(art)}" alt="" loading="lazy">' if art else ''
+    desc=f'<span class="st-destination-summary">{esc(summary)}</span>' if summary else ''
+    mode=' data-reader-view="play"' if play_only else ''
+    return f'<a class="st-destination"{mode} href="{esc(href)}">{image}<span class="st-destination-copy"><strong>{esc(title)}</strong>{desc}</span><span class="st-destination-arrow" aria-hidden="true">↗</span></a>'

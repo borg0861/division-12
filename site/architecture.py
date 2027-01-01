@@ -100,7 +100,7 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
                 a.set('href','#'+r+'--'+a.get('href')[1:])
             for n in root.xpath('.//h2|.//h3|.//h4|.//h5'):
                 n.tag='h'+str(min(6,int(n.tag[1])+1))
-            out+='<section class="st-record-section">'+subheading(metadata['title'],id=r)+f'<p class="st-subtle">{label_link("Permanent rule reference",route(r))}</p>'+html.tostring(root,encoding='unicode')+'</section>'
+            out+='<section class="st-record-section">'+subheading(metadata['title'],id=r)+f'<p class="st-permalink">{label_link("Permanent rule reference",route(r))}</p>'+html.tostring(root,encoding='unicode')+'</section>'
         if s['links']:
             out+='<div class="st-trait-list">'+''.join(mini(r) for r in s['links'])+'</div>'
         if s.get('recommendations'):
@@ -127,7 +127,7 @@ def render_architecture(e,config,review,page,route,base,mini,body_for,search_dat
             main=before+para(c.get('intro'))
             if c.get('split'):
                 if c.get('checklist'):
-                    main+='<p>Follow these steps in order. Your progress stays in this browser.</p><ol class="st-checklist">'+''.join(f'<li><input type="checkbox" data-creation-step="{esc(s["id"])}" aria-label="Completed {esc(s["title"])}">{label_link(s["title"],u)}</li>' for s,(_,u) in zip(c['sections'],section_links(p,c)))+'</ol>'
+                    main+=f'<p>Follow these steps in order. Your progress stays in this browser.</p><div class="st-creation-progress" role="status"><span data-creation-progress>0 of {len(c["sections"])} steps complete</span><progress data-creation-meter value="0" max="{len(c["sections"])}" aria-label="Character creation progress"></progress></div><ol class="st-checklist">'+''.join(f'<li><span class="st-step-number" aria-hidden="true">{i:02}</span><div>{label_link(s["title"],u)}{para(s.get("intro"))}</div><input type="checkbox" data-creation-step="{esc(s["id"])}" aria-label="Completed {esc(s["title"])}"></li>' for i,(s,(_,u)) in enumerate(zip(c['sections'],section_links(p,c)),1))+'</ol>'
                 else:main+=contents(p,c)
                 for si,s in enumerate(c['sections'],1):
                     sp=section_path(p,c,s); su=url(sp)
