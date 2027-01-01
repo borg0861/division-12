@@ -199,17 +199,20 @@ def profile_facts(metadata):
 def catalog_card(metadata,href):
     kind=MANIFEST['record_families'][metadata['type']]['label']
     return f'<article class="st-card" data-record-id="{esc(metadata["id"])}"><span class="st-card-kind">{esc(kind)}</span><h3><a href="{esc(href)}" data-record-ref="{esc(metadata["id"])}">{esc(metadata["title"])}</a></h3><p>{esc(metadata.get("summary",""))}</p></article>'
-def mini_entry(metadata,href,detail_html='',explore_summary=None,explore_detail='',kind=None):
+def mini_entry(metadata,href,detail_html='',explore_summary=None,explore_detail='',kind=None,show_kind=True):
     """Compact native disclosure with canonical summary, facts and permanent destination."""
     if kind is None:kind=MANIFEST['record_families'][metadata['type']]['label']
     summary=esc(metadata.get("summary",""))
     details=profile_facts(metadata)+detail_html
     if explore_summary is not None:
-        summary=f'<span data-reader-view="play">{summary}</span><span data-reader-view="explore">{esc(explore_summary)}</span>'
+        play_summary=summary
+        if explore_summary and explore_summary != metadata.get("summary",""):
+            play_summary=f'{esc(explore_summary)} <span class="st-mini-mechanics">{summary}</span>'
+        summary=f'<span data-reader-view="play">{play_summary}</span><span data-reader-view="explore">{esc(explore_summary)}</span>'
         details=f'<div data-reader-view="play">{details}</div><div data-reader-view="explore">{explore_detail}</div>'
     return (f'<details class="st-trait-entry st-mini-entry" data-record-id="{esc(metadata["id"])}">'
             f'<summary class="st-trait-summary"><span class="st-trait-name">{esc(metadata["title"])}</span>'
-            f'<span class="st-trait-ratings">{esc(kind)}</span><span class="st-trait-description">{summary}</span>'
+            f'<span class="st-trait-ratings">{esc(kind) if show_kind else ""}</span><span class="st-trait-description">{summary}</span>'
             '<span class="st-trait-chevron" aria-hidden="true"></span></summary>'
             f'<div class="st-trait-detail">{details}'
             f'<p><a href="{esc(href)}" data-record-ref="{esc(metadata["id"])}">Full entry</a></p></div></details>')

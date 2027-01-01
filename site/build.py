@@ -153,7 +153,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
         setting_related=[key for key,r in setting_records.items() if rid in r.get('related',[])]
         if setting_related:content+=related_content(setting_related,setting_records,e,route)
         page(Path('records')/rid,meta['title'],content,related,art_html,label,onpage,full=audience=='mechanical')
-    def mini(rid):
+    def mini(rid,show_kind=True):
         rid=e.resolve(rid).split('#')[0]
         meta=e.records[rid]['metadata']
         # Small skills/stunts can be used without leaving the current view. Avoid
@@ -167,8 +167,8 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
                 detail=html.tostring(node,encoding='unicode')
         info=reading_info[rid]
         if info['audience']!='mechanical':
-            return mini_entry(meta,route(rid),detail,info['explore_summary'],info['explore_html'] or '<p>Descriptive material is not yet available.</p>')
-        return mini_entry(meta,route(rid),detail)
+            return mini_entry(meta,route(rid),detail,info['explore_summary'],info['explore_html'] or '<p>Descriptive material is not yet available.</p>',show_kind=show_kind)
+        return mini_entry(meta,route(rid),detail,show_kind=show_kind)
     for r,d in data['records'].items():d['mini']=mini(r)
     render_architecture(e,architecture,review,page,route,base,mini,bodies,data['records'])
     setting_pages(e,page,base,route,reading_info,data['records'],portal)
@@ -203,7 +203,7 @@ StarTrekDesign.init({data,route,resolve,preview:false});})().catch(e=>console.er
             if isinstance(stats.get('keywords'),list):tags.extend(str(x) for x in stats['keywords'])
             filters.update(tags)
             art_html=f'<img class="st-catalog-art" src="{base}assets/vulcan.webp" alt="Vulcans overlook a red desert landscape" loading="lazy">' if r=='species.vulcan' and art.exists() else ''
-            rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r)}</div>')
+            rows.append(f'<div data-catalog-entry data-tags="{esc(json.dumps(tags))}">{art_html}{mini(r,show_kind=s["id"]!="species")}</div>')
         mode='st-catalog-gallery' if s['id'] in ('species','starships','lifeforms-individuals','artifacts') else 'st-trait-list'
         controls='<div class="st-filter-bar"><label>Find an entry <input type="search" data-catalog-query></label><label>Filter <select data-catalog-filter><option value="">All entries</option>'+''.join(f'<option>{esc(t)}</option>' for t in sorted(filters))+'</select></label><span role="status" data-catalog-count></span></div>'
         page(Path('field-guide')/s['id'],s['title'],reading_links([('Home',base),('Field Guide',base+'field-guide/'),(s['title'],None)])[0]+listing(s['title'],'Field Guide',links(s['guide_records']+s['rule_records'])+controls+f'<div class="{mode}">'+''.join(rows)+'</div>'),full=s['id'] in MECHANICAL_CATALOGS)

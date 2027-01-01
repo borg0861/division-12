@@ -112,7 +112,7 @@ def setting_pages(e,page,base,route,info,search_data,portal):
             content+=catalog_portal([(cat,cat_titles[cat],False) for cat in c['catalogs']],base)
         page(p,title,content+after,context='Division 12',onpage=onpage)
         search_data['page:'+p.as_posix()]={'title':title,'summary':summary,'search_text':text,'url':path(p),'category':'Division 12','audience':'setting','explore_summary':summary,'explore_text':text}
-    content=major_heading('A Universe of Endless Wonder','Division 12')+'<div class="st-portal st-explore-portal">'+''.join(destination_card(t,u,search_data['page:universe/'+c['id']]['summary']) for c,(t,u) in zip(config['chapters'],links))+'</div>'
+    content=major_heading('A Universe of Endless Wonder','Division 12')+'<div class="st-portal st-explore-portal">'+''.join(destination_card(t,u,search_data['page:universe/'+c['id']]['summary'] or ('Browse technology and starships.' if c['id']=='technology' else ''),art=base+'assets/division-12.webp' if c['id']=='welcome' else '') for c,(t,u) in zip(config['chapters'],links))+'</div>'
     page(root,'A Universe of Endless Wonder',content,context='Division 12')
     return links
 

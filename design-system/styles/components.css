@@ -409,3 +409,22 @@ body{font-size:17px;line-height:1.65}
 }
 @media print{.st-header,.st-home-controls,.st-creation-progress,.st-filter-bar{display:none!important}.st-home-masthead{background:white;color:black;display:block;padding:0}.st-home-pitch>p{color:black}.st-home-emblem{max-height:140px;width:auto}.st-content{max-width:none}.st-layout{display:block}.st-shell{padding:0}.st-portal a{break-inside:avoid}.st-hero-art{height:170px}}
 .st-no-script{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;border-bottom:1px solid var(--st-line)}
+/* Second visual pass: keep the artwork's subjects intact and restore the approved
+   floating hero header while keeping its text and focus controls readable. */
+.st-header[data-mode="hero"]{position:absolute;left:0;right:0;background:rgba(255,255,255,.93)}
+.st-header[data-mode="hero"].is-scrolled{position:fixed;background:var(--st-surface)}
+.st-species-hero{object-position:50% 9%}
+.st-record-section:first-of-type{border-top:0}
+.st-record-section h3.st-subhead,.st-record-section h4.st-subhead{--st-section-shoulder:32px;font-size:1.18rem;margin-block:1.4rem .7rem;min-height:32px}
+.st-record-section h3.st-subhead::before,.st-record-section h4.st-subhead::before{top:7px}
+.st-record-section h3.st-subhead .st-subhead-text,.st-record-section h4.st-subhead .st-subhead-text{padding-top:0}
+.st-catalog-gallery .st-trait-ratings:empty{display:none}
+.st-mini-mechanics{display:block;font-size:.83rem;color:var(--st-muted);margin-top:6px}
+.st-filter-bar input{width:100%}
+.st-explore-portal .st-destination:first-child{grid-column:1/-1;grid-template-columns:130px minmax(0,1fr) auto;align-items:center;background:#21182c;border-color:#69409a;color:#fff}
+.st-explore-portal .st-destination:first-child img{width:130px;aspect-ratio:1;object-fit:cover}
+.st-explore-portal .st-destination:first-child strong{color:#fff;font-size:1.45rem}
+.st-explore-portal .st-destination:first-child span{color:#e7d9f6!important}
+@media(max-width:600px){.st-explore-portal .st-destination:first-child{grid-template-columns:75px minmax(0,1fr) auto;padding:12px;gap:10px}.st-explore-portal .st-destination:first-child img{width:75px}.st-explore-portal .st-destination:first-child strong{font-size:1.05rem}.st-species-hero{object-position:35% 9%}}
+@media print{.st-header[data-mode="hero"]{display:none!important}}
+@media(max-width:600px){.st-filter-bar label:has(input){flex-basis:100%;width:100%}.st-filter-bar [data-catalog-count]{margin-left:auto;font-size:.85rem}}

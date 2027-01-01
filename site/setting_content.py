@@ -84,7 +84,25 @@ def catalog_controls():
     return '<div class="st-filter-bar"><label>Find an entry <input type="search" data-catalog-query></label><span role="status" data-catalog-count></span></div>'
 
 def catalog_portal(items,base):
-    return '<div class="st-portal">'+''.join(f'<a '+('data-reader-view="play" ' if play else '')+f'href="{esc(base+"field-guide/"+key+"/")}">{esc(title)}</a>' for key,title,play in items)+'</div>'
+    from components import destination_card
+    descriptions={
+        'species':'Peoples and character species profiles.',
+        'civilizations':'Cultures, governments and civilizations.',
+        'worlds-locations':'Worlds, settlements and locations.',
+        'organizations':'Institutions, groups and programs.',
+        'equipment':'Technology, equipment and consumables.',
+        'starships':'Vessels and starframes.',
+        'lifeforms-individuals':'Lifeforms and individual profiles.',
+        'artifacts-anomalies':'Unexplained objects and phenomena.',
+        'notable-people':'People of the Division 12 universe.',
+        'artifacts':'Artifact profiles.',
+        'anomalies-phenomena':'Anomaly and phenomenon profiles.',
+        'assets-complications':'Character traits and their effects.',
+        'skills-specialties':'Skills, training and specialties.',
+        'archetypes':'Archetypes and qualifications.',
+        'stunts':'Ways to spend stunt points.'
+    }
+    return '<div class="st-portal">'+''.join(destination_card(title,base+'field-guide/'+key+'/',descriptions.get(key,''),play_only=play) for key,title,play in items)+'</div>'
 
 def render_setting_catalogs(cats,records,e,page,route,base,search_data):
     rows={c:[] for c in cats}

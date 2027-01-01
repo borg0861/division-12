@@ -25,6 +25,7 @@ with tempfile.TemporaryDirectory() as root:
                 assert page.locator('h1').count()==1,name
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(name,width)
                 assert page.locator('main').is_visible()
+                page.evaluate('Promise.all([...document.images].filter(i=>i.loading!=="lazy").map(i=>i.decode().catch(()=>{})))')
                 assert not page.locator('.st-side-nav').count() or page.locator('.st-side-nav a').count()
                 page.screenshot(path=a.output/f'{name}-{width}.png')
                 if name=='home':
