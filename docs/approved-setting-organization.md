@@ -36,4 +36,11 @@
 - There is no prescribed standard team composition or requirement to fill conventional departmental roles. Complementary expertise and perspectives matter more than a fixed distribution of professions.
 - Preserve the investigative character of Special Collections: scientific expeditions, detective work, recovery and rescue rather than a conventional intelligence agency. These are setting directions, not changes to existing field-assignment or command rules.
 
+## Field authority and independence
+
+- Agents are generally trusted to determine how to conduct their investigations, exercise substantial institutional authority within their mandate, and remain accountable under Federation law, Starfleet regulations and their authorized scope.
+- Within the Federation, Special Collections can assume responsibility for artifact-related investigations even over objections from senior Starfleet officers, within established standing orders and escalation procedures. Authority follows assignment and mandate, not rank; this does not supersede host command or grant universal clearance.
+- Outside the Federation, agents remain subject to applicable local laws, treaties and diplomatic agreements. Relationships with foreign counterparts are often especially valuable.
+- No mechanical changes or additional exceptions to existing standing orders are implied.
+
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
