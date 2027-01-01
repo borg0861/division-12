@@ -7,6 +7,7 @@
 - The Caretaker has an informal say in the appointment of the Director of Special Collections. Her opinion carries substantial weight with admirals who know her and recognize the value of her centuries of experience. She does not have formal appointment, confirmation or veto authority over the position.
 - Except when bad actors have come into power, the resulting appointments tend to be people with whom the Caretaker can work effectively. Their relationship can include candid disagreement; cooperation does not require identical views or automatic deference.
 - Preserve both the director's legitimate administrative authority and the Caretaker's unique custodial role. The Caretaker does not exercise formal Starfleet command.
+- Many, if not all, Special Collections agents feel personal loyalty to the Caretaker nearly as strong as their loyalty to Starfleet. She has made concerted efforts to earn their trust and to be worthy of it. This is a personal and cultural bond, not formal command, compulsory obedience or a guarantee of universal agreement; defections and conflicts remain possible.
 
 ## Personnel and recruitment
 
@@ -17,5 +18,10 @@
 
 - Special Collections routinely recruits outside Division 12, including from civilian life and other Starfleet assignments. Prospective agents can be identified through recommendations, exceptional work or their handling of unusual investigations; prior Division 12 service is not required.
 - Special Collections collaborates with exchange officers and members of other civilizations' artifact programs. Its collaborators have included Romulan, Klingon and Cardassian officers, and even one Ferengi officer. Many have left their own people's programs to join Special Collections permanently. Exchange officers must hold a rank or equivalent as active agents; their exact arrangements, affiliations and individual histories remain open.
+
+## International cooperation
+
+- Special Collections actively cultivates relationships with artifact recovery and custodial organizations outside the Federation, even when their respective governments have strained relationships. Shared professional interests and friendships can outlast political tensions without eliminating conflicts of interest, competing philosophies or custody issues.
+- These relationships have sometimes opened diplomatic doors that would otherwise have remained closed. Specific examples remain to be developed; do not imply every external program is friendly or cooperative.
 
 Further structure, personnel, recruitment, field operations and institutional relationships will be developed in the contemporary-organization chapter. These approved continuity notes are the source for the next reader-facing prose pass; they do not introduce or change game mechanics.
