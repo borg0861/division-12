@@ -92,6 +92,13 @@ For much of its history, the Warehouse remained one of humanity's best-kept secr
 - Her influence is strong but neither universal nor complete; defections occur. Preserve the distinction between her unique custodial authority and the formal administrative authority of the directors.
 - Wartime demands for military use of holdings do not imply that such demands succeeded. The extent of her influence over satellite holdings, newly encountered artifacts and specific operational exceptions remains open.
 
+### Revised Warehouse terminology and Caretaker status
+
+- Supersedes earlier decisions retiring the Warehouse name: Warehouse 14 remains the last numbered Warehouse, but the Federation principal facility is the Special Collections Warehouse, or the Warehouse in shortened usage. Retain the term Warehouse artifact.
+- The Warehouse is a facility of Special Collections, not a distinct organization. Agents are attached to Special Collections and store artifacts in the Special Collections Warehouse.
+- The Caretaker is responsible for the Warehouse and is a cultural touchstone within Special Collections. She is not a member of Starfleet and holds no Starfleet rank, including honorary rank.
+- The historical chapter draft was broadly welcomed, subject to these corrections and further review. Do not treat every new fictional detail as individually approved.
+
 ### Reference candidates
 
 - [SYFY: Buried](https://www.syfy.com/warehouse-13/season-2/blogs/episode-recap-buried) — Ancient Warehouses and the Caretaker connection.
