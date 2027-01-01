@@ -38,4 +38,13 @@ The Galaxy is the gateway to the Field Guide, not a separate introductory settin
 
 The [Vulcan civilization entry](field-guide-vulcan-civilization.md) is the approved editorial model: concise franchise orientation, followed by a more substantial Division 12-specific section and contextual further reading. Vulcan species, civilization, homeworld and custodial program are distinct linked entries; the program's proper name remains open. The example is saved in editorial form pending implementation of the new catalog record structure. The official franchise introduction was checked for supporting lore; live advertising and pop-up behavior have not yet been verified.
 
+## Founding civilizations and custodial traditions
+
+- [United Earth](field-guide-united-earth.md): investigation, recovery and preservation through the terrestrial Warehouse tradition.
+- [Vulcan](field-guide-vulcan-civilization.md): thorough experimentation and scientific understanding, with deeper understanding of some objects despite comparatively slow program development.
+- [Andoria](field-guide-andorian-civilization.md): Office of Extraordinary Recoveries. Protect people and secure all known artifacts, regardless of apparent harmfulness; study primarily to determine safe containment. Its recovery and containment expertise informed Special Collections.
+- [Tellar](field-guide-tellarite-civilization.md): Commission for Exceptional Claims. Investigate unresolved phenomena through competing explanations, independent scrutiny, constructive disagreement and preservation of unsuccessful hypotheses.
+- These institutional philosophies, not species-wide characteristics, enriched Special Collections while creating genuine differences to reconcile during its early decades. See [source and proposal provenance](field-guide-founding-civilizations-sources.yaml).
+- The owner authorizes the creation of original details in Field Guide development, with editorial review and corrections. Distinguish proposed original lore from established franchise material, preserve approved continuity and do not invent game mechanics.
+
 This is an approved content and navigation direction, not an implemented schema or migration. New setting catalog records and website integration remain to be developed; do not alter mechanics or invent lore to fill gaps.
